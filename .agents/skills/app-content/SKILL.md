@@ -44,3 +44,9 @@ Lernlandkarte Geschichte; Fachwissen zu Altsteinzeit und Jungsteinzeit (Daten ge
 ## Adding a chapter or round
 
 1. Kompetenz in der Lernlandkarte prüfen (id). 2. Ordner `src/<kapitel>/` mit `chapter.yaml` (pages in Lesereihenfolge) und Seiten-YAML; Muster: `altsteinzeit.yaml`. 3. Kapitel in `src/app.yaml` unter `chapters` eintragen. 4. Zeitstrahl-Block kopieren, Abschnitt anpassen. 5. Alle Texte in de und en; Flow-Maps `{ de: "…", en: "…" }` mit Anführungszeichen (Kommas!). 6. `npx vp check --fix`, dann `npx --no -- lernapps check`.
+
+## Rules learned from mistakes
+
+- Table cells, `options` and `items` are language maps: write `{ de: "…", en: "…" }` with quotation marks, because a comma breaks an unquoted map.
+- `ordering` options never contain a digit; numbers go to the explanation.
+- Every page with a figure says in the caption whether it is a source (a find) or a representation (drawn today).
