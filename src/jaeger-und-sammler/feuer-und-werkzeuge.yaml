@@ -1,0 +1,348 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Feuer und Werkzeuge"
+  en: "Fire and tools"
+description:
+  de: "Du erfährst, wie Feuer und Werkzeuge das Leben der Jäger und Sammler veränderten, und beantwortest die Leitfrage."
+  en: "You find out how fire and tools changed the life of hunters and gatherers, and you answer the key question."
+competencies: [feuer-und-werkzeuge]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: "Wie kommt man an Feuer?"
+      en: "How do you get fire?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?**
+
+            Nach dieser Seite kannst du erklären, wie Feuer, Werkzeuge und Waffen das Leben der Menschen in der Steinzeit veränderten. Ira möchte wissen: Wie macht man Feuer, wenn es keine Streichhölzer gibt?
+          en: |
+            **Key question: How did people live before there were villages and fields?**
+
+            After this page you can explain how fire, tools and weapons changed the lives of people in the Stone Age. Ira wants to know: how do you make fire when there are no matches?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: -2600000, bis: -10000, name: { de: Feuer und Werkzeuge, en: Fire and tools } }
+          ereignisse:
+            - { name: { de: Schöninger Speere, en: Schöningen spears }, jahr: -300000 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              de: "Zeitstrahl: Feuer und Werkzeuge gehören in die Altsteinzeit. Die Schöninger Speere sind etwa 300 000 Jahre alt."
+              en: "Timeline: Fire and tools belong to the Old Stone Age. The Schöningen spears are about 300,000 years old."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Feuer und Werkzeuge liegen in der Altsteinzeit. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Fire and tools lie in the Old Stone Age. Marked: about 300,000 years ago the Schöningen spears."
+  - type: section
+    id: feuer
+    title:
+      de: "Feuer machen in vier Schritten"
+      en: "Making fire in four steps"
+    blocks:
+      - type: text
+        text:
+          de: "Die Bilder zeigen, wie Forschende sich das Feuermachen vorstellen. Sie beruhen auf Funden wie verkohltem Holz, Aschespuren und Feuerstellen. Die Zeichnungen sind Darstellungen von heute."
+          en: "The pictures show how researchers imagine making fire. They rely on finds such as charred wood, traces of ash and fireplaces. The drawings are representations from today."
+      - type: figure
+        image: images/feuer-1-zunder.svg
+        alt:
+          de: "Zeichnung: Trockenes Gras, ein Haufen Zunder und ein Pilz."
+          en: "Drawing: dry grass, a heap of tinder and a fungus."
+        caption:
+          de: "**Schritt 1: Zunder vorbereiten.** Trockenes Gras, Rinde und ein Zunderpilz werden zerrieben. Sie fangen leicht Feuer. (Darstellung, heute gezeichnet.)"
+          en: "**Step 1: Prepare tinder.** Dry grass, bark and a tinder fungus are rubbed fine. They catch fire easily. (Representation, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: figure
+        image: images/feuer-2-funken.svg
+        alt:
+          de: "Zeichnung: Zwei Steine, zwischen ihnen springen Funken auf den Zunder."
+          en: "Drawing: two stones with sparks jumping onto the tinder."
+        caption:
+          de: "**Schritt 2: Funken schlagen.** Man schlägt Feuerstein auf ein Stück Schwefelkies (Pyrit). Dabei springen Funken. Auch Holz, das man schnell dreht, wird heiß. (Darstellung, heute gezeichnet.)"
+          en: "**Step 2: Strike sparks.** You strike flint against a piece of iron pyrite. Sparks fly. Wood that is spun fast also gets hot. (Representation, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: figure
+        image: images/feuer-3-pusten.svg
+        alt:
+          de: "Zeichnung: Ein Mensch bläst auf einen glühenden Punkt im Zunder."
+          en: "Drawing: a person blowing on a glowing point in the tinder."
+        caption:
+          de: "**Schritt 3: Glut anpusten.** Ein Funke fällt in den Zunder und glimmt. Vorsichtig hineinpusten macht aus der Glut eine kleine Flamme. (Darstellung, heute gezeichnet.)"
+          en: "**Step 3: Blow on the ember.** A spark falls into the tinder and glows. Blowing on it gently turns the ember into a small flame. (Representation, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: figure
+        image: images/feuer-4-aeste.svg
+        alt:
+          de: "Zeichnung: Ein Feuer aus aufgestellten Ästen."
+          en: "Drawing: a fire made of branches stacked up."
+        caption:
+          de: "**Schritt 4: Äste nachlegen.** Nun legt man erst dünne, dann dicke Äste auf. Das Feuer brennt und wärmt die Gruppe. (Darstellung, heute gezeichnet.)"
+          en: "**Step 4: Add branches.** Now you add thin and then thick branches. The fire burns and warms the group. (Representation, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Feuer gab Wärme und Licht. Es hielt Raubtiere fern. Gekochtes Essen war weicher und leichter zu verdauen. Am Feuer saß die Gruppe zusammen.
+          en: |
+            Fire gave warmth and light. It kept predators away. Cooked food was softer and easier to digest. The group sat together around the fire.
+      - type: definition
+        term: { de: "Zunder", en: "Tinder" }
+        explanation:
+          de: "Trockenes, leicht brennbares Material wie Gras oder ein Pilz, in dem ein Funke zu glimmen beginnt."
+          en: "Dry, easily burning material such as grass or a fungus in which a spark starts to glow."
+  - type: section
+    id: werkzeuge
+    title:
+      de: "Werkzeuge und Waffen"
+      en: "Tools and weapons"
+    blocks:
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Die Schöninger Speere"
+          en: "Source card: the Schöningen spears"
+        rowHeaders: true
+        rows:
+          - [
+              { de: "**Was?**", en: "**What?**" },
+              {
+                de: "Holzspeere, etwa zwei Meter lang, bei Schöningen in Niedersachsen ausgegraben. Dabei lagen Pferdeknochen mit Schnittspuren.",
+                en: "Wooden spears about two metres long, dug up near Schöningen in Lower Saxony. Horse bones with cut marks lay with them.",
+              },
+            ]
+          - [
+              { de: "**Wer?**", en: "**Who?**" },
+              {
+                de: "Frühe Menschen, lange vor dem Homo sapiens in Europa.",
+                en: "Early humans, long before Homo sapiens in Europe.",
+              },
+            ]
+          - [{ de: "**Wann?**", en: "**When?**" }, { de: "Vor etwa 300 000 Jahren.", en: "About 300,000 years ago." }]
+          - [
+              { de: "**Für wen?**", en: "**For whom?**" },
+              { de: "Für die Jagdgruppe selbst.", en: "For the hunting group itself." },
+            ]
+          - [{ de: "**Warum?**", en: "**Why?**" }, { de: "Zum Jagen großer Tiere.", en: "For hunting large animals." }]
+          - [
+              { de: "**Überrest oder Tradition?**", en: "**Remain or tradition?**" },
+              { de: "Überrest: Gegenstände von damals.", en: "Remain: objects from back then." },
+            ]
+      - type: text
+        text:
+          de: |
+            Die Speere zeigen: Die Menschen planten die Jagd, arbeiteten Holz und jagten gemeinsam. Mit **Waffen** und **Werkzeugen** kamen sie an mehr Nahrung, Felle und Knochen.
+          en: |
+            The spears show: people planned the hunt, worked wood and hunted together. With **weapons** and **tools** they got more food, hides and bones.
+      - type: table
+        caption:
+          de: "Werkzeuge der Altsteinzeit und wofür man sie nutzte"
+          en: "Tools of the Old Stone Age and what they were used for"
+        header: [{ de: "Werkzeug", en: "Tool" }, { de: "Material", en: "Material" }, { de: "Nutzen", en: "Use" }]
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Faustkeil", en: "Hand axe" },
+              { de: "Stein", en: "Stone" },
+              { de: "Schneiden, Schaben, Hacken", en: "Cutting, scraping, chopping" },
+            ]
+          - [
+              { de: "Speer", en: "Spear" },
+              { de: "Holz, später mit Steinspitze", en: "Wood, later with a stone point" },
+              { de: "Jagen", en: "Hunting" },
+            ]
+          - [
+              { de: "Nadel", en: "Needle" },
+              { de: "Knochen", en: "Bone" },
+              { de: "Felle zu Kleidung nähen", en: "Sewing hides into clothes" },
+            ]
+          - [
+              { de: "Schaber", en: "Scraper" },
+              { de: "Stein", en: "Stone" },
+              { de: "Felle säubern", en: "Cleaning hides" },
+            ]
+      - type: definition
+        term: { de: "Werkzeug", en: "Tool" }
+        explanation:
+          de: "Ein Gegenstand, den Menschen zum Arbeiten machen und benutzen."
+          en: "An object that people make and use to do work."
+  - type: section
+    id: uebung
+    title:
+      de: "Übung"
+      en: "Practice"
+    blocks:
+      - type: ordering
+        id: feuer-schritte
+        text:
+          de: "So macht man Feuer. Bringe die Schritte in die richtige Reihenfolge."
+          en: "This is how you make fire. Put the steps in the right order."
+        items:
+          - { de: "Trockenen Zunder vorbereiten", en: "Prepare dry tinder" }
+          - { de: "Funken erzeugen", en: "Make sparks" }
+          - { de: "Die Glut vorsichtig anpusten", en: "Blow gently on the ember" }
+          - { de: "Dicke Äste auflegen", en: "Add thick branches" }
+        explanation:
+          de: "Ohne Zunder fängt ein Funke nichts an. Erst wenn die Flamme brennt, halten dicke Äste das Feuer."
+          en: "Without tinder a spark starts nothing. Only once the flame burns can thick branches keep the fire going."
+      - type: matching
+        id: werkzeug-nutzen
+        text:
+          de: "Ordne jedem Werkzeug zu, wofür man es nutzte."
+          en: "Match each tool with what it was used for."
+        pairs:
+          - { left: { de: "Speer", en: "Spear" }, right: { de: "Jagen", en: "Hunting" } }
+          - { left: { de: "Knochennadel", en: "Bone needle" }, right: { de: "Kleidung nähen", en: "Sewing clothes" } }
+          - { left: { de: "Schaber", en: "Scraper" }, right: { de: "Felle säubern", en: "Cleaning hides" } }
+          - {
+              left: { de: "Faustkeil", en: "Hand axe" },
+              right: { de: "Schneiden und Hacken", en: "Cutting and chopping" },
+            }
+        distractors:
+          - { de: "Felder pflügen", en: "Ploughing fields" }
+        explanation:
+          de: "Jedes Werkzeug war für eine Arbeit gemacht. Felder pflügten die Jäger und Sammler noch nicht."
+          en: "Each tool was made for one job. Hunters and gatherers did not plough fields yet."
+      - type: multiple-choice
+        id: feuer-wirkung
+        text:
+          de: "Was änderte das Feuer im Leben der Menschen? Wähle alle richtigen Antworten."
+          en: "What did fire change in people's lives? Choose all correct answers."
+        options:
+          - text: { de: "Man konnte Essen garen.", en: "People could cook food." }
+            correct: true
+            info:
+              {
+                de: "Richtig: Gegartes Essen ist weicher und leichter zu verdauen.",
+                en: "Right: cooked food is softer and easier to digest.",
+              }
+          - text: { de: "Es hielt Raubtiere fern.", en: "It kept predators away." }
+            correct: true
+            info: { de: "Richtig: Wilde Tiere meiden das Feuer.", en: "Right: wild animals avoid fire." }
+          - text: { de: "Die Gruppe konnte abends zusammensitzen.", en: "The group could sit together in the evening." }
+            correct: true
+            info: { de: "Richtig: Das Feuer gab Licht und Wärme.", en: "Right: the fire gave light and warmth." }
+          - text: { de: "Man baute damit Felder an.", en: "People used it to grow crops." }
+            correct: false
+            info: { de: "Falsch: Felder gab es erst viel später.", en: "Wrong: fields only came much later." }
+        explanation:
+          de: "Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen."
+          en: "Fire warmed, protected, improved food and brought the group together."
+      - type: single-choice
+        id: speere-verraten
+        text:
+          de: "Bei Schöningen fand man Holzspeere und Pferdeknochen mit Schnittspuren. Was schließt man daraus am sichersten?"
+          en: "Near Schöningen, wooden spears and horse bones with cut marks were found. What can you conclude most safely?"
+        options:
+          - text: { de: "Die Menschen jagten große Tiere mit Speeren.", en: "People hunted large animals with spears." }
+            correct: true
+            info:
+              {
+                de: "Richtig: Speere und zerlegte Knochen am selben Ort zeigen das.",
+                en: "Right: spears and butchered bones at the same place show this.",
+              }
+          - text: { de: "Die Menschen bauten Dörfer.", en: "People built villages." }
+            correct: false
+            info: { de: "Dafür gibt der Fund keinen Hinweis.", en: "The find gives no hint of that." }
+          - text: { de: "Die Menschen hielten Pferde als Haustiere.", en: "People kept horses as pets." }
+            correct: false
+            info:
+              {
+                de: "Schnittspuren zeigen, dass die Tiere gejagt und zerlegt wurden.",
+                en: "Cut marks show that the animals were hunted and butchered.",
+              }
+        explanation:
+          de: "Man darf nur schließen, was der Fund zeigt: Jagd mit Speeren."
+          en: "You may only conclude what the find shows: hunting with spears."
+  - type: section
+    id: urteil
+    title:
+      de: "Antwort auf die Leitfrage"
+      en: "Answer to the key question"
+    blocks:
+      - type: text
+        text:
+          de: "Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Prüfe, was du gelernt hast."
+          en: "The key question was: **How did people live before there were villages and fields?** Check what you have learned."
+      - type: multiple-choice
+        id: urteil-belege
+        text:
+          de: "Welche Belege stützen die Antwort, dass Jäger und Sammler ihr Leben planten und in Gruppen organisierten? Wähle alle."
+          en: "Which pieces of evidence support the answer that hunters and gatherers planned their lives and organised themselves in groups? Choose all."
+        options:
+          - text:
+              {
+                de: "Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.",
+                en: "The Schöningen spears were carefully made of wood.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig: Das zeigt Planung bei Material und Form.",
+                en: "Right: this shows planning in material and shape.",
+              }
+          - text:
+              {
+                de: "Feuerstellen zeigen, dass die Gruppe zusammensaß.",
+                en: "Fireplaces show that the group sat together.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben.",
+                en: "Right: a shared fireplace points to living together.",
+              }
+          - text: { de: "Es gibt viele Dörfer mit Feldern.", en: "There are many villages with fields." }
+            correct: false
+            info:
+              {
+                de: "Falsch: Dörfer und Felder gehören zur Jungsteinzeit.",
+                en: "Wrong: villages and fields belong to the New Stone Age.",
+              }
+        explanation:
+          de: "Belege stammen aus Funden der Altsteinzeit, nicht aus der Zeit der Bauern."
+          en: "Evidence comes from finds of the Old Stone Age, not from the time of the farmers."
+      - type: single-choice
+        id: urteil-art
+        text:
+          de: "Welche Antwort auf die Leitfrage passt am besten?"
+          en: "Which answer to the key question fits best?"
+        options:
+          - text:
+              {
+                de: "Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge.",
+                en: "They roamed in small groups as hunters and gatherers and used fire and tools.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen.",
+                en: "Right: this sums up food, housing, tools and living together.",
+              }
+          - text: { de: "Sie wohnten in Dörfern und bauten Getreide an.", en: "They lived in villages and grew grain." }
+            correct: false
+            info: { de: "Das war erst später so.", en: "That was only later." }
+          - text: { de: "Sie lebten allein und ohne Werkzeuge.", en: "They lived alone and without tools." }
+            correct: false
+            info: { de: "Die Funde zeigen Gruppen und viele Werkzeuge.", en: "The finds show groups and many tools." }
+        explanation:
+          de: "Jäger und Sammler lebten beweglich in kleinen Gruppen. Im nächsten Kapitel siehst du, was sich mit den Dörfern ändert."
+          en: "Hunters and gatherers lived on the move in small groups. In the next chapter you see what changes with villages."
