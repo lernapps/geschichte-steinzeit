@@ -1,0 +1,46 @@
+---
+name: app-content
+description: Use for any content work in this app - researching, writing, extending, correcting or reviewing its competencies, chapters, pages, rounds, questions, exercises, figures, terms or sources. This app's own content decisions; they take precedence over the generic lernapps content skills. Load it before you change any content.
+---
+
+# Content guide of this app
+
+Explainer „Leben in der Steinzeit“ (de, en), Strang `geschichte/urgeschichte`, für Kinder von etwa 11–13 Jahren. Keine Klassenstufe in Texten. Alle Texte in Deutsch (einfache Sprache, „du“) und Englisch (plain English, „you“).
+
+## Curriculum
+
+Lernlandkarte Geschichte (lernapps.net/apps/map/geschichte/), Strang `urgeschichte`; Orientierung Lehrpläne HE, BY, NW (`.vibe/research-geschichte.md` in lernapps/apps). Kein Land fest. Der Auftrag ist Issue lernapps/apps#499.
+
+## Competencies
+
+- Kapitel `jaeger-und-sammler`: Recap `wiederholung` (archaeologie, epochen); `menschwerdung`; `altsteinzeit` (Datei `jaeger-und-sammler/altsteinzeit.yaml`, Übungen darstellung-oder-quelle, fund-und-schluss, nur-hoehlen, jahrtausende, faustkeil-herstellen); `feuer-und-werkzeuge`.
+- Kapitel `bauern-und-doerfer`: Recap; `jungsteinzeit`; `neolithische-revolution`.
+
+## Content structure
+
+Sektionen mit festen ids: `einstieg` (Leitfrage, Zeitstrahl, Fund mit Quellenkärtchen), `lupe`, `leben`, `vergleich`, `uebung`. Eine Seite hat höchstens 350 Wörter Text. Leitfrage am Kapitelanfang, begründetes Urteil am Kapitelende.
+
+## Terminology
+
+„Fund“, „Quelle“ (Überrest) und „Darstellung“ (später gemacht) strikt trennen. „Altsteinzeit“, „Jungsteinzeit“, „Jäger und Sammler“, „sesshaft“. Figuren Ira und Tam sind erfunden. Fachwörter auf jeder Seite beim ersten Vorkommen erklären (`definition`, speist das Glossar). Jahre: „300 000 Jahre“, „10 000 v. Chr.“; Englisch „10,000 BC“.
+
+## Exercise patterns
+
+- Quelle oder Darstellung: `single-choice` (altsteinzeit: darstellung-oder-quelle).
+- Fund → Schluss: `matching` mit einem `distractors`-Eintrag.
+- Reihenfolge: `ordering` ohne Zahl in den Optionen.
+- Größenordnung: `number` mit `mistakes`.
+- Aussage prüfen: `true-false` mit Grund.
+Ziel je Seite: mindestens vier Übungen, nicht nur Auswahl.
+
+## Figures
+
+Eigene SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0), ohne Text im Bild. Die Bildunterschrift sagt, ob es eine Darstellung ist. Quellenkärtchen als `table` mit den Zeilen Was?, Wer?, Wann?, Für wen?, Warum?, Überrest oder Tradition?. Zeitstrahl: Komponente `ZeitstrahlAnzeige` (Kopie G-01, Herkunft im Dateikopf); Props `abschnitt`, `ereignisse`, `texte` je Sprache, `nojs`. Weltkarte der Wege aus Afrika als `figure` mit `image: { de, en }`.
+
+## Sources
+
+Lernlandkarte Geschichte; Fachwissen zu Altsteinzeit und Jungsteinzeit (Daten gerundet, „etwa“). Ungeprüft gegen Primärliteratur. Begriff „Neolithische Revolution“: V. Gordon Childe, 1936.
+
+## Adding a chapter or round
+
+1. Kompetenz in der Lernlandkarte prüfen (id). 2. Ordner `src/<kapitel>/` mit `chapter.yaml` (pages in Lesereihenfolge) und Seiten-YAML; Muster: `altsteinzeit.yaml`. 3. Kapitel in `src/app.yaml` unter `chapters` eintragen. 4. Zeitstrahl-Block kopieren, Abschnitt anpassen. 5. Alle Texte in de und en; Flow-Maps `{ de: "…", en: "…" }` mit Anführungszeichen (Kommas!). 6. `npx vp check --fix`, dann `npx --no -- lernapps check`.

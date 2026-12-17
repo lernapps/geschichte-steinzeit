@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [geschichte/archaeologie, geschichte/epochen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Archäologie:** Ich kann erklären, wie Archäologinnen und Archäologen Funde ausgraben, datieren und deuten. **Epochen der Geschichte:** Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige Reihenfolge bringen und ungefähr datieren.
+
+        Kurz gesagt: Die **Urgeschichte** ist die Zeit vor der Schrift. Wir kennen sie nur aus Funden. Danach kommen Antike, Mittelalter und Neuzeit.
+      en: |
+        Can you do this already? **Archaeology:** I can explain how archaeologists dig up, date and interpret finds. **Periods of history:** I can put the periods prehistory, ancient times, Middle Ages and modern times in the right order and date them roughly.
+
+        In short: **prehistory** is the time before writing. We only know it from finds. After it come ancient times, the Middle Ages and modern times.
+  - type: self-test
+    question:
+      de: Woher wissen wir etwas über die Urgeschichte?
+      en: How do we know anything about prehistory?
+    options:
+      - text: { de: "Aus Funden wie Werkzeugen und Knochen", en: "From finds such as tools and bones" }
+        correct: true
+        info:
+          {
+            de: "Richtig: Es gibt keine Schrift, also deuten Forschende Funde.",
+            en: "Right: there is no writing, so researchers interpret finds.",
+          }
+      - text: { de: "Aus Büchern der Menschen damals", en: "From books written by people back then" }
+        correct: false
+        info: { de: "Falsch: Damals gab es noch keine Schrift.", en: "Wrong: there was no writing yet." }
