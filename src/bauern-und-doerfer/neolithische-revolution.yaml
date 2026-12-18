@@ -1,0 +1,276 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Neolithische Revolution"
+  en: "Neolithic Revolution"
+description:
+  de: "Du vergleichst Alt- und Jungsteinzeit und urteilst, ob „Revolution“ das richtige Wort ist."
+  en: "You compare the Old and New Stone Age and judge whether 'revolution' is the right word."
+competencies: [neolithische-revolution]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: "Ein Mann aus dem Eis"
+      en: "A man from the ice"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
+
+            Nach dieser Seite kannst du erklären, warum man den Übergang zur Sesshaftigkeit **Neolithische Revolution** nennt, und wie er Arbeit, Besitz und Umwelt veränderte. Eine **Revolution** ist ein tiefer Umbruch. Neolithisch heißt „jungsteinzeitlich“.
+          en: |
+            **Key question: Was the change to village and field really a revolution?**
+
+            After this page you can explain why the change to a settled life is called the **Neolithic Revolution**, and how it changed work, property and the environment. A **revolution** is a deep upheaval. Neolithic means "of the New Stone Age".
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: -9500, bis: -2200, name: { de: Neolithische Revolution, en: Neolithic Revolution } }
+          ereignisse:
+            - { name: { de: Erste Bauern im Vorderen Orient, en: First farmers in the Near East }, jahr: -9500 }
+            - { name: { de: Ötzi, en: Ötzi }, jahr: -3300 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              de: "Zeitstrahl: Die Neolithische Revolution beginnt im Vorderen Orient um 9500 v. Chr. und erreicht Mitteleuropa um 5500 v. Chr. Sie dauert Jahrtausende."
+              en: "Timeline: The Neolithic Revolution begins in the Near East around 9500 BC and reaches central Europe around 5500 BC. It lasts thousands of years."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. bis etwa 2200 v. Chr. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 3300 v. Chr. Ötzi."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC to about 2200 BC. Marked: around 9500 BC the first farmers in the Near East, around 3300 BC Ötzi."
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Ötzi, der Mann aus dem Eis"
+          en: "Source card: Ötzi, the man from the ice"
+        header: [{ de: "Frage", en: "Question" }, { de: "Antwort", en: "Answer" }]
+        rowHeaders: true
+        rows:
+          - [
+              { de: "**Was?**", en: "**What?**" },
+              {
+                de: "Eine Leiche mit Kleidung, Bogen, Pfeilen und einem Kupferbeil, 1991 in den Ötztaler Alpen im Eis gefunden. Im Magen fanden Forschende Reste von Getreide und Fleisch.",
+                en: "A body with clothes, bow, arrows and a copper axe, found in the ice of the Ötztal Alps in 1991. In the stomach researchers found remains of grain and meat.",
+              },
+            ]
+          - [
+              { de: "**Wer?**", en: "**Who?**" },
+              {
+                de: "Ein Mann, der nicht aufgeschrieben wurde; wir kennen seinen Namen nicht, „Ötzi“ ist ein Spitzname.",
+                en: "A man who was not written down; we do not know his name, 'Ötzi' is a nickname.",
+              },
+            ]
+          - [{ de: "**Wann?**", en: "**When?**" }, { de: "Um 3300 v. Chr.", en: "Around 3300 BC." }]
+          - [
+              { de: "**Für wen?**", en: "**For whom?**" },
+              { de: "Für ihn selbst: Es war seine Ausrüstung.", en: "For himself: it was his own equipment." },
+            ]
+          - [
+              { de: "**Warum?**", en: "**Why?**" },
+              { de: "Er trug, was er für den Weg brauchte.", en: "He carried what he needed for the journey." },
+            ]
+          - [
+              { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
+              { de: "Überrest, unabsichtlich hinterlassen.", en: "Remain, left unintentionally." },
+            ]
+      - type: text
+        text:
+          de: "Ötzi lebte als Bauer der Jungsteinzeit mit Wissen der Jäger: Er hatte Getreide im Magen und war im Gebirge unterwegs, mit Bogen und Pfeilen. Das zeigt, wie Altes und Neues sich mischten."
+          en: "Ötzi lived as a farmer of the New Stone Age with the skills of hunters: he had grain in his stomach and travelled in the mountains with bow and arrows. This shows how old and new ways mixed."
+  - type: section
+    id: folgen
+    title:
+      de: "Was sich durch das Sesshaftwerden änderte"
+      en: "What changed through settling down"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wer Getreide anbaut und Tiere hält, bekommt **Vorräte**. Vorräte kann man besitzen. So entstand **Besitz**, und manche hatten mehr als andere. Das führte auch zu **Streit** um Felder und Vorräte.
+
+            Nicht mehr jeder machte alles. Manche stellten Tongefäße her, andere webten oder pflügten. Man nennt das **Arbeitsteilung**.
+
+            Für die **Umwelt** hatte es Folgen: Wald wurde gerodet, der Boden ausgelaugt. Weil viele Menschen eng mit Tieren lebten, verbreiteten sich auch Krankheiten leichter.
+          en: |
+            Anyone who grows grain and keeps animals gets **stores**. Stores can be owned. So **property** appeared, and some had more than others. This also led to **conflict** over fields and stores.
+
+            Not everyone did everything any more. Some made clay pots, others wove or ploughed. This is called **division of labour**.
+
+            There were consequences for the **environment**: forest was cleared and the soil wore out. Because many people lived close to animals, diseases also spread more easily.
+      - type: table
+        caption:
+          de: "Vergleichstabelle, Teil 3: Folgen"
+          en: "Comparison table, part 3: consequences"
+        header:
+          [
+            { de: "Merkmal", en: "Feature" },
+            { de: "Altsteinzeit", en: "Old Stone Age" },
+            { de: "Jungsteinzeit", en: "New Stone Age" },
+          ]
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Besitz", en: "Property" },
+              { de: "wenig, man trägt alles mit", en: "little, people carry everything" },
+              { de: "Vorräte, Felder, Vieh", en: "stores, fields, livestock" },
+            ]
+          - [
+              { de: "Arbeit", en: "Work" },
+              { de: "alle machen alles", en: "everyone does everything" },
+              { de: "Arbeitsteilung", en: "division of labour" },
+            ]
+          - [
+              { de: "Umwelt", en: "Environment" },
+              { de: "wenig Eingriff", en: "little impact" },
+              { de: "Wald roden, Boden nutzen", en: "clearing forest, using soil" },
+            ]
+      - type: definition
+        term: { de: "Arbeitsteilung", en: "Division of labour" }
+        explanation:
+          de: "Verschiedene Menschen übernehmen verschiedene Arbeiten."
+          en: "Different people take on different jobs."
+      - type: definition
+        term: { de: "Neolithische Revolution", en: "Neolithic Revolution" }
+        explanation:
+          de: "Der Wandel von Jägern und Sammlern zu Bauern in Dörfern. Den Begriff prägte 1936 der Archäologe V. Gordon Childe."
+          en: "The change from hunters and gatherers to farmers in villages. The archaeologist V. Gordon Childe coined the term in 1936."
+      - type: definition
+        term: { de: "Revolution", en: "Revolution" }
+        explanation:
+          de: "Ein tiefer, umfassender Umbruch. Er muss nicht schnell gehen."
+          en: "A deep, sweeping upheaval. It does not have to be quick."
+  - type: section
+    id: urteil
+    title:
+      de: "Revolution oder nicht? Du urteilst"
+      en: "Revolution or not? You judge"
+    blocks:
+      - type: text
+        text:
+          de: "**Darstellung (1936):** Childe nannte den Wandel „Revolution“, weil sich so viel auf einmal änderte: Nahrung, Wohnen, Arbeit, Besitz. **Gegenargument:** Der Wandel dauerte Jahrtausende. Er ging nicht über Nacht, und nicht alle machten mit. Beide Sichten stehen nebeneinander."
+          en: "**Account (1936):** Childe called the change a 'revolution' because so much changed at once: food, housing, work, property. **Counter-argument:** The change took thousands of years. It did not happen overnight, and not everyone joined in. Both views stand side by side."
+  - type: section
+    id: uebung
+    title:
+      de: "Übung"
+      en: "Practice"
+    blocks:
+      - type: ordering
+        id: ursache-folge
+        text:
+          de: "Eine Kette von Folgen. Bringe sie in die richtige Reihenfolge."
+          en: "A chain of consequences. Put them in the right order."
+        items:
+          - { de: "Menschen bauen Getreide an und halten Tiere", en: "People grow grain and keep animals" }
+          - { de: "Es gibt Vorräte", en: "There are stores" }
+          - { de: "Vorräte werden zu Besitz", en: "Stores become property" }
+          - { de: "Streit um Besitz kann entstehen", en: "Conflict over property can arise" }
+        explanation:
+          de: "Ackerbau und Viehzucht schaffen Vorräte, Vorräte werden Besitz, Besitz führt zu Streit."
+          en: "Farming and herding create stores, stores become property, property leads to conflict."
+      - type: matching
+        id: spalte-jung
+        text:
+          de: "Ordne jedem Merkmal zu, wie es in der Jungsteinzeit war."
+          en: "Match each feature with how it was in the New Stone Age."
+        pairs:
+          - {
+              left: { de: "Nahrung", en: "Food" },
+              right: { de: "Getreide anbauen, Tiere halten", en: "Growing grain, keeping animals" },
+            }
+          - {
+              left: { de: "Wohnen", en: "Housing" },
+              right: { de: "feste Häuser im Dorf", en: "solid houses in a village" },
+            }
+          - { left: { de: "Arbeit", en: "Work" }, right: { de: "Arbeitsteilung", en: "Division of labour" } }
+        distractors:
+          - { de: "Jagen, Fischen, Sammeln", en: "Hunting, fishing, gathering" }
+        explanation:
+          de: "Jagen, Fischen und Sammeln gehört zur Altsteinzeit."
+          en: "Hunting, fishing and gathering belong to the Old Stone Age."
+      - type: true-false
+        id: revolution-schnell
+        text:
+          de: "Stimmt das? Eine Revolution geschieht immer in wenigen Tagen."
+          en: "True or false? A revolution always happens within a few days."
+        answer: false
+        explanation:
+          de: Falsch. Die Neolithische Revolution dauerte Jahrtausende. Das Wort meint einen tiefen Wandel, nicht ein schnelles Ereignis.
+          en: False. The Neolithic Revolution took thousands of years. The word means a deep change, not a quick event.
+      - type: multiple-choice
+        id: urteil-belege
+        text:
+          de: "Welche Belege sprechen dafür, dass das Wort „Revolution“ passt? Wähle alle."
+          en: "Which pieces of evidence speak for the word 'revolution' fitting? Choose all."
+        options:
+          - text: { de: "Nahrung, Wohnen und Arbeit änderten sich tief.", en: "Food, housing and work changed deeply." }
+            correct: true
+            info:
+              {
+                de: "Richtig: Ein tiefer Umbruch spricht für das Wort.",
+                en: "Right: a deep upheaval speaks for the word.",
+              }
+          - text: { de: "Es entstanden Besitz und Arbeitsteilung.", en: "Property and division of labour arose." }
+            correct: true
+            info: { de: "Richtig: Das veränderte das Zusammenleben.", en: "Right: this changed living together." }
+          - text: { de: "Es ging in wenigen Tagen.", en: "It happened within a few days." }
+            correct: false
+            info:
+              {
+                de: "Falsch: Der Wandel dauerte Jahrtausende. Das spricht eher gegen das Wort.",
+                en: "Wrong: the change took thousands of years. That speaks rather against the word.",
+              }
+        explanation:
+          de: "Für „Revolution“ spricht die Tiefe des Wandels, dagegen seine lange Dauer."
+          en: "The depth of the change speaks for 'revolution', its long duration against it."
+      - type: single-choice
+        id: urteil-art
+        text:
+          de: "Ist „Neolithische Revolution“ ein passendes Wort? Welches Urteil ist am besten begründet?"
+          en: "Is 'Neolithic Revolution' a suitable term? Which judgement is best justified?"
+        options:
+          - text:
+              {
+                de: "Ja, wenn man den tiefen Wandel meint, auch wenn er Jahrtausende dauerte.",
+                en: "Yes, if you mean the deep change, even though it took thousands of years.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig: Das Urteil nennt Grund und Einschränkung.",
+                en: "Right: this judgement gives the reason and the limit.",
+              }
+          - text: { de: "Ja, weil alles in einer Woche geschah.", en: "Yes, because everything happened in one week." }
+            correct: false
+            info: { de: "Das stimmt nicht: Der Wandel war langsam.", en: "That is not true: the change was slow." }
+          - text: { de: "Nein, weil sich nichts änderte.", en: "No, because nothing changed." }
+            correct: false
+            info:
+              {
+                de: "Doch: Nahrung, Wohnen und Arbeit änderten sich stark.",
+                en: "On the contrary: food, housing and work changed greatly.",
+              }
+        explanation:
+          de: "Ein gutes Urteil sagt, was für das Wort spricht und was dagegen."
+          en: "A good judgement says what speaks for the word and what against it."
+  - type: section
+    id: heute
+    title:
+      de: "Und heute?"
+      en: "And today?"
+    blocks:
+      - type: text
+        text:
+          de: "Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in Dörfern und Städten und teilen die Arbeit. Die Fragen von damals gibt es noch: Wem gehört das Land? Wie viel Wald darf für Felder weichen?"
+          en: "Today too, bread, milk and meat come from fields and barns. We live in villages and cities and share the work. The questions of back then still exist: who owns the land? How much forest may give way to fields?"

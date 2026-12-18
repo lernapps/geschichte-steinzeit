@@ -1,0 +1,328 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Jungsteinzeit: Bauern und Dörfer"
+  en: "New Stone Age: farmers and villages"
+description:
+  de: "Du baust ein jungsteinzeitliches Dorf Schritt für Schritt auf und füllst die zweite Spalte der Vergleichstabelle."
+  en: "You build a New Stone Age village step by step and fill in the second column of the comparison table."
+competencies: [jungsteinzeit]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: "Ein Pfahlbau erzählt"
+      en: "A pile dwelling tells a story"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
+
+            Nach dieser Seite kannst du beschreiben, wie Menschen in der **Jungsteinzeit** als Bauern und Viehzüchter in Dörfern lebten. Die Jungsteinzeit folgt auf die Altsteinzeit. Tam ist ein erfundenes Kind aus einem solchen Dorf.
+          en: |
+            **Key question: Was the change to village and field really a revolution?**
+
+            After this page you can describe how people lived in the **New Stone Age** as farmers and herders in villages. The New Stone Age follows the Old Stone Age. Tam is an invented child from such a village.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            { von: -5500, bis: -2200, name: { de: Jungsteinzeit (Mitteleuropa), en: New Stone Age (central Europe) } }
+          ereignisse:
+            - { name: { de: Ackerbau in Mitteleuropa, en: Farming in central Europe }, jahr: -5500 }
+            - { name: { de: Ötzi, en: Ötzi }, jahr: -3300 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              de: "Zeitstrahl: Die Jungsteinzeit in Mitteleuropa dauert von etwa 5500 v. Chr. bis etwa 2200 v. Chr. Ötzi lebt um 3300 v. Chr."
+              en: "Timeline: The New Stone Age in central Europe lasts from about 5500 BC to about 2200 BC. Ötzi lives around 3300 BC."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt am Ende der Urgeschichte, kurz vor der Schrift: in Mitteleuropa von etwa 5500 v. Chr. bis 2200 v. Chr. Eingetragen: um 5500 v. Chr. Ackerbau in Mitteleuropa, um 3300 v. Chr. Ötzi."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies at the end of prehistory, shortly before writing: in central Europe from about 5500 BC to 2200 BC. Marked: around 5500 BC farming in central Europe, around 3300 BC Ötzi."
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Reste von Pfahlbauten"
+          en: "Source card: remains of pile dwellings"
+        header: [{ de: "Frage", en: "Question" }, { de: "Antwort", en: "Answer" }]
+        rowHeaders: true
+        rows:
+          - [
+              { de: "**Was?**", en: "**What?**" },
+              {
+                de: "Holzpfähle im Boden von Seen und Mooren, dazu Tongefäße, Getreide und Stoffreste. Das Wasser hat sie erhalten.",
+                en: "Wooden piles in the ground of lakes and bogs, with clay pots, grain and scraps of cloth. The water preserved them.",
+              },
+            ]
+          - [
+              { de: "**Wer?**", en: "**Who?**" },
+              {
+                de: "Bauern der Jungsteinzeit und der späteren Zeit, unbekannt.",
+                en: "Farmers of the New Stone Age and later, unknown.",
+              },
+            ]
+          - [
+              { de: "**Wann?**", en: "**When?**" },
+              {
+                de: "Je nach Dorf vor etwa 5000 bis 6000 Jahren.",
+                en: "Depending on the village about 5,000 to 6,000 years ago.",
+              },
+            ]
+          - [
+              { de: "**Für wen?**", en: "**For whom?**" },
+              { de: "Für die Menschen im Dorf selbst.", en: "For the people of the village themselves." },
+            ]
+          - [
+              { de: "**Warum?**", en: "**Why?**" },
+              { de: "Zum Wohnen und Wirtschaften am Wasser.", en: "For living and farming by the water." },
+            ]
+          - [
+              { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
+              { de: "Überrest, unabsichtlich: Dinge von damals.", en: "Remain, unintentional: things from back then." },
+            ]
+  - type: section
+    id: dorf
+    title:
+      de: "Das Dorf entsteht in vier Schritten"
+      en: "The village grows in four steps"
+    blocks:
+      - type: text
+        text:
+          de: "Die Menschen wurden **sesshaft**: Sie blieben an einem Ort. Die Bilder zeigen vier Teile eines Dorfes. Die Zeichnungen sind Darstellungen von heute, sie beruhen auf Funden von Pfosten, Gruben und Tongefäßen."
+          en: "People became **settled**: they stayed in one place. The pictures show four parts of a village. The drawings are accounts from today; they rely on finds of posts, pits and clay pots."
+      - type: figure
+        image: images/dorf-1-feld.svg
+        alt:
+          de: "Zeichnung: Reihen junger Getreidepflanzen und eine Hacke aus Holz."
+          en: "Drawing: rows of young grain plants and a wooden hoe."
+        caption:
+          de: "**Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald und lockern den Boden. Sie säen Getreide wie Einkorn und Emmer und ernten im Herbst. (Darstellung, heute gezeichnet.)"
+          en: "**Step 1: The field.** The farmers clear a piece of forest and loosen the soil. They sow grain such as einkorn and emmer and harvest in autumn. (Account, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: figure
+        image: images/dorf-2-stall.svg
+        alt:
+          de: "Zeichnung: Ein Zaun aus Holz mit drei Schafen."
+          en: "Drawing: a wooden fence with three sheep."
+        caption:
+          de: "**Schritt 2: Der Stall.** Sie halten Schafe, Ziegen, Rinder und Schweine. Die Tiere geben Fleisch, Milch, Wolle und Felle. (Darstellung, heute gezeichnet.)"
+          en: "**Step 2: The pen.** They keep sheep, goats, cattle and pigs. The animals give meat, milk, wool and hides. (Account, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: figure
+        image: images/dorf-3-haus.svg
+        alt:
+          de: "Zeichnung: Ein langes Haus mit Holzpfosten, Lehmwänden und einem breiten Dach."
+          en: "Drawing: a long house with wooden posts, clay walls and a wide roof."
+        caption:
+          de: "**Schritt 3: Das Haus.** Sie bauen feste Häuser aus Holzpfosten, Flechtwerk und Lehm. Das Dach ist mit Stroh oder Schilf gedeckt. Ein Langhaus bot Platz für eine Familie und ihre Vorräte. (Darstellung, heute gezeichnet.)"
+          en: "**Step 3: The house.** They build solid houses of wooden posts, wickerwork and clay. The roof is covered with straw or reed. A longhouse had room for a family and its stores. (Account, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: figure
+        image: images/dorf-4-vorrat.svg
+        alt:
+          de: "Zeichnung: Eine Grube im Boden mit zwei Tongefäßen, in einem liegt Getreide."
+          en: "Drawing: a pit in the ground with two clay pots, one holding grain."
+        caption:
+          de: "**Schritt 4: Die Vorratsgrube.** Die Ernte wird in Gruben und Tongefäßen aufbewahrt. So reicht das Essen durch den Winter. (Darstellung, heute gezeichnet.)"
+          en: "**Step 4: The storage pit.** The harvest is kept in pits and clay pots. That way the food lasts through the winter. (Account, drawn today.)"
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: definition
+        term: { de: "sesshaft", en: "settled" }
+        explanation:
+          de: "Menschen sind sesshaft, wenn sie dauerhaft an einem Ort wohnen."
+          en: "People are settled when they live permanently in one place."
+      - type: definition
+        term: { de: "Ackerbau und Viehzucht", en: "Farming and herding" }
+        explanation:
+          de: "Man baut Pflanzen an und hält Tiere, statt nur zu jagen und zu sammeln."
+          en: "You grow plants and keep animals instead of only hunting and gathering."
+      - type: definition
+        term: { de: "Jungsteinzeit", en: "New Stone Age" }
+        explanation:
+          de: "Der Teil der Steinzeit mit Ackerbau und Viehzucht. In Mitteleuropa etwa 5500 bis 2200 v. Chr."
+          en: "The part of the Stone Age with farming and herding. In central Europe about 5500 to 2200 BC."
+  - type: section
+    id: vergleich
+    title:
+      de: "Die zweite Spalte der Vergleichstabelle"
+      en: "The second column of the comparison table"
+    blocks:
+      - type: table
+        caption:
+          de: "Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit"
+          en: "Comparison table, part 2: Old and New Stone Age"
+        header:
+          [
+            { de: "Merkmal", en: "Feature" },
+            { de: "Altsteinzeit", en: "Old Stone Age" },
+            { de: "Jungsteinzeit", en: "New Stone Age" },
+          ]
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Nahrung", en: "Food" },
+              { de: "Jagen, Fischen, Sammeln", en: "Hunting, fishing, gathering" },
+              { de: "Getreide anbauen, Tiere halten", en: "Growing grain, keeping animals" },
+            ]
+          - [
+              { de: "Wohnen", en: "Housing" },
+              { de: "Zelte und Hütten; man zieht weiter", en: "Tents and huts; people move on" },
+              { de: "feste Häuser im Dorf", en: "solid houses in a village" },
+            ]
+          - [
+              { de: "Werkzeuge", en: "Tools" },
+              { de: "Faustkeil, Speer, Schaber", en: "Hand axe, spear, scraper" },
+              { de: "geschliffene Beile, Hacken, Tongefäße", en: "polished axes, hoes, clay pots" },
+            ]
+          - [
+              { de: "Zusammenleben", en: "Living together" },
+              { de: "kleine Gruppen, alle helfen mit", en: "small groups, everyone helps" },
+              { de: "Dorf mit Familien, erste Arbeitsteilung", en: "village with families, first division of work" },
+            ]
+  - type: section
+    id: uebung
+    title:
+      de: "Übung"
+      en: "Practice"
+    blocks:
+      - type: ordering
+        id: dorf-ernte
+        text:
+          de: "Vom Feld zum Vorrat. Bringe die Schritte in die richtige Reihenfolge."
+          en: "From field to store. Put the steps in the right order."
+        items:
+          - { de: "Wald roden und den Boden lockern", en: "Clear forest and loosen the soil" }
+          - { de: "Getreide säen", en: "Sow grain" }
+          - { de: "Die Ernte einholen", en: "Bring in the harvest" }
+          - { de: "Das Korn in der Grube lagern", en: "Store the grain in the pit" }
+        explanation:
+          de: "Erst das Feld, dann Saat und Ernte, zuletzt der Vorrat für den Winter."
+          en: "First the field, then sowing and harvest, last the store for the winter."
+      - type: matching
+        id: dorf-teile
+        text:
+          de: "Ordne jedem Teil des Dorfes seine Aufgabe zu."
+          en: "Match each part of the village with its job."
+        pairs:
+          - { left: { de: "Feld", en: "Field" }, right: { de: "Getreide anbauen", en: "Growing grain" } }
+          - { left: { de: "Stall", en: "Pen" }, right: { de: "Tiere halten", en: "Keeping animals" } }
+          - {
+              left: { de: "Langhaus", en: "Longhouse" },
+              right: { de: "Wohnen und Vorräte lagern", en: "Living and storing supplies" },
+            }
+          - {
+              left: { de: "Vorratsgrube", en: "Storage pit" },
+              right: { de: "Ernte für den Winter aufbewahren", en: "Keeping the harvest for winter" },
+            }
+        distractors:
+          - { de: "Mammuts jagen", en: "Hunting mammoths" }
+        explanation:
+          de: "Jeder Teil des Dorfes hatte eine feste Aufgabe. Mammuts jagten die Bauern nicht mehr."
+          en: "Each part of the village had a fixed job. The farmers no longer hunted mammoths."
+      - type: multiple-choice
+        id: jung-merkmale
+        text:
+          de: "Welche Merkmale gehören zur Jungsteinzeit? Wähle alle richtigen."
+          en: "Which features belong to the New Stone Age? Choose all correct ones."
+        options:
+          - text: { de: "Feste Häuser in Dörfern", en: "Solid houses in villages" }
+            correct: true
+            info:
+              {
+                de: "Richtig: Wer sesshaft ist, baut feste Häuser.",
+                en: "Right: people who are settled build solid houses.",
+              }
+          - text: { de: "Getreide anbauen und ernten", en: "Growing and harvesting grain" }
+            correct: true
+            info: { de: "Richtig: Das ist der Ackerbau.", en: "Right: that is farming." }
+          - text: { de: "Ständig mit der Gruppe weiterziehen", en: "Constantly moving on with the group" }
+            correct: false
+            info:
+              {
+                de: "Falsch: Das war die Lebensweise der Jäger und Sammler.",
+                en: "Wrong: that was the way of life of hunters and gatherers.",
+              }
+          - text: { de: "Schafe und Ziegen halten", en: "Keeping sheep and goats" }
+            correct: true
+            info: { de: "Richtig: Das ist die Viehzucht.", en: "Right: that is herding." }
+        explanation:
+          de: "Ackerbau, Viehzucht und feste Häuser gehören zusammen."
+          en: "Farming, herding and solid houses belong together."
+      - type: true-false
+        id: alle-gleichzeitig
+        text:
+          de: "Stimmt das? Alle Menschen wurden zur selben Zeit Bauern."
+          en: "True or false? All people became farmers at the same time."
+        answer: false
+        explanation:
+          de: Falsch. Die ersten Bauern lebten im Vorderen Orient. Nach Mitteleuropa kam der Ackerbau Jahrtausende später. Manche Gruppen jagten und sammelten noch lange weiter.
+          en: False. The first farmers lived in the Near East. Farming came to central Europe thousands of years later. Some groups kept hunting and gathering for a long time.
+      - type: number
+        id: dauer-jungsteinzeit
+        text:
+          de: "Die Jungsteinzeit in Mitteleuropa dauerte von etwa 5500 v. Chr. bis etwa 2200 v. Chr. Wie viele Jahre waren das?"
+          en: "The New Stone Age in central Europe lasted from about 5500 BC to about 2200 BC. How many years was that?"
+        answer: 3300
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - {
+              answer: 7700,
+              message:
+                {
+                  de: "Du hast addiert. Beide Jahre liegen vor Christi Geburt, rechne den Unterschied.",
+                  en: "You added. Both years are before the birth of Christ; work out the difference.",
+                },
+            }
+        explanation:
+          de: "5500 minus 2200 ergibt 3300 Jahre. Auch die Jungsteinzeit dauerte sehr lang."
+          en: "5500 minus 2200 is 3300 years. The New Stone Age too lasted a very long time."
+      - type: single-choice
+        id: pfahlbau-schluss
+        text:
+          de: "In einem Seeboden findet man Holzpfähle, Tongefäße und Getreidekörner. Was schließt man am sichersten daraus?"
+          en: "In a lake bed you find wooden piles, clay pots and grains of grain. What can you conclude most safely?"
+        options:
+          - text:
+              {
+                de: "Dort lebten Menschen, die Getreide hatten und Gefäße herstellten.",
+                en: "People lived there who had grain and made pots.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig: Pfähle, Gefäße und Körner zeigen feste Wohnplätze mit Getreide.",
+                en: "Right: piles, pots and grains show settled places with grain.",
+              }
+          - text: { de: "Dort lebten nur Jäger.", en: "Only hunters lived there." }
+            correct: false
+            info:
+              {
+                de: "Getreidekörner und Gefäße sprechen eher für Bauern.",
+                en: "Grains and pots rather point to farmers.",
+              }
+          - text: { de: "Dort stand eine Stadt mit Mauern.", en: "A walled city stood there." }
+            correct: false
+            info:
+              {
+                de: "Für Städte mit Mauern gibt der Fund keinen Hinweis.",
+                en: "The find gives no hint of walled cities.",
+              }
+        explanation:
+          de: "Man schließt nur, was der Fund zeigt: Dorf, Getreide, Gefäße."
+          en: "You only conclude what the find shows: village, grain, pots."

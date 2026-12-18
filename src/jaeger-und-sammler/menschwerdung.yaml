@@ -49,10 +49,20 @@ blocks:
         nojs:
           de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Menschwerdung füllt fast die ganze Urgeschichte. Eingetragen: vor etwa 300 000 Jahren entsteht der Homo sapiens."
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Human evolution fills almost all of prehistory. Marked: about 300,000 years ago Homo sapiens appears."
+      - type: text
+        text:
+          de: "Eine **Quelle** stammt aus der Zeit, über die wir etwas wissen wollen. Eine **Darstellung** entsteht später und beruht auf Quellen. Bei jeder Quelle stellst du die Fragen der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum? Die Antworten stehen auf einem Kärtchen."
+          en: "A **source** comes from the time we want to know about. An **account** is made later and relies on sources. For every source you ask the questions of the **source lens**: What? Who? When? For whom? Why? The answers go on a card."
+      - type: definition
+        term: { de: "Quellenlupe", en: "Source lens" }
+        explanation:
+          de: "Die Fragen, die du an jede Quelle stellst, und das Kärtchen mit den Antworten."
+          en: "The questions you ask of every source, and the card with the answers."
       - type: table
         caption:
           de: "Quellenkärtchen: Knochenfunde aus Afrika"
           en: "Source card: bone finds from Africa"
+        header: [{ de: "Frage", en: "Question" }, { de: "Antwort", en: "Answer" }]
         rowHeaders: true
         rows:
           - [
@@ -90,7 +100,10 @@ blocks:
                 en: "They are what was left; they say nothing about a purpose.",
               },
             ]
-          - [{ de: "**Überrest oder Tradition?**", en: "**Remain or tradition?**" }, { de: "Überrest.", en: "Remain." }]
+          - [
+              { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
+              { de: "Überrest, unabsichtlich hinterlassen.", en: "Remain, left unintentionally." },
+            ]
   - type: section
     id: entwicklung
     title:
@@ -165,7 +178,7 @@ blocks:
           de: |
             Die Karte zeigt die Wege schematisch. Sie ist eine **Darstellung**, kein Fund: Forscher haben die Wege aus Knochen und Werkzeugen erschlossen. Die gestrichelten Pfeile zeigen die Richtung, die Zahlen stehen an den Zielen. Die Jahre sind grobe Schätzungen und ändern sich mit neuen Funden.
           en: |
-            The map shows the routes schematically. It is a **representation**, not a find: researchers worked out the routes from bones and tools. The dashed arrows show the direction, the numbers mark the goals. The years are rough estimates and change with new finds.
+            The map shows the routes schematically. It is an **account**, not a find: researchers worked out the routes from bones and tools. The dashed arrows show the direction, the numbers mark the goals. The years are rough estimates and change with new finds.
       - type: labelled-figure
         image: images/weltkarte-wege.svg
         legend: true
@@ -174,7 +187,7 @@ blocks:
           en: "Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America."
         caption:
           de: "Darstellung: Wege des Homo sapiens aus Afrika, vereinfacht gezeichnet."
-          en: "Representation: routes of Homo sapiens out of Africa, drawn in a simplified way."
+          en: "Account: routes of Homo sapiens out of Africa, drawn in a simplified way."
         source: { de: "eigene Zeichnung", en: "own drawing" }
         licence: CC0-1.0
         labels:
@@ -310,7 +323,7 @@ blocks:
         id: karte-lesen
         text:
           de: "Warum ist die Karte der Wege eine Darstellung und keine Quelle?"
-          en: "Why is the map of the routes a representation and not a source?"
+          en: "Why is the map of the routes an account and not a source?"
         options:
           - text:
               {
@@ -321,14 +334,14 @@ blocks:
             info:
               {
                 de: "Richtig: Eine Darstellung entsteht später und beruht auf Quellen.",
-                en: "Right: a representation is made later and relies on sources.",
+                en: "Right: a account is made later and relies on sources.",
               }
           - text: { de: "Weil sie Pfeile hat.", en: "Because it has arrows." }
             correct: false
             info:
               {
                 de: "Pfeile sagen nichts darüber, ob etwas Quelle oder Darstellung ist. Entscheidend ist, wann es entstand.",
-                en: "Arrows say nothing about whether something is a source or a representation. What matters is when it was made.",
+                en: "Arrows say nothing about whether something is a source or an account. What matters is when it was made.",
               }
           - text: { de: "Weil sie Afrika zeigt.", en: "Because it shows Africa." }
             correct: false
@@ -339,4 +352,4 @@ blocks:
               }
         explanation:
           de: Eine Quelle stammt aus der Zeit selbst, eine Darstellung entsteht später.
-          en: A source comes from the time itself, a representation is made later.
+          en: A source comes from the time itself, a account is made later.

@@ -58,7 +58,7 @@ blocks:
       - type: text
         text:
           de: "Die Bilder zeigen, wie Forschende sich das Feuermachen vorstellen. Sie beruhen auf Funden wie verkohltem Holz, Aschespuren und Feuerstellen. Die Zeichnungen sind Darstellungen von heute."
-          en: "The pictures show how researchers imagine making fire. They rely on finds such as charred wood, traces of ash and fireplaces. The drawings are representations from today."
+          en: "The pictures show how researchers imagine making fire. They rely on finds such as charred wood, traces of ash and fireplaces. The drawings are accounts from today."
       - type: figure
         image: images/feuer-1-zunder.svg
         alt:
@@ -66,7 +66,7 @@ blocks:
           en: "Drawing: dry grass, a heap of tinder and a fungus."
         caption:
           de: "**Schritt 1: Zunder vorbereiten.** Trockenes Gras, Rinde und ein Zunderpilz werden zerrieben. Sie fangen leicht Feuer. (Darstellung, heute gezeichnet.)"
-          en: "**Step 1: Prepare tinder.** Dry grass, bark and a tinder fungus are rubbed fine. They catch fire easily. (Representation, drawn today.)"
+          en: "**Step 1: Prepare tinder.** Dry grass, bark and a tinder fungus are rubbed fine. They catch fire easily. (Account, drawn today.)"
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: figure
@@ -76,7 +76,7 @@ blocks:
           en: "Drawing: two stones with sparks jumping onto the tinder."
         caption:
           de: "**Schritt 2: Funken schlagen.** Man schlägt Feuerstein auf ein Stück Schwefelkies (Pyrit). Dabei springen Funken. Auch Holz, das man schnell dreht, wird heiß. (Darstellung, heute gezeichnet.)"
-          en: "**Step 2: Strike sparks.** You strike flint against a piece of iron pyrite. Sparks fly. Wood that is spun fast also gets hot. (Representation, drawn today.)"
+          en: "**Step 2: Strike sparks.** You strike flint against a piece of iron pyrite. Sparks fly. Wood that is spun fast also gets hot. (Account, drawn today.)"
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: figure
@@ -86,7 +86,7 @@ blocks:
           en: "Drawing: a person blowing on a glowing point in the tinder."
         caption:
           de: "**Schritt 3: Glut anpusten.** Ein Funke fällt in den Zunder und glimmt. Vorsichtig hineinpusten macht aus der Glut eine kleine Flamme. (Darstellung, heute gezeichnet.)"
-          en: "**Step 3: Blow on the ember.** A spark falls into the tinder and glows. Blowing on it gently turns the ember into a small flame. (Representation, drawn today.)"
+          en: "**Step 3: Blow on the ember.** A spark falls into the tinder and glows. Blowing on it gently turns the ember into a small flame. (Account, drawn today.)"
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: figure
@@ -96,7 +96,7 @@ blocks:
           en: "Drawing: a fire made of branches stacked up."
         caption:
           de: "**Schritt 4: Äste nachlegen.** Nun legt man erst dünne, dann dicke Äste auf. Das Feuer brennt und wärmt die Gruppe. (Darstellung, heute gezeichnet.)"
-          en: "**Step 4: Add branches.** Now you add thin and then thick branches. The fire burns and warms the group. (Representation, drawn today.)"
+          en: "**Step 4: Add branches.** Now you add thin and then thick branches. The fire burns and warms the group. (Account, drawn today.)"
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: text
@@ -120,6 +120,7 @@ blocks:
         caption:
           de: "Quellenkärtchen: Die Schöninger Speere"
           en: "Source card: the Schöningen spears"
+        header: [{ de: "Frage", en: "Question" }, { de: "Antwort", en: "Answer" }]
         rowHeaders: true
         rows:
           - [
@@ -143,8 +144,11 @@ blocks:
             ]
           - [{ de: "**Warum?**", en: "**Why?**" }, { de: "Zum Jagen großer Tiere.", en: "For hunting large animals." }]
           - [
-              { de: "**Überrest oder Tradition?**", en: "**Remain or tradition?**" },
-              { de: "Überrest: Gegenstände von damals.", en: "Remain: objects from back then." },
+              { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
+              {
+                de: "Überrest, unabsichtlich: Gegenstände von damals.",
+                en: "Remain, unintentional: objects from back then.",
+              },
             ]
       - type: text
         text:
@@ -275,8 +279,8 @@ blocks:
   - type: section
     id: urteil
     title:
-      de: "Antwort auf die Leitfrage"
-      en: "Answer to the key question"
+      de: "Zurück zur Leitfrage"
+      en: "Back to the key question"
     blocks:
       - type: text
         text:

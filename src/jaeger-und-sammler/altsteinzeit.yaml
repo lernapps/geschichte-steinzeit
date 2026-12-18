@@ -53,11 +53,11 @@ blocks:
       - type: text
         text:
           de: |
-            Ira findet bei einem Ausflug einen Stein, der aussieht wie ein Tropfen mit scharfen Kanten. Eine Archäologin sagt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie. Ira darf ihn „befragen“.
+            Ira findet bei einem Ausflug einen Stein, der aussieht wie ein Tropfen mit scharfen Kanten. Eine Archäologin sagt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie. Ira darf ihn mit der **Quellenlupe** „befragen“: Sie notiert Was? Wer? Wann? Für wen? Warum?
 
             *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
           en: |
-            On a trip, Ira finds a stone shaped like a drop with sharp edges. An archaeologist says: that is a **hand axe**. Archaeologists dig up old things and interpret them. Ira may "question" it.
+            On a trip, Ira finds a stone shaped like a drop with sharp edges. An archaeologist says: that is a **hand axe**. Archaeologists dig up old things and interpret them. Ira may "question" it with the **source lens**: she notes What? Who? When? For whom? Why?
 
             *Ira is invented. The hand axe is an example of many real finds.*
       - type: figure
@@ -67,13 +67,14 @@ blocks:
           en: Drawing of a hand axe. The stone is shaped like a drop with the point at the top. Edges run over the whole surface where pieces were struck off.
         caption:
           de: "Zeichnung eines Faustkeils aus Feuerstein, nach einem typischen Fund. Das ist eine Darstellung des Fundes, nicht der Fund selbst."
-          en: "Drawing of a flint hand axe, based on a typical find. This is a representation of the find, not the find itself."
+          en: "Drawing of a flint hand axe, based on a typical find. This is an account of the find, not the find itself."
         source: { de: "eigene Zeichnung", en: "own drawing" }
         licence: CC0-1.0
       - type: table
         caption:
           de: "Quellenkärtchen: Der Faustkeil"
           en: "Source card: the hand axe"
+        header: [{ de: "Frage", en: "Question" }, { de: "Antwort", en: "Answer" }]
         rowHeaders: true
         rows:
           - [
@@ -106,10 +107,10 @@ blocks:
               { de: "Zum Schneiden, Schaben und Hacken.", en: "For cutting, scraping and chopping." },
             ]
           - [
-              { de: "**Überrest oder Tradition?**", en: "**Remain or tradition?**" },
+              { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
               {
-                de: "Überrest: ein Gegenstand von damals, nicht später erzählt.",
-                en: "Remain: an object from back then, not told later.",
+                de: "Überrest, unabsichtlich: ein Gegenstand von damals, nicht später erzählt.",
+                en: "Remain, unintentional: an object from back then, not told later.",
               },
             ]
   - type: section
@@ -127,7 +128,7 @@ blocks:
           en: |
             The hand axe does not say **who** made it, but it tells us a lot: the edges are sharp. The stone fits well in the hand. So people could work stone and plan before they struck.
 
-            Researchers put a picture together from many such finds. This picture is a **representation**: it comes from people today and can change when new finds turn up.
+            Researchers put a picture together from many such finds. This picture is an **account**: it comes from people today and can change when new finds turn up.
       - type: definition
         term: { de: "Faustkeil", en: "Hand axe" }
         explanation:
@@ -165,7 +166,7 @@ blocks:
           en: "Drawing of a camp: two tents made of hides with a fire between them. Three people sit and stand nearby."
         caption:
           de: "Darstellung: So könnte ein Lager von Jägern und Sammlern ausgesehen haben. Das Bild ist heute gezeichnet."
-          en: "Representation: This is how a camp of hunters and gatherers may have looked. The picture was drawn today."
+          en: "Account: This is how a camp of hunters and gatherers may have looked. The picture was drawn today."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: definition
@@ -229,7 +230,7 @@ blocks:
         id: darstellung-oder-quelle
         text:
           de: Welche dieser Dinge ist eine Darstellung und keine Quelle aus der Altsteinzeit?
-          en: Which of these is a representation and not a source from the Old Stone Age?
+          en: Which of these is an account and not a source from the Old Stone Age?
         options:
           - text:
               {
@@ -269,7 +270,7 @@ blocks:
               }
         explanation:
           de: Quellen stammen aus der Zeit selbst. Darstellungen entstehen später und beruhen auf Quellen.
-          en: Sources come from the time itself. Representations are made later and rely on sources.
+          en: Sources come from the time itself. Accounts are made later and rely on sources.
       - type: matching
         id: fund-und-schluss
         text:

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Bauern und Dörfer
+  en: Farmers and villages
+summary:
+  de: Menschen werden sesshaft. Du baust ein Dorf auf und urteilst, ob das eine Revolution war.
+  en: People settle down. You build a village and judge whether it was a revolution.
+pages: [wiederholung, jungsteinzeit, neolithische-revolution]

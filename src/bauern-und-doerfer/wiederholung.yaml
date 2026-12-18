@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [geschichte/was-ist-eine-revolution]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Was ist eine Revolution?** Ich kann erklären, was eine Revolution ist, und Ursachen, Anlass und Folgen einer Revolution unterscheiden.
+
+        Kurz gesagt: Eine **Revolution** ist ein tiefer Umbruch. Es gibt Ursachen, einen Anlass und Folgen. Eine Revolution muss nicht schnell sein.
+      en: |
+        Can you do this already? **What is a revolution?** I can explain what a revolution is and tell causes, trigger and consequences of a revolution apart.
+
+        In short: a **revolution** is a deep upheaval. There are causes, a trigger and consequences. A revolution does not have to be quick.
+  - type: self-test
+    question:
+      de: Was meint das Wort Revolution?
+      en: What does the word revolution mean?
+    options:
+      - text: { de: "Einen tiefen Umbruch", en: "A deep upheaval" }
+        correct: true
+        info: { de: "Richtig: Es geht um einen großen Wandel.", en: "Right: it is about a big change." }
+      - text: { de: "Ein kleines Fest", en: "A small party" }
+        correct: false
+        info: { de: "Falsch: Eine Revolution verändert viel.", en: "Wrong: a revolution changes a lot." }
