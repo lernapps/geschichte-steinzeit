@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { app-content-guide: 2, checks-pass: 6 }
+failedChecks: { app-content-guide: 2, checks-pass: 7 }
 ---
 
 # Plan: geschichte-steinzeit, first version
@@ -46,7 +46,7 @@ Kompetenz → Weg → Fehlvorstellung:
 - altsteinzeit: Fund (Faustkeil, Höhlenbild) → Quellenlupe → Schluss auf Leben; Fehlvorstellung „Höhlenmenschen wohnten nur in Höhlen / kämpften ständig mit Dinosauriern“.
 - feuer-und-werkzeuge: Schritte des Feuermachens ordnen, Werkzeug↔Nutzen zuordnen; Fehlvorstellung „Feuer erfand man nur zum Wärmen“.
 - jungsteinzeit: Dorf Schritt für Schritt aufbauen, Einsortieren; Fehlvorstellung „alle Menschen wurden gleichzeitig sesshaft“.
-- neolithische-revolution: beide Tabellenspalten vergleichen, Urteil begründen; Fehlvorstellung „Revolution = schneller Umsturz“ (hier: tiefer Wandel, der Jahrhunderte dauerte).
+- neolithische-revolution: beide Tabellenspalten vergleichen, Urteil begründen; Fehlvorstellung „Revolution = schneller Umsturz“ (hier: tiefer Wandel, der Jahrtausende dauerte).
 
 Scope: drin: Menschwerdung, Ausbreitung, Alt- und Jungsteinzeit, Feuer, Werkzeuge, Ackerbau, Dorf, Neolithische Revolution. Draußen: Mittelsteinzeit (nur Nebensatz), Metallzeiten, Hochkulturen (#501). Sprachen: de, en. Datenumfang: Vergleichstabelle mit vier Zeilen (Nahrung, Wohnen, Werkzeuge, Zusammenleben).
 

@@ -27,12 +27,12 @@ blocks:
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: -9500, bis: -2200, name: { de: Neolithische Revolution, en: Neolithic Revolution } }
+          abschnitt: { von: -9500, bis: -5500, name: { de: Neolithische Revolution, en: Neolithic Revolution } }
           ereignisse:
             - { name: { de: Erste Bauern im Vorderen Orient, en: First farmers in the Near East }, jahr: -9500 }
-            - { name: { de: Ötzi, en: Ötzi }, jahr: -3300 }
+            - { name: { de: "Ackerbau in Mitteleuropa", en: "Farming in central Europe" }, jahr: -5500 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Zeitleiste: von der Urgeschichte bis heute", en: "Timeline: from prehistory to today" }
             kaestchen: { de: "", en: "" }
             satz:
               de: "Zeitstrahl: Die Neolithische Revolution beginnt im Vorderen Orient um 9500 v. Chr. und erreicht Mitteleuropa um 5500 v. Chr. Sie dauert Jahrtausende."
@@ -48,8 +48,12 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. bis etwa 2200 v. Chr. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 3300 v. Chr. Ötzi."
-          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC to about 2200 BC. Marked: around 9500 BC the first farmers in the Near East, around 3300 BC Ötzi."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. Ackerbau in Mitteleuropa."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC farming in central Europe."
+      - type: text
+        text:
+          de: "Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen."
+          en: "The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources."
       - type: table
         caption:
           de: "Quellenkärtchen: Ötzi, der Mann aus dem Eis"
@@ -67,18 +71,27 @@ blocks:
           - [
               { de: "**Wer?**", en: "**Who?**" },
               {
-                de: "Ein Mann, der nicht aufgeschrieben wurde; wir kennen seinen Namen nicht, „Ötzi“ ist ein Spitzname.",
-                en: "A man who was not written down; we do not know his name, 'Ötzi' is a nickname.",
+                de: "Ein Mann, dessen Namen wir nicht kennen. „Ötzi“ ist ein Spitzname.",
+                en: "A man whose name we do not know. 'Ötzi' is a nickname.",
               },
             ]
-          - [{ de: "**Wann?**", en: "**When?**" }, { de: "Um 3300 v. Chr.", en: "Around 3300 BC." }]
+          - [
+              { de: "**Wann?**", en: "**When?**" },
+              {
+                de: "Um 3300 v. Chr. (genauer 3350 bis 3100 v. Chr.)",
+                en: "Around 3300 BC (more exactly 3350 to 3100 BC).",
+              },
+            ]
           - [
               { de: "**Für wen?**", en: "**For whom?**" },
               { de: "Für ihn selbst: Es war seine Ausrüstung.", en: "For himself: it was his own equipment." },
             ]
           - [
               { de: "**Warum?**", en: "**Why?**" },
-              { de: "Er trug, was er für den Weg brauchte.", en: "He carried what he needed for the journey." },
+              {
+                de: "Warum er unterwegs war, wissen wir nicht sicher. Forschende deuten die Ausrüstung als die für einen Weg im Gebirge.",
+                en: "We do not know for sure why he was travelling. Researchers read the equipment as that for a journey in the mountains.",
+              },
             ]
           - [
               { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
@@ -86,8 +99,8 @@ blocks:
             ]
       - type: text
         text:
-          de: "Ötzi lebte als Bauer der Jungsteinzeit mit Wissen der Jäger: Er hatte Getreide im Magen und war im Gebirge unterwegs, mit Bogen und Pfeilen. Das zeigt, wie Altes und Neues sich mischten."
-          en: "Ötzi lived as a farmer of the New Stone Age with the skills of hunters: he had grain in his stomach and travelled in the mountains with bow and arrows. This shows how old and new ways mixed."
+          de: "Ötzi aß Getreide und Fleisch. Er trug Bogen, Pfeile und ein Kupferbeil. Wovon er lebte, wissen wir nicht."
+          en: "Ötzi ate grain and meat. He carried a bow, arrows and a copper axe. We do not know what he lived on."
   - type: section
     id: folgen
     title:
@@ -97,17 +110,21 @@ blocks:
       - type: text
         text:
           de: |
-            Wer Getreide anbaut und Tiere hält, bekommt **Vorräte**. Vorräte kann man besitzen. So entstand **Besitz**, und manche hatten mehr als andere. Das führte auch zu **Streit** um Felder und Vorräte.
+            **Ursachen:** Nach der letzten Eiszeit wurde es wärmer. Wilde Getreidearten wuchsen reichlich, und manche Gruppen blieben länger an einem Ort. Warum genau sie begannen zu säen, wissen Forschende nicht sicher.
 
-            Nicht mehr jeder machte alles. Manche stellten Tongefäße her, andere webten oder pflügten. Man nennt das **Arbeitsteilung**.
+            **Folgen:** Wer Getreide anbaut und Tiere hält, bekommt **Vorräte**. So gab es mehr Besitz an Land, Vieh und Vorräten, und manche hatten mehr als andere. Funde wie Talheim zeigen Gewalt. Wie oft es Streit gab, wissen wir nicht.
 
-            Für die **Umwelt** hatte es Folgen: Wald wurde gerodet, der Boden ausgelaugt. Weil viele Menschen eng mit Tieren lebten, verbreiteten sich auch Krankheiten leichter.
+            Arbeit wurde stärker verteilt: Mit der Zeit gab es Töpfer, Weber und andere mit besonderem Können. Man nennt das **Arbeitsteilung**.
+
+            Für die **Umwelt** hatte es Folgen: Wald wurde gerodet. Der Boden gab nach Jahren weniger Ertrag. Weil viele Menschen eng mit Tieren lebten, verbreiteten sich Krankheiten leichter. Knochen zeigen oft: Bauern waren häufiger krank. Der Wandel brachte also nicht nur Vorteile.
           en: |
-            Anyone who grows grain and keeps animals gets **stores**. Stores can be owned. So **property** appeared, and some had more than others. This also led to **conflict** over fields and stores.
+            **Causes:** After the last ice age it got warmer. Wild grains grew in plenty, and some groups stayed longer in one place. Researchers do not know for sure why exactly they began to sow.
 
-            Not everyone did everything any more. Some made clay pots, others wove or ploughed. This is called **division of labour**.
+            **Consequences:** Anyone who grows grain and keeps animals gets **stores**. So there was more property in land, livestock and stores, and some had more than others. Finds such as Talheim show violence. We do not know how often there was conflict.
 
-            There were consequences for the **environment**: forest was cleared and the soil wore out. Because many people lived close to animals, diseases also spread more easily.
+            Work was shared out more: over time there were potters, weavers and others with special skills. This is called **division of labour**.
+
+            There were consequences for the **environment**: forest was cleared. After some years the soil gave less yield. Because many people lived close to animals, diseases spread more easily. Bones often show that farmers were ill more often. So the change did not bring only advantages.
       - type: table
         caption:
           de: "Vergleichstabelle, Teil 3: Folgen"
@@ -158,8 +175,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Darstellung (1936):** Childe nannte den Wandel „Revolution“, weil sich so viel auf einmal änderte: Nahrung, Wohnen, Arbeit, Besitz. **Gegenargument:** Der Wandel dauerte Jahrtausende. Er ging nicht über Nacht, und nicht alle machten mit. Beide Sichten stehen nebeneinander."
-          en: "**Account (1936):** Childe called the change a 'revolution' because so much changed at once: food, housing, work, property. **Counter-argument:** The change took thousands of years. It did not happen overnight, and not everyone joined in. Both views stand side by side."
+          de: "**Darstellung (1936):** Childe nannte den Wandel „Revolution“, weil die Menschen jetzt selbst Nahrung erzeugten und sich Bevölkerung und Gesellschaft stark veränderten. Heute sagen viele auch „neolithischer Übergang“. **Gegenargument:** Der Wandel dauerte Jahrtausende. Er ging nicht über Nacht, und nicht alle machten mit. Beide Sichten stehen nebeneinander."
+          en: "**Account (1936):** Childe called the change a 'revolution' because people now produced food themselves and population and society changed greatly. Today many also say 'Neolithic transition'. **Counter-argument:** The change took thousands of years. It did not happen overnight, and not everyone joined in. Both views stand side by side."
   - type: section
     id: uebung
     title:
@@ -242,8 +259,8 @@ blocks:
         options:
           - text:
               {
-                de: "Ja, wenn man den tiefen Wandel meint, auch wenn er Jahrtausende dauerte.",
-                en: "Yes, if you mean the deep change, even though it took thousands of years.",
+                de: "Ja, als Wort für einen tiefen Wandel, auch wenn er lange dauerte.",
+                en: "Yes, as a word for a deep change, even if it took long.",
               }
             correct: true
             info:
@@ -251,15 +268,27 @@ blocks:
                 de: "Richtig: Das Urteil nennt Grund und Einschränkung.",
                 en: "Right: this judgement gives the reason and the limit.",
               }
-          - text: { de: "Ja, weil alles in einer Woche geschah.", en: "Yes, because everything happened in one week." }
-            correct: false
-            info: { de: "Das stimmt nicht: Der Wandel war langsam.", en: "That is not true: the change was slow." }
-          - text: { de: "Nein, weil sich nichts änderte.", en: "No, because nothing changed." }
+          - text:
+              {
+                de: "Ja, weil sich alles in wenigen Jahren änderte.",
+                en: "Yes, because everything changed within a few years.",
+              }
             correct: false
             info:
               {
-                de: "Doch: Nahrung, Wohnen und Arbeit änderten sich stark.",
-                en: "On the contrary: food, housing and work changed greatly.",
+                de: "Das stimmt nicht: Der Wandel war langsam, er dauerte Jahrtausende.",
+                en: "That is not true: the change was slow.",
+              }
+          - text:
+              {
+                de: "Nein, weil sich nur der Wohnort änderte, nicht Nahrung und Arbeit.",
+                en: "No, because only the place of living changed, not food and work.",
+              }
+            correct: false
+            info:
+              {
+                de: "Doch: Nahrung, Wohnen und Arbeit änderten sich stark, nicht nur der Wohnort.",
+                en: "On the contrary: food, housing and work changed greatly, not only the place.",
               }
         explanation:
           de: "Ein gutes Urteil sagt, was für das Wort spricht und was dagegen."

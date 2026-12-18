@@ -14,15 +14,15 @@ Lernlandkarte Geschichte (lernapps.net/apps/map/geschichte/), Strang `urgeschich
 ## Competencies
 
 - Kapitel `jaeger-und-sammler`: Recap `wiederholung` (archaeologie, epochen); `menschwerdung`; `altsteinzeit` (Datei `jaeger-und-sammler/altsteinzeit.yaml`, Übungen darstellung-oder-quelle, fund-und-schluss, nur-hoehlen, jahrtausende, faustkeil-herstellen); `feuer-und-werkzeuge`.
-- Kapitel `bauern-und-doerfer`: Recap; `jungsteinzeit`; `neolithische-revolution`.
+- Kapitel `bauern-und-doerfer`: Recap `wiederholung` (was-ist-eine-revolution); `jungsteinzeit` (Dorf in vier Bildern, Tabelle mit beiden Spalten); `neolithische-revolution` (Ötzi-Kärtchen, Folgen, Urteil, Gegenwartsbezug). Übungen von `menschwerdung`, `feuer-und-werkzeuge` und Kapitel 2 stehen in den jeweiligen Seitendateien unter `uebung`.
 
 ## Content structure
 
-Sektionen mit festen ids: `einstieg` (Leitfrage, Zeitstrahl, Fund mit Quellenkärtchen), `lupe`, `leben`, `vergleich`, `uebung`. Eine Seite hat höchstens 350 Wörter Text. Leitfrage am Kapitelanfang, begründetes Urteil am Kapitelende.
+Sektionen mit festen ids: `einstieg` (Leitfrage, Zeitstrahl, Fund mit Quellenkärtchen), dann seitenspezifisch (`lupe`, `leben`, `feuer`, `werkzeuge`, `dorf`, `folgen`, `vergleich`), `uebung`, am Kapitelende `urteil` („Zurück zur Leitfrage“), am Ende `heute` („Und heute?“). Eine Seite hat höchstens 350 Wörter Text. Leitfrage am Kapitelanfang, begründetes Urteil am Kapitelende.
 
 ## Terminology
 
-„Fund“, „Quelle“ (Überrest) und „Darstellung“ (später gemacht) strikt trennen. „Altsteinzeit“, „Jungsteinzeit“, „Jäger und Sammler“, „sesshaft“. Figuren Ira und Tam sind erfunden. Fachwörter auf jeder Seite beim ersten Vorkommen erklären (`definition`, speist das Glossar). Jahre: „300 000 Jahre“, „10 000 v. Chr.“; Englisch „10,000 BC“.
+„Fund“, „Quelle“ (Überrest) und „Darstellung“ (später gemacht; Englisch „account“) strikt trennen. „Quellenlupe“ (Source lens) wird einmal als `definition` auf `menschwerdung` erklärt; ein Glossarbegriff nur einmal je App. „Altsteinzeit“, „Jungsteinzeit“, „Jäger und Sammler“, „sesshaft“. Figuren Ira und Tam sind erfunden. Fachwörter auf jeder Seite beim ersten Vorkommen erklären (`definition`, speist das Glossar). Jahre: „300 000 Jahre“, „10 000 v. Chr.“; Englisch „10,000 BC“.
 
 ## Exercise patterns
 

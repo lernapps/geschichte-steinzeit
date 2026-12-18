@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
 
-            Nach dieser Seite kannst du beschreiben, wie Menschen in der **Jungsteinzeit** als Bauern und Viehzüchter in Dörfern lebten. Die Jungsteinzeit folgt auf die Altsteinzeit. Tam ist ein erfundenes Kind aus einem solchen Dorf.
+            Nach dieser Seite kannst du beschreiben, wie Menschen in der **Jungsteinzeit** als Bauern und Viehzüchter in Dörfern lebten. Die Jungsteinzeit kommt nach der Altsteinzeit und der Mittelsteinzeit. Die Mittelsteinzeit dauerte in Mitteleuropa etwa von 9600 bis 5500 v. Chr.: Jäger und Sammler in einem wärmeren Klima. Ein **Pfahlbau** ist eine Siedlung am Seeufer, von der Holzpfähle im Boden erhalten sind. Ob die Häuser über dem Wasser standen, ist unsicher. Tam ist ein erfundenes Kind aus einem solchen Dorf.
           en: |
             **Key question: Was the change to village and field really a revolution?**
 
-            After this page you can describe how people lived in the **New Stone Age** as farmers and herders in villages. The New Stone Age follows the Old Stone Age. Tam is an invented child from such a village.
+            After this page you can describe how people lived in the **New Stone Age** as farmers and herders in villages. The New Stone Age comes after the Old Stone Age and the Middle Stone Age. The Middle Stone Age lasted in central Europe from about 9600 to 5500 BC: hunters and gatherers in a warmer climate. A **pile dwelling** is a settlement on a lakeshore of which wooden piles survive in the ground. Whether the houses stood over the water is uncertain. Tam is an invented child from such a village.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -33,7 +33,7 @@ blocks:
             - { name: { de: Ackerbau in Mitteleuropa, en: Farming in central Europe }, jahr: -5500 }
             - { name: { de: Ötzi, en: Ötzi }, jahr: -3300 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Zeitleiste: von der Urgeschichte bis heute", en: "Timeline: from prehistory to today" }
             kaestchen: { de: "", en: "" }
             satz:
               de: "Zeitstrahl: Die Jungsteinzeit in Mitteleuropa dauert von etwa 5500 v. Chr. bis etwa 2200 v. Chr. Ötzi lebt um 3300 v. Chr."
@@ -49,8 +49,12 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt am Ende der Urgeschichte, kurz vor der Schrift: in Mitteleuropa von etwa 5500 v. Chr. bis 2200 v. Chr. Eingetragen: um 5500 v. Chr. Ackerbau in Mitteleuropa, um 3300 v. Chr. Ötzi."
-          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies at the end of prehistory, shortly before writing: in central Europe from about 5500 BC to 2200 BC. Marked: around 5500 BC farming in central Europe, around 3300 BC Ötzi."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Im Vorderen Orient gibt es um 3000 v. Chr. schon Schrift, in Mitteleuropa noch lange nicht. Eingetragen: um 5500 v. Chr. Ackerbau in Mitteleuropa, um 3300 v. Chr. Ötzi."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. In the Near East there is writing by about 3000 BC, in central Europe not for a long time. Marked: around 5500 BC farming in central Europe, around 3300 BC Ötzi."
+      - type: text
+        text:
+          de: "Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen."
+          en: "The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources."
       - type: table
         caption:
           de: "Quellenkärtchen: Reste von Pfahlbauten"
@@ -68,15 +72,15 @@ blocks:
           - [
               { de: "**Wer?**", en: "**Who?**" },
               {
-                de: "Bauern der Jungsteinzeit und der späteren Zeit, unbekannt.",
-                en: "Farmers of the New Stone Age and later, unknown.",
+                de: "Bauern, die am Seeufer wohnten. Wir kennen sie nicht.",
+                en: "Farmers who lived on the lakeshore. We do not know them.",
               },
             ]
           - [
               { de: "**Wann?**", en: "**When?**" },
               {
-                de: "Je nach Dorf vor etwa 5000 bis 6000 Jahren.",
-                en: "Depending on the village about 5,000 to 6,000 years ago.",
+                de: "Meist vor etwa 6000 bis 3000 Jahren, je nach Siedlung.",
+                en: "Mostly about 6,000 to 3,000 years ago, depending on the settlement.",
               },
             ]
           - [
@@ -107,8 +111,8 @@ blocks:
           de: "Zeichnung: Reihen junger Getreidepflanzen und eine Hacke aus Holz."
           en: "Drawing: rows of young grain plants and a wooden hoe."
         caption:
-          de: "**Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald und lockern den Boden. Sie säen Getreide wie Einkorn und Emmer und ernten im Herbst. (Darstellung, heute gezeichnet.)"
-          en: "**Step 1: The field.** The farmers clear a piece of forest and loosen the soil. They sow grain such as einkorn and emmer and harvest in autumn. (Account, drawn today.)"
+          de: "**Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald und lockern den Boden. Sie säen Getreide wie Einkorn und Emmer (alte Weizenarten) und ernten im Herbst. (Darstellung, heute gezeichnet.)"
+          en: "**Step 1: The field.** The farmers clear a piece of forest and loosen the soil. They sow grain such as einkorn and emmer (old kinds of wheat) and harvest in autumn. (Account, drawn today.)"
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: figure
@@ -192,7 +196,10 @@ blocks:
           - [
               { de: "Zusammenleben", en: "Living together" },
               { de: "kleine Gruppen, alle helfen mit", en: "small groups, everyone helps" },
-              { de: "Dorf mit Familien, erste Arbeitsteilung", en: "village with families, first division of work" },
+              {
+                de: "Dorf mit Familien, stärkere Arbeitsteilung",
+                en: "village with families, stronger division of work",
+              },
             ]
   - type: section
     id: uebung
@@ -216,15 +223,12 @@ blocks:
       - type: matching
         id: dorf-teile
         text:
-          de: "Ordne jedem Teil des Dorfes seine Aufgabe zu."
-          en: "Match each part of the village with its job."
+          de: "Ordne jedem Teil des Dorfes seine Aufgabe zu. Eine Antwort passt zu keinem."
+          en: "Match each part of the village with its job. One answer fits none."
         pairs:
           - { left: { de: "Feld", en: "Field" }, right: { de: "Getreide anbauen", en: "Growing grain" } }
           - { left: { de: "Stall", en: "Pen" }, right: { de: "Tiere halten", en: "Keeping animals" } }
-          - {
-              left: { de: "Langhaus", en: "Longhouse" },
-              right: { de: "Wohnen und Vorräte lagern", en: "Living and storing supplies" },
-            }
+          - { left: { de: "Langhaus", en: "Longhouse" }, right: { de: "Wohnen", en: "Living" } }
           - {
               left: { de: "Vorratsgrube", en: "Storage pit" },
               right: { de: "Ernte für den Winter aufbewahren", en: "Keeping the harvest for winter" },
@@ -296,7 +300,7 @@ blocks:
         id: pfahlbau-schluss
         text:
           de: "In einem Seeboden findet man Holzpfähle, Tongefäße und Getreidekörner. Was schließt man am sichersten daraus?"
-          en: "In a lake bed you find wooden piles, clay pots and grains of grain. What can you conclude most safely?"
+          en: "In a lake bed you find wooden piles, clay pots and cereal grains. What can you conclude most safely?"
         options:
           - text:
               {
@@ -324,5 +328,5 @@ blocks:
                 en: "The find gives no hint of walled cities.",
               }
         explanation:
-          de: "Man schließt nur, was der Fund zeigt: Dorf, Getreide, Gefäße."
-          en: "You only conclude what the find shows: village, grain, pots."
+          de: "Man schließt nur, was der Fund zeigt: eine Siedlung mit Getreide und Gefäßen."
+          en: "You only conclude what the find shows: a settlement with grain and pots."

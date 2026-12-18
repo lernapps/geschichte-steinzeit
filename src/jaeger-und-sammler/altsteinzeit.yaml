@@ -32,10 +32,10 @@ blocks:
             - { name: { de: Schöninger Speere, en: Schöningen spears }, jahr: -300000 }
             - { name: { de: Ende der letzten Eiszeit, en: End of the last ice age }, jahr: -9700 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Zeitleiste: von der Urgeschichte bis heute", en: "Timeline: from prehistory to today" }
             kaestchen: { de: "", en: "" }
             satz:
-              de: "Zeitstrahl: Die Altsteinzeit beginnt vor etwa 2,6 Millionen Jahren und endet um 10 000 v. Chr. Sie liegt ganz in der Urgeschichte, lange vor der Schrift."
+              de: "Zeitstrahl: Die Altsteinzeit beginnt vor etwa 2,6 Millionen Jahren und endet um 10 000 v. Chr. Sie liegt ganz in der Urgeschichte, lange vor der Schrift."
               en: "Timeline: The Old Stone Age begins about 2.6 million years ago and ends around 10,000 BC. It lies entirely in prehistory, long before writing."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
@@ -48,16 +48,16 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere, um 9700 v. Chr. das Ende der letzten Eiszeit."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere, um 9700 v. Chr. das Ende der letzten Eiszeit."
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: about 300,000 years ago the Schöningen spears, around 9700 BC the end of the last ice age."
       - type: text
         text:
           de: |
-            Ira findet bei einem Ausflug einen Stein, der aussieht wie ein Tropfen mit scharfen Kanten. Eine Archäologin sagt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie. Ira darf ihn mit der **Quellenlupe** „befragen“: Sie notiert Was? Wer? Wann? Für wen? Warum?
+            Ira findet auf einem Ausflug einen Stein. Eine Archäologin sagt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie. Ira darf ihn mit der **Quellenlupe** „befragen“: Sie notiert Was? Wer? Wann? Für wen? Warum?
 
             *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
           en: |
-            On a trip, Ira finds a stone shaped like a drop with sharp edges. An archaeologist says: that is a **hand axe**. Archaeologists dig up old things and interpret them. Ira may "question" it with the **source lens**: she notes What? Who? When? For whom? Why?
+            On a trip Ira finds a stone. An archaeologist says: that is a **hand axe**. Archaeologists dig up old things and interpret them. Ira may "question" it with the **source lens**: she notes What? Who? When? For whom? Why?
 
             *Ira is invented. The hand axe is an example of many real finds.*
       - type: figure
@@ -70,6 +70,10 @@ blocks:
           en: "Drawing of a flint hand axe, based on a typical find. This is an account of the find, not the find itself."
         source: { de: "eigene Zeichnung", en: "own drawing" }
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Das **Quellenkärtchen** hält die Antworten der Quellenlupe fest. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht weitererzählt."
+          en: "The **source card** holds the answers of the source lens. A **remain** was left unintentionally, a **tradition** was told on purpose."
       - type: table
         caption:
           de: "Quellenkärtchen: Der Faustkeil"
@@ -91,7 +95,7 @@ blocks:
           - [
               { de: "**Wann?**", en: "**When?**" },
               {
-                de: "Vor sehr langer Zeit, bei vielen Funden vor mehr als 100 000 Jahren.",
+                de: "Vor sehr langer Zeit, bei vielen Funden vor mehr als 100 000 Jahren.",
                 en: "A very long time ago, for many finds more than 100,000 years ago.",
               },
             ]
@@ -104,7 +108,10 @@ blocks:
             ]
           - [
               { de: "**Warum?**", en: "**Why?**" },
-              { de: "Zum Schneiden, Schaben und Hacken.", en: "For cutting, scraping and chopping." },
+              {
+                de: "Wahrscheinlich zum Schneiden, Schaben und Hacken. Gebrauchsspuren zeigen das bei vielen Stücken.",
+                en: "Probably for cutting, scraping and chopping. Marks of use show this on many pieces.",
+              },
             ]
           - [
               { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
@@ -122,7 +129,7 @@ blocks:
       - type: text
         text:
           de: |
-            Der Faustkeil sagt nicht, **wer** ihn gemacht hat, aber er verrät viel: Die Kanten sind scharf. Der Stein liegt gut in der Hand. Die Menschen konnten also Stein bearbeiten und planen, bevor sie schlugen.
+            Der Faustkeil sagt nicht, **wer** ihn gemacht hat, aber er verrät viel: Die Menschen konnten also Stein bearbeiten und planen, bevor sie schlugen.
 
             Aus vielen solchen Funden setzen Forschende ein Bild zusammen. Dieses Bild ist eine **Darstellung**: Sie stammt von Menschen von heute und kann sich ändern, wenn es neue Funde gibt.
           en: |
@@ -150,15 +157,15 @@ blocks:
           de: |
             In der Altsteinzeit gab es keine Felder und keine festen Dörfer. Die Menschen lebten als **Jäger und Sammler**: Sie jagten Tiere, fischten und sammelten Beeren, Nüsse und Wurzeln. Wenn die Nahrung an einem Ort knapp wurde, zogen sie mit der Gruppe weiter.
 
-            Gewohnt haben sie in Zelten und Hütten aus Holz und Fell. Manchmal nutzten sie auch Höhlen. Eine Gruppe hatte vielleicht 20 bis 30 Menschen. Alle halfen mit. Es gab noch keine Berufe.
+            Gewohnt haben sie in Zelten und Hütten aus Holz und Fell. Manchmal nutzten sie auch Höhlen.  Aufgaben teilte man nach Alter und Können. Berufe gab es noch nicht.
 
-            Während der **Eiszeit** war es in Mitteleuropa sehr kalt. Gletscher bedeckten große Flächen. Tiere wie Mammut und Rentier lebten dort.
+            Die Altsteinzeit hatte Kaltzeiten und Warmzeiten. In den Kaltzeiten, der **Eiszeit**, war es in Mitteleuropa sehr kalt. Gletscher bedeckten große Flächen. Tiere wie Mammut und Rentier lebten dort.
           en: |
             In the Old Stone Age there were no fields and no permanent villages. People lived as **hunters and gatherers**: they hunted animals, fished and gathered berries, nuts and roots. When food became scarce in one place, the group moved on.
 
-            They lived in tents and huts made of wood and hides. Sometimes they also used caves. A group may have had 20 to 30 people. Everyone helped. There were no jobs yet.
+            They lived in tents and huts made of wood and hides. Sometimes they also used caves.  Jobs were shared by age and skill. There were no trades yet.
 
-            During the **ice age** it was very cold in central Europe. Glaciers covered large areas. Animals such as mammoth and reindeer lived there.
+            The Old Stone Age had cold periods and warm periods. In the cold periods, the **ice age**, it was very cold in central Europe. Glaciers covered large areas. Animals such as mammoth and reindeer lived there.
       - type: figure
         image: images/lager.svg
         alt:
@@ -177,12 +184,12 @@ blocks:
       - type: definition
         term: { de: "Eiszeit", en: "Ice age" }
         explanation:
-          de: Eine lange, sehr kalte Zeit, in der Gletscher große Teile der Erde bedecken.
-          en: A long, very cold period in which glaciers cover large parts of the Earth.
+          de: Eine lange, sehr kalte Zeit, in der Gletscher große Flächen bedecken. Dazwischen gab es Warmzeiten.
+          en: A long, very cold period in which glaciers cover large areas. In between there were warm periods.
       - type: definition
         term: { de: "Altsteinzeit", en: "Old Stone Age" }
         explanation:
-          de: Der älteste Teil der Steinzeit, von vor etwa 2,6 Millionen Jahren bis etwa 10 000 v. Chr.
+          de: Der älteste Teil der Steinzeit, von vor etwa 2,6 Millionen Jahren bis etwa 10 000 v. Chr.
           en: The oldest part of the Stone Age, from about 2.6 million years ago to about 10,000 BC.
   - type: section
     id: vergleich
@@ -218,7 +225,7 @@ blocks:
             ]
           - [
               { de: "Zusammenleben", en: "Living together" },
-              { de: "Kleine Gruppen, alle helfen mit", en: "Small groups, everyone helps" },
+              { de: "Kleine Gruppen, Aufgaben nach Alter und Können", en: "Small groups, jobs by age and skill" },
             ]
   - type: section
     id: uebung
@@ -229,7 +236,7 @@ blocks:
       - type: single-choice
         id: darstellung-oder-quelle
         text:
-          de: Welche dieser Dinge ist eine Darstellung und keine Quelle aus der Altsteinzeit?
+          de: Welches dieser Dinge ist eine Darstellung und keine Quelle aus der Altsteinzeit?
           en: Which of these is an account and not a source from the Old Stone Age?
         options:
           - text:
@@ -290,8 +297,12 @@ blocks:
               right: { de: Sie jagten Tiere., en: They hunted animals. },
             }
           - {
-              left: { de: Flöte aus einem Knochen, en: Flute made from a bone },
-              right: { de: Sie machten Musik., en: They made music. },
+              left:
+                {
+                  de: "Flöte aus einem Knochen, etwa 40 000 Jahre alt",
+                  en: "Flute made from a bone, about 40,000 years old",
+                },
+              right: { de: Menschen machten Musik., en: People made music. },
             }
         distractors:
           - { de: "Sie bauten Felder an.", en: "They grew crops." }
@@ -310,7 +321,7 @@ blocks:
       - type: number
         id: jahrtausende
         text:
-          de: Ein Fund ist 300 000 Jahre alt. Wie viele Jahrtausende sind das? (Ein Jahrtausend hat 1000 Jahre.)
+          de: Ein Fund ist 300 000 Jahre alt. Wie viele Jahrtausende sind das? (Ein Jahrtausend hat 1000 Jahre.)
           en: A find is 300,000 years old. How many millennia is that? (A millennium is 1,000 years.)
         answer: 300
         tolerance: 0
@@ -328,12 +339,12 @@ blocks:
               answer: 30,
               message:
                 {
-                  de: "Du hast durch 10 000 geteilt. Ein Jahrtausend sind 1000 Jahre.",
+                  de: "Du hast durch 10 000 geteilt. Ein Jahrtausend sind 1000 Jahre.",
                   en: "You divided by 10,000. A millennium is 1,000 years.",
                 },
             }
         explanation:
-          de: 300 000 geteilt durch 1000 ergibt 300. Die Altsteinzeit ist unvorstellbar lang.
+          de: 300 000 geteilt durch 1000 ergibt 300. Die Altsteinzeit ist unvorstellbar lang.
           en: 300,000 divided by 1,000 is 300. The Old Stone Age is unimaginably long.
       - type: ordering
         id: faustkeil-herstellen

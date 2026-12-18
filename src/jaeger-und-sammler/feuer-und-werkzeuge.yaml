@@ -31,10 +31,10 @@ blocks:
           ereignisse:
             - { name: { de: Schöninger Speere, en: Schöningen spears }, jahr: -300000 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Zeitleiste: von der Urgeschichte bis heute", en: "Timeline: from prehistory to today" }
             kaestchen: { de: "", en: "" }
             satz:
-              de: "Zeitstrahl: Feuer und Werkzeuge gehören in die Altsteinzeit. Die Schöninger Speere sind etwa 300 000 Jahre alt."
+              de: "Zeitstrahl: Feuer und Werkzeuge gehören in die Altsteinzeit. Die Schöninger Speere sind etwa 300 000 Jahre alt."
               en: "Timeline: Fire and tools belong to the Old Stone Age. The Schöningen spears are about 300,000 years old."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
@@ -47,7 +47,7 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Feuer und Werkzeuge liegen in der Altsteinzeit. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Feuer und Werkzeuge liegen in der Altsteinzeit. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere."
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Fire and tools lie in the Old Stone Age. Marked: about 300,000 years ago the Schöningen spears."
   - type: section
     id: feuer
@@ -57,8 +57,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Die Bilder zeigen, wie Forschende sich das Feuermachen vorstellen. Sie beruhen auf Funden wie verkohltem Holz, Aschespuren und Feuerstellen. Die Zeichnungen sind Darstellungen von heute."
-          en: "The pictures show how researchers imagine making fire. They rely on finds such as charred wood, traces of ash and fireplaces. The drawings are accounts from today."
+          de: "Die Bilder zeigen, wie Forschende sich das Feuermachen vorstellen. Sie beruhen auf Funden von Feuerstellen, auf Pyrit und Zunderpilz (zum Beispiel bei Ötzi) und auf Versuchen von heute. Menschen nutzten Feuer schon lange vor diesen Techniken. Die Zeichnungen sind Darstellungen von heute."
+          en: "The pictures show how researchers imagine making fire. They rely on finds of fireplaces, on pyrite and tinder fungus (for example with Ötzi) and on experiments today. People used fire long before these techniques. The drawings are accounts from today."
       - type: figure
         image: images/feuer-1-zunder.svg
         alt:
@@ -75,8 +75,8 @@ blocks:
           de: "Zeichnung: Zwei Steine, zwischen ihnen springen Funken auf den Zunder."
           en: "Drawing: two stones with sparks jumping onto the tinder."
         caption:
-          de: "**Schritt 2: Funken schlagen.** Man schlägt Feuerstein auf ein Stück Schwefelkies (Pyrit). Dabei springen Funken. Auch Holz, das man schnell dreht, wird heiß. (Darstellung, heute gezeichnet.)"
-          en: "**Step 2: Strike sparks.** You strike flint against a piece of iron pyrite. Sparks fly. Wood that is spun fast also gets hot. (Account, drawn today.)"
+          de: "**Schritt 2: Funken schlagen.** Man schlägt Feuerstein auf ein Stück Schwefelkies (Pyrit, ein Mineral). Dabei springen Funken. (Darstellung, heute gezeichnet.)"
+          en: "**Step 2: Strike sparks.** You strike flint against a piece of iron pyrite (a mineral). Sparks fly. Wood that is spun fast also gets hot. (Account, drawn today.)"
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: figure
@@ -102,9 +102,9 @@ blocks:
       - type: text
         text:
           de: |
-            Feuer gab Wärme und Licht. Es hielt Raubtiere fern. Gekochtes Essen war weicher und leichter zu verdauen. Am Feuer saß die Gruppe zusammen.
+            Feuer gab Wärme und Licht. Forschende vermuten: Es hielt wohl Raubtiere fern. Gekochtes Essen war weicher und leichter zu verdauen. Am Feuer saß die Gruppe zusammen.
           en: |
-            Fire gave warmth and light. It kept predators away. Cooked food was softer and easier to digest. The group sat together around the fire.
+            Fire gave warmth and light. Researchers think it kept predators away. Cooked food was softer and easier to digest. The group sat together around the fire.
       - type: definition
         term: { de: "Zunder", en: "Tinder" }
         explanation:
@@ -116,6 +116,10 @@ blocks:
       de: "Werkzeuge und Waffen"
       en: "Tools and weapons"
     blocks:
+      - type: text
+        text:
+          de: "Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen."
+          en: "The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources."
       - type: table
         caption:
           de: "Quellenkärtchen: Die Schöninger Speere"
@@ -133,11 +137,11 @@ blocks:
           - [
               { de: "**Wer?**", en: "**Who?**" },
               {
-                de: "Frühe Menschen, lange vor dem Homo sapiens in Europa.",
-                en: "Early humans, long before Homo sapiens in Europe.",
+                de: "Frühe Menschen, wohl Vorfahren der Neandertaler. Das war lange, bevor der Homo sapiens nach Europa kam.",
+                en: "Early humans, probably ancestors of the Neanderthals. That was long before Homo sapiens came to Europe.",
               },
             ]
-          - [{ de: "**Wann?**", en: "**When?**" }, { de: "Vor etwa 300 000 Jahren.", en: "About 300,000 years ago." }]
+          - [{ de: "**Wann?**", en: "**When?**" }, { de: "Vor etwa 300 000 Jahren.", en: "About 300,000 years ago." }]
           - [
               { de: "**Für wen?**", en: "**For whom?**" },
               { de: "Für die Jagdgruppe selbst.", en: "For the hunting group itself." },
@@ -153,9 +157,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Speere zeigen: Die Menschen planten die Jagd, arbeiteten Holz und jagten gemeinsam. Mit **Waffen** und **Werkzeugen** kamen sie an mehr Nahrung, Felle und Knochen.
+            Die Speere deuten darauf hin: Die Menschen planten die Jagd, arbeiteten Holz und jagten wohl gemeinsam. Mit **Waffen** und **Werkzeugen** kamen sie an mehr Nahrung, Felle und Knochen.
           en: |
-            The spears show: people planned the hunt, worked wood and hunted together. With **weapons** and **tools** they got more food, hides and bones.
+            The spears suggest that people planned the hunt, worked wood and probably hunted together. With **weapons** and **tools** they got more food, hides and bones.
       - type: table
         caption:
           de: "Werkzeuge der Altsteinzeit und wofür man sie nutzte"
@@ -238,10 +242,14 @@ blocks:
                 de: "Richtig: Gegartes Essen ist weicher und leichter zu verdauen.",
                 en: "Right: cooked food is softer and easier to digest.",
               }
-          - text: { de: "Es hielt Raubtiere fern.", en: "It kept predators away." }
+          - text: { de: "Es hielt wohl Raubtiere fern.", en: "It kept predators away." }
             correct: true
-            info: { de: "Richtig: Wilde Tiere meiden das Feuer.", en: "Right: wild animals avoid fire." }
-          - text: { de: "Die Gruppe konnte abends zusammensitzen.", en: "The group could sit together in the evening." }
+            info: { de: "Richtig: Wilde Tiere meiden meist das Feuer.", en: "Right: wild animals avoid fire." }
+          - text:
+              {
+                de: "Die Gruppe konnte sich abends am Feuer treffen.",
+                en: "The group could meet at the fire in the evening.",
+              }
             correct: true
             info: { de: "Richtig: Das Feuer gab Licht und Wärme.", en: "Right: the fire gave light and warmth." }
           - text: { de: "Man baute damit Felder an.", en: "People used it to grow crops." }
@@ -289,8 +297,8 @@ blocks:
       - type: multiple-choice
         id: urteil-belege
         text:
-          de: "Welche Belege stützen die Antwort, dass Jäger und Sammler ihr Leben planten und in Gruppen organisierten? Wähle alle."
-          en: "Which pieces of evidence support the answer that hunters and gatherers planned their lives and organised themselves in groups? Choose all."
+          de: "Welche Funde sprechen dafür, dass Jäger und Sammler ihr Leben planten und in Gruppen lebten? Wähle alle."
+          en: "Which finds speak for the idea that hunters and gatherers planned their lives and lived in groups? Choose all."
         options:
           - text:
               {
@@ -305,8 +313,8 @@ blocks:
               }
           - text:
               {
-                de: "Feuerstellen zeigen, dass die Gruppe zusammensaß.",
-                en: "Fireplaces show that the group sat together.",
+                de: "Feuerstellen sprechen dafür, dass Menschen sich dort trafen.",
+                en: "Fireplaces speak for people meeting there.",
               }
             correct: true
             info:
