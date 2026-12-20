@@ -69,6 +69,8 @@ Feuer gab Wärme und Licht. Forschende vermuten: Es hielt wohl Raubtiere fern. G
 
 Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
 
+Bild: Foto mehrerer langer, dünner Holzspeere nebeneinander auf schwarzem Grund, mit Maßstab und Nummern I bis VII und X. Darunter einige kurze Holzstücke. Bildunterschrift: Original-Funde: Holzspeere aus Schöningen in Niedersachsen, rund 300 000 Jahre alt, mit Maßstab fotografiert.
+
 Quellenkärtchen: Die Schöninger Speere:
 - Frage | Antwort
 - **Was?** | Holzspeere, etwa zwei Meter lang, bei Schöningen in Niedersachsen ausgegraben. Dabei lagen Pferdeknochen mit Schnittspuren.
@@ -86,6 +88,8 @@ Werkzeuge der Altsteinzeit und wofür man sie nutzte:
 - Speer | Holz, später mit Steinspitze | Jagen
 - Nadel | Knochen | Felle zu Kleidung nähen
 - Schaber | Stein | Felle säubern
+
+Bild: Foto einer dünnen, hellen Knochenflöte auf einem dunklen Polster in einer Museumsvitrine. Bildunterschrift: Original-Fund: Flöte aus einem Gänsegeierknochen aus der Höhle Hohle Fels auf der Schwäbischen Alb, rund 40 000 Jahre alt. Foto im Urgeschichtlichen Museum Blaubeuren.
 
 - **Werkzeug**: Ein Gegenstand, den Menschen zum Arbeiten machen und benutzen.
 

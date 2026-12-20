@@ -49,6 +49,8 @@ Nach dieser Seite kannst du erklären, warum man den Übergang zur Sesshaftigkei
 
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. Ackerbau in Mitteleuropa.
 
+Bild: Foto eines kleinen Kupferbeils mit trapezförmiger Klinge in einer Museumsvitrine. Darunter eine Beschriftungstafel. Bildunterschrift: Original-Fund: Das Kupferbeil von Ötzi, 3300 bis 3100 v. Chr., im Südtiroler Archäologiemuseum in Bozen.
+
 Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
 
 Quellenkärtchen: Ötzi, der Mann aus dem Eis:

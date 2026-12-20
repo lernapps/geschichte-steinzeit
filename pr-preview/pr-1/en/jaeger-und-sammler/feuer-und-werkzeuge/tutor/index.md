@@ -69,6 +69,8 @@ Fire gave warmth and light. Researchers think it kept predators away. Cooked foo
 
 The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
 
+Picture: Photo of several long thin wooden spears next to each other on a black ground, with scale and numbers I to VII and X. Below them some short pieces of wood. Caption: Original finds: wooden spears from Schöningen in Lower Saxony, about 300,000 years old, photographed with a scale.
+
 Source card: the Schöningen spears:
 - Question | Answer
 - **What?** | Wooden spears about two metres long, dug up near Schöningen in Lower Saxony. Horse bones with cut marks lay with them.
@@ -86,6 +88,8 @@ Tools of the Old Stone Age and what they were used for:
 - Spear | Wood, later with a stone point | Hunting
 - Needle | Bone | Sewing hides into clothes
 - Scraper | Stone | Cleaning hides
+
+Picture: Photo of a thin pale bone flute on a dark cushion in a museum case. Caption: Original find: flute made from a griffon vulture bone from the cave Hohle Fels in the Swabian Jura, about 40,000 years old. Photo in the Museum of Prehistory in Blaubeuren.
 
 - **Tool**: An object that people make and use to do work.
 

@@ -53,15 +53,15 @@ Ira findet auf einem Ausflug einen Stein. Eine Archäologin sagt: Das ist ein **
 
 *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
 
-Bild: Zeichnung eines Faustkeils. Der Stein hat die Form eines Tropfens, die Spitze zeigt nach oben. Über die ganze Fläche laufen Kanten, an denen Stücke abgeschlagen wurden. Bildunterschrift: Zeichnung eines Faustkeils aus Feuerstein, nach einem typischen Fund. Das ist eine Darstellung des Fundes, nicht der Fund selbst.
+Bild: Foto von zwei Faustkeilen aus Feuerstein in einer Museumsvitrine. Beide sind tropfenförmig und haben viele abgeschlagene Kanten. Bildunterschrift: Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre.
 
 Das **Quellenkärtchen** hält die Antworten der Quellenlupe fest. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht weitererzählt.
 
 Quellenkärtchen: Der Faustkeil:
 - Frage | Antwort
-- **Was?** | Ein Faustkeil aus Feuerstein, ein Sachfund.
+- **Was?** | Zwei Faustkeile aus Feuerstein, in Italien gefunden und im Museum fotografiert.
 - **Wer?** | Unbekannte Menschen der Altsteinzeit haben ihn gemacht.
-- **Wann?** | Vor sehr langer Zeit, bei vielen Funden vor mehr als 100 000 Jahren.
+- **Wann?** | Vor sehr langer Zeit, mehr als 300 000 Jahre.
 - **Für wen?** | Für die Gruppe selbst, sie nutzte ihn im Alltag.
 - **Warum?** | Wahrscheinlich zum Schneiden, Schaben und Hacken. Gebrauchsspuren zeigen das bei vielen Stücken.
 - **Überrest oder Tradition?** | Überrest, unabsichtlich: ein Gegenstand von damals, nicht später erzählt.
@@ -71,6 +71,10 @@ Quellenkärtchen: Der Faustkeil:
 Der Faustkeil sagt nicht, **wer** ihn gemacht hat, aber er verrät viel: Die Menschen konnten also Stein bearbeiten und planen, bevor sie schlugen.
 
 Aus vielen solchen Funden setzen Forschende ein Bild zusammen. Dieses Bild ist eine **Darstellung**: Sie stammt von Menschen von heute und kann sich ändern, wenn es neue Funde gibt.
+
+Auch Bilder sind Funde. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände.
+
+Bild: Foto eines gemalten Pferdes mit schwarzer Mähne und braunem Körper auf hellem Fels. Daneben Linien und Striche. Bildunterschrift: Nachbildung (Replik) eines Pferdes aus der Höhle von Lascaux in Frankreich, im Museum in Brünn fotografiert. Das Original wurde um 17 000 v. Chr. gemalt. Die Nachbildung ist selbst eine Darstellung von heute.
 
 - **Faustkeil**: Ein Werkzeug aus Stein, an beiden Seiten scharf geschlagen. Man hielt es in der Faust.
 

@@ -53,15 +53,15 @@ On a trip Ira finds a stone. An archaeologist says: that is a **hand axe**. Arch
 
 *Ira is invented. The hand axe is an example of many real finds.*
 
-Picture: Drawing of a hand axe. The stone is shaped like a drop with the point at the top. Edges run over the whole surface where pieces were struck off. Caption: Drawing of a flint hand axe, based on a typical find. This is an account of the find, not the find itself.
+Picture: Photo of two flint hand axes in a museum case. Both are drop-shaped and have many struck-off edges. Caption: Original finds: two flint hand axes found in the Abruzzo region in Italy, now in the museum in Chieti. They are very old, more than 300,000 years.
 
 The **source card** holds the answers of the source lens. A **remain** was left unintentionally, a **tradition** was told on purpose.
 
 Source card: the hand axe:
 - Question | Answer
-- **What?** | A flint hand axe, a find of an object.
+- **What?** | Two flint hand axes, found in Italy and photographed in a museum.
 - **Who?** | Unknown people of the Old Stone Age made it.
-- **When?** | A very long time ago, for many finds more than 100,000 years ago.
+- **When?** | A very long time ago, more than 300,000 years.
 - **For whom?** | For the group itself, who used it in daily life.
 - **Why?** | Probably for cutting, scraping and chopping. Marks of use show this on many pieces.
 - **Unintentional or intentional?** | Remain, unintentional: an object from back then, not told later.
@@ -71,6 +71,10 @@ Source card: the hand axe:
 The hand axe does not say **who** made it, but it tells us a lot: the edges are sharp. The stone fits well in the hand. So people could work stone and plan before they struck.
 
 Researchers put a picture together from many such finds. This picture is an **account**: it comes from people today and can change when new finds turn up.
+
+Pictures are finds too. People of the late Old Stone Age painted animals on cave walls.
+
+Picture: Photo of a painted horse with a black mane and a brown body on pale rock. Lines and strokes beside it. Caption: Replica of a horse from the cave of Lascaux in France, photographed in the museum in Brno. The original was painted around 17,000 BC. The replica is itself an account made today.
 
 - **Hand axe**: A tool made of stone, struck sharp on both sides. People held it in the fist.
 

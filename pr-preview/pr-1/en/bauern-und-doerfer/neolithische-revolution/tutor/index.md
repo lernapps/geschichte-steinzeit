@@ -49,6 +49,8 @@ After this page you can explain why the change to a settled life is called the *
 
 Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC farming in central Europe.
 
+Picture: Photo of a small copper axe with a trapezoid blade in a museum case. A label plate is below it. Caption: Original find: Ötzi's copper axe, 3300 to 3100 BC, in the South Tyrol Museum of Archaeology in Bolzano.
+
 The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
 
 Source card: Ötzi, the man from the ice:
