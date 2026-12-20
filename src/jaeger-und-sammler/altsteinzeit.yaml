@@ -183,16 +183,16 @@ blocks:
           de: Auch Bilder sind Funde. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände.
           en: Pictures are finds too. People of the late Old Stone Age painted animals on cave walls.
       - type: figure
-        image: images/lascaux-pferd.jpg
+        image: images/altamira-bisons.jpg
         alt:
-          de: Foto eines gemalten Pferdes mit schwarzer Mähne und braunem Körper auf hellem Fels. Daneben Linien und Striche.
-          en: Photo of a painted horse with a black mane and a brown body on pale rock. Lines and strokes beside it.
+          de: Foto eines Höhlengewölbes mit gemalten Bisons in Rot, Braun und Schwarz auf hellem Fels.
+          en: Photo of a cave ceiling with painted bison in red, brown and black on pale rock.
         caption:
-          de: Nachbildung (Replik) eines Pferdes aus der Höhle von Lascaux in Frankreich, im Museum in Brünn fotografiert. Das Original wurde um 17 000 v. Chr. gemalt. Die Nachbildung ist selbst eine Darstellung von heute.
-          en: Replica of a horse from the cave of Lascaux in France, photographed in the museum in Brno. The original was painted around 17,000 BC. The replica is itself an account made today.
-        source: https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG
-        author: HTO
-        licence: gemeinfrei
+          de: "Original-Fund: Deckengemälde mit Bisons in der Höhle von Altamira in Spanien. Die Malereien sind etwa 15 000 bis 20 000 Jahre alt. Foto von 1959."
+          en: "Original find: ceiling painting of bison in the cave of Altamira in Spain. The paintings are about 15,000 to 20,000 years old. Photo from 1959."
+        source: https://commons.wikimedia.org/wiki/File:Altamira_Nordspanien_Pr%C3%A4historische_H%C3%B6hlenmalerei_Deckengem%C3%A4lde_UniDiaVerlag_Nr._41501.tif
+        author: Lissy Burges (Uni Dia Verlag)
+        licence: CC-BY-SA-4.0
       - type: definition
         term:
           de: Faustkeil
