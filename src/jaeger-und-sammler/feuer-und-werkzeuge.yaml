@@ -171,6 +171,17 @@ blocks:
         text:
           de: Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
           en: The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
+      - type: figure
+        image: images/schoeninger-speere.jpg
+        alt:
+          de: Foto mehrerer langer, dünner Holzspeere nebeneinander auf schwarzem Grund, mit Maßstab und Nummern I bis VII und X. Darunter einige kurze Holzstücke.
+          en: Photo of several long thin wooden spears next to each other on a black ground, with scale and numbers I to VII and X. Below them some short pieces of wood.
+        caption:
+          de: "Original-Funde: Holzspeere aus Schöningen in Niedersachsen, rund 300 000 Jahre alt, mit Maßstab fotografiert."
+          en: "Original finds: wooden spears from Schöningen in Lower Saxony, about 300,000 years old, photographed with a scale."
+        source: https://commons.wikimedia.org/wiki/File:Sch%C3%B6ningen_wooden_artifacts_Lower_Palaeolithic.jpg
+        author: Matthias Vogel
+        licence: CC-BY-4.0
       - type: table
         caption:
           de: "Quellenkärtchen: Die Schöninger Speere"
@@ -253,6 +264,17 @@ blocks:
               en: Stone
             - de: Felle säubern
               en: Cleaning hides
+      - type: figure
+        image: images/hohle-fels-floete.jpg
+        alt:
+          de: Foto einer dünnen, hellen Knochenflöte auf einem dunklen Polster in einer Museumsvitrine.
+          en: Photo of a thin pale bone flute on a dark cushion in a museum case.
+        caption:
+          de: "Original-Fund: Flöte aus einem Gänsegeierknochen aus der Höhle Hohle Fels auf der Schwäbischen Alb, rund 40 000 Jahre alt. Foto im Urgeschichtlichen Museum Blaubeuren."
+          en: "Original find: flute made from a griffon vulture bone from the cave Hohle Fels in the Swabian Jura, about 40,000 years old. Photo in the Museum of Prehistory in Blaubeuren."
+        source: https://commons.wikimedia.org/wiki/File:Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg
+        author: Tomatenpflanze
+        licence: CC-BY-SA-4.0
       - type: definition
         term:
           de: Werkzeug

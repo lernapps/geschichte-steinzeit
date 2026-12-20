@@ -107,16 +107,15 @@ blocks:
 
             '
       - type: figure
-        image: images/faustkeil.svg
+        image: images/faustkeile-chieti.jpg
         alt:
-          de: Zeichnung eines Faustkeils. Der Stein hat die Form eines Tropfens, die Spitze zeigt nach oben. Über die ganze Fläche laufen Kanten, an denen Stücke abgeschlagen wurden.
-          en: Drawing of a hand axe. The stone is shaped like a drop with the point at the top. Edges run over the whole surface where pieces were struck off.
+          de: Foto von zwei Faustkeilen aus Feuerstein in einer Museumsvitrine. Beide sind tropfenförmig und haben viele abgeschlagene Kanten.
+          en: Photo of two flint hand axes in a museum case. Both are drop-shaped and have many struck-off edges.
         caption:
-          de: Zeichnung eines Faustkeils aus Feuerstein, nach einem typischen Fund. Das ist eine Darstellung des Fundes, nicht der Fund selbst.
-          en: Drawing of a flint hand axe, based on a typical find. This is an account of the find, not the find itself.
-        source:
-          de: eigene Zeichnung
-          en: own drawing
+          de: "Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre."
+          en: "Original finds: two flint hand axes found in the Abruzzo region in Italy, now in the museum in Chieti. They are very old, more than 300,000 years."
+        source: https://commons.wikimedia.org/wiki/File:Paleolithic_hand_axes_-_Chieti_Museum_of_Biomedical_Sciences.jpg
+        author: Cats' photos
         licence: CC0-1.0
       - type: text
         text:
@@ -135,16 +134,16 @@ blocks:
         rows:
           - - de: "**Was?**"
               en: "**What?**"
-            - de: Ein Faustkeil aus Feuerstein, ein Sachfund.
-              en: A flint hand axe, a find of an object.
+            - de: Zwei Faustkeile aus Feuerstein, in Italien gefunden und im Museum fotografiert.
+              en: Two flint hand axes, found in Italy and photographed in a museum.
           - - de: "**Wer?**"
               en: "**Who?**"
             - de: Unbekannte Menschen der Altsteinzeit haben ihn gemacht.
               en: Unknown people of the Old Stone Age made it.
           - - de: "**Wann?**"
               en: "**When?**"
-            - de: Vor sehr langer Zeit, bei vielen Funden vor mehr als 100 000 Jahren.
-              en: A very long time ago, for many finds more than 100,000 years ago.
+            - de: Vor sehr langer Zeit, mehr als 300 000 Jahre.
+              en: A very long time ago, more than 300,000 years.
           - - de: "**Für wen?**"
               en: "**For whom?**"
             - de: Für die Gruppe selbst, sie nutzte ihn im Alltag.
@@ -179,6 +178,21 @@ blocks:
             Researchers put a picture together from many such finds. This picture is an **account**: it comes from people today and can change when new finds turn up.
 
             "
+      - type: text
+        text:
+          de: Auch Bilder sind Funde. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände.
+          en: Pictures are finds too. People of the late Old Stone Age painted animals on cave walls.
+      - type: figure
+        image: images/lascaux-pferd.jpg
+        alt:
+          de: Foto eines gemalten Pferdes mit schwarzer Mähne und braunem Körper auf hellem Fels. Daneben Linien und Striche.
+          en: Photo of a painted horse with a black mane and a brown body on pale rock. Lines and strokes beside it.
+        caption:
+          de: Nachbildung (Replik) eines Pferdes aus der Höhle von Lascaux in Frankreich, im Museum in Brünn fotografiert. Das Original wurde um 17 000 v. Chr. gemalt. Die Nachbildung ist selbst eine Darstellung von heute.
+          en: Replica of a horse from the cave of Lascaux in France, photographed in the museum in Brno. The original was painted around 17,000 BC. The replica is itself an account made today.
+        source: https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG
+        author: HTO
+        licence: gemeinfrei
       - type: definition
         term:
           de: Faustkeil

@@ -90,6 +90,17 @@ blocks:
         nojs:
           de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. Ackerbau in Mitteleuropa."
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC farming in central Europe."
+      - type: figure
+        image: images/oetzi-kupferbeil.jpg
+        alt:
+          de: Foto eines kleinen Kupferbeils mit trapezförmiger Klinge in einer Museumsvitrine. Darunter eine Beschriftungstafel.
+          en: Photo of a small copper axe with a trapezoid blade in a museum case. A label plate is below it.
+        caption:
+          de: "Original-Fund: Das Kupferbeil von Ötzi, 3300 bis 3100 v. Chr., im Südtiroler Archäologiemuseum in Bozen."
+          en: "Original find: Ötzi's copper axe, 3300 to 3100 BC, in the South Tyrol Museum of Archaeology in Bolzano."
+        source: https://commons.wikimedia.org/wiki/File:Iceman%27s_Copper_Axe.jpg
+        author: Александр Лаптев
+        licence: CC-BY-SA-4.0
       - type: text
         text:
           de: Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
