@@ -74,7 +74,7 @@ Researchers put a picture together from many such finds. This picture is an **ac
 
 Pictures are finds too. People of the late Old Stone Age painted animals on cave walls.
 
-Picture: Photo of a painted horse with a black mane and a brown body on pale rock. Lines and strokes beside it. Caption: Replica of a horse from the cave of Lascaux in France, photographed in the museum in Brno. The original was painted around 17,000 BC. The replica is itself an account made today.
+Picture: Photo of a cave ceiling with painted bison in red, brown and black on pale rock. Caption: Original find: ceiling painting of bison in the cave of Altamira in Spain. The paintings are about 15,000 to 20,000 years old. Photo from 1959.
 
 - **Hand axe**: A tool made of stone, struck sharp on both sides. People held it in the fist.
 

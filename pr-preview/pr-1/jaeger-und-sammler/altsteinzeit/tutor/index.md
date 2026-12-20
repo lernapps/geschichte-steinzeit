@@ -74,7 +74,7 @@ Aus vielen solchen Funden setzen Forschende ein Bild zusammen. Dieses Bild ist e
 
 Auch Bilder sind Funde. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände.
 
-Bild: Foto eines gemalten Pferdes mit schwarzer Mähne und braunem Körper auf hellem Fels. Daneben Linien und Striche. Bildunterschrift: Nachbildung (Replik) eines Pferdes aus der Höhle von Lascaux in Frankreich, im Museum in Brünn fotografiert. Das Original wurde um 17 000 v. Chr. gemalt. Die Nachbildung ist selbst eine Darstellung von heute.
+Bild: Foto eines Höhlengewölbes mit gemalten Bisons in Rot, Braun und Schwarz auf hellem Fels. Bildunterschrift: Original-Fund: Deckengemälde mit Bisons in der Höhle von Altamira in Spanien. Die Malereien sind etwa 15 000 bis 20 000 Jahre alt. Foto von 1959.
 
 - **Faustkeil**: Ein Werkzeug aus Stein, an beiden Seiten scharf geschlagen. Man hielt es in der Faust.
 
