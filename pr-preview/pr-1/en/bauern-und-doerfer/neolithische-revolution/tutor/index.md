@@ -92,9 +92,9 @@ Comparison table, part 3: consequences:
 
 - Exercise `ursache-folge` (below)
 
-- Exercise `spalte-jung` (below)
+- Exercise `folgen-zuordnen` (below)
 
-- Exercise `revolution-schnell` (below)
+- Exercise `revolution-dauer` (below)
 
 - Exercise `urteil-belege` (below)
 
@@ -112,41 +112,47 @@ Today too, bread, milk and meat come from fields and barns. We live in villages 
 - Explanation: Farming and herding create stores, stores become property, property leads to conflict.
 - Link: [../?via=tutor#ursache-folge](../?via=tutor#ursache-folge)
 
-### Exercise spalte-jung
+### Exercise folgen-zuordnen
 
-- Task: Match each feature with how it was in the New Stone Age.
+- Task: Match each feature with what changed in the New Stone Age compared with the Old Stone Age.
 - Answer format: match each item on the left with one on the right
-- Solution: Food – Growing grain, keeping animals; Housing – solid houses in a village; Work – Division of labour
-- Explanation: Hunting, fishing and gathering belong to the Old Stone Age.
-- Link: [../?via=tutor#spalte-jung](../?via=tutor#spalte-jung)
+- Solution: Property – Stores, fields and livestock belong to a family.; Work – Some mainly make clay pots, others plough.; Environment – Forest is cleared, the soil gives less yield after years.
+- Explanation: Settling down changed property, work and environment at once.
+- Link: [../?via=tutor#folgen-zuordnen](../?via=tutor#folgen-zuordnen)
 
-### Exercise revolution-schnell
+### Exercise revolution-dauer
 
-- Task: True or false? A revolution always happens within a few days.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. The Neolithic Revolution took thousands of years. The word means a deep change, not a quick event.
-- Link: [../?via=tutor#revolution-schnell](../?via=tutor#revolution-schnell)
+- Task: The Neolithic Revolution lasted more than a thousand years in central Europe. What follows for the word "revolution"?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Here "revolution" means a deep change, not a quick one. – Right: what matters is how deep the change went, not how fast.
+  - ✗ The word is wrong because a revolution must always be quick. – That is a common mistake. A revolution does not have to be quick.
+  - ✗ It proves that nothing essential changed in this time. – Food, housing and work changed deeply.
+  - ✗ "Revolution" only means wars for power. – The word can also mean a deep change of economy and life.
+- Solution: Here "revolution" means a deep change, not a quick one.
+- Explanation: A revolution can be slow if the change is deep.
+- Link: [../?via=tutor#revolution-dauer](../?via=tutor#revolution-dauer)
 
 ### Exercise urteil-belege
 
-- Task: Which pieces of evidence speak for the word 'revolution' fitting? Choose all.
+- Task: Which pieces of evidence speak for the word "revolution" fitting? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Food, housing and work changed deeply. – Right: a deep upheaval speaks for the word.
-  - ✓ Property and division of labour arose. – Right: this changed living together.
-  - ✗ It happened within a few days. – Wrong: the change took thousands of years. That speaks rather against the word.
-- Solution: Food, housing and work changed deeply.; Property and division of labour arose.
-- Explanation: The depth of the change speaks for 'revolution', its long duration against it.
+  - ✓ More property and stronger division of labour arose. – Right: this changed living together.
+  - ✓ People now produced their food themselves. – Right: this was a basic difference from hunting and gathering.
+  - ✗ The change took millennia and did not go the same everywhere. – That is a counter-argument: it speaks rather against a sudden revolution.
+- Solution: Food, housing and work changed deeply.; More property and stronger division of labour arose.; People now produced their food themselves.
+- Explanation: The depth of the change speaks for "revolution", its long duration against it.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-art
 
-- Task: Is 'Neolithic Revolution' a suitable term? Which judgement is best justified?
+- Task: Is "Neolithic Revolution" a suitable term? Which judgement is best justified?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Yes, as a word for a deep change, even if it took long. – Right: this judgement gives the reason and the limit.
-  - ✗ Yes, because everything changed within a few years. – That is not true: the change was slow.
+  - ✗ Yes, because everything changed within a few years, as in an overthrow. – That is not true: the change was slow, it took millennia.
   - ✗ No, because only the place of living changed, not food and work. – On the contrary: food, housing and work changed greatly, not only the place.
 - Solution: Yes, as a word for a deep change, even if it took long.
 - Explanation: A good judgement says what speaks for the word and what against it.

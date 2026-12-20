@@ -92,9 +92,9 @@ Vergleichstabelle, Teil 3: Folgen:
 
 - Aufgabe `ursache-folge` (unten)
 
-- Aufgabe `spalte-jung` (unten)
+- Aufgabe `folgen-zuordnen` (unten)
 
-- Aufgabe `revolution-schnell` (unten)
+- Aufgabe `revolution-dauer` (unten)
 
 - Aufgabe `urteil-belege` (unten)
 
@@ -112,21 +112,26 @@ Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in
 - Erklärung: Ackerbau und Viehzucht schaffen Vorräte, Vorräte werden Besitz, Besitz führt zu Streit.
 - Link: [../?via=tutor#ursache-folge](../?via=tutor#ursache-folge)
 
-### Aufgabe spalte-jung
+### Aufgabe folgen-zuordnen
 
-- Aufgabe: Ordne jedem Merkmal zu, wie es in der Jungsteinzeit war.
+- Aufgabe: Ordne jedem Merkmal zu, was sich in der Jungsteinzeit gegenüber der Altsteinzeit änderte.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Nahrung – Getreide anbauen, Tiere halten; Wohnen – feste Häuser im Dorf; Arbeit – Arbeitsteilung
-- Erklärung: Jagen, Fischen und Sammeln gehört zur Altsteinzeit.
-- Link: [../?via=tutor#spalte-jung](../?via=tutor#spalte-jung)
+- Lösung: Besitz – Vorräte, Felder und Vieh gehören einer Familie.; Arbeit – Manche stellen vor allem Tongefäße her, andere pflügen.; Umwelt – Wald wird gerodet, der Boden gibt nach Jahren weniger Ertrag.
+- Erklärung: Das Sesshaftwerden veränderte Besitz, Arbeit und Umwelt zugleich.
+- Link: [../?via=tutor#folgen-zuordnen](../?via=tutor#folgen-zuordnen)
 
-### Aufgabe revolution-schnell
+### Aufgabe revolution-dauer
 
-- Aufgabe: Stimmt das? Eine Revolution geschieht immer in wenigen Tagen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Die Neolithische Revolution dauerte Jahrtausende. Das Wort meint einen tiefen Wandel, nicht ein schnelles Ereignis.
-- Link: [../?via=tutor#revolution-schnell](../?via=tutor#revolution-schnell)
+- Aufgabe: Die Neolithische Revolution dauerte in Mitteleuropa über tausend Jahre. Was folgt daraus für das Wort „Revolution“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Hier meint „Revolution“ einen tiefen Wandel, nicht einen schnellen. – Richtig: Wichtig ist, wie tief der Wandel ging, nicht wie schnell.
+  - ✗ Das Wort ist falsch, weil eine Revolution immer schnell sein muss. – Das ist ein verbreiteter Irrtum. Eine Revolution muss nicht schnell sein.
+  - ✗ Es beweist, dass sich in dieser Zeit nichts Wesentliches änderte. – Nahrung, Wohnen und Arbeit änderten sich tief.
+  - ✗ „Revolution“ bezeichnet nur Kriege um die Herrschaft. – Das Wort kann auch einen tiefen Wandel von Wirtschaft und Leben meinen.
+- Lösung: Hier meint „Revolution“ einen tiefen Wandel, nicht einen schnellen.
+- Erklärung: Eine Revolution kann langsam sein, wenn der Wandel tief ist.
+- Link: [../?via=tutor#revolution-dauer](../?via=tutor#revolution-dauer)
 
 ### Aufgabe urteil-belege
 
@@ -134,9 +139,10 @@ Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nahrung, Wohnen und Arbeit änderten sich tief. – Richtig: Ein tiefer Umbruch spricht für das Wort.
-  - ✓ Es entstanden Besitz und Arbeitsteilung. – Richtig: Das veränderte das Zusammenleben.
-  - ✗ Es ging in wenigen Tagen. – Falsch: Der Wandel dauerte Jahrtausende. Das spricht eher gegen das Wort.
-- Lösung: Nahrung, Wohnen und Arbeit änderten sich tief.; Es entstanden Besitz und Arbeitsteilung.
+  - ✓ Es entstanden mehr Besitz und stärkere Arbeitsteilung. – Richtig: Das veränderte das Zusammenleben.
+  - ✓ Menschen erzeugten ihre Nahrung nun selbst. – Richtig: Das war ein grundlegender Unterschied zum Jagen und Sammeln.
+  - ✗ Der Wandel dauerte Jahrtausende und lief nicht überall gleich. – Das ist ein Gegenargument: Es spricht eher gegen eine plötzliche Revolution.
+- Lösung: Nahrung, Wohnen und Arbeit änderten sich tief.; Es entstanden mehr Besitz und stärkere Arbeitsteilung.; Menschen erzeugten ihre Nahrung nun selbst.
 - Erklärung: Für „Revolution“ spricht die Tiefe des Wandels, dagegen seine lange Dauer.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
@@ -146,7 +152,7 @@ Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ja, als Wort für einen tiefen Wandel, auch wenn er lange dauerte. – Richtig: Das Urteil nennt Grund und Einschränkung.
-  - ✗ Ja, weil sich alles in wenigen Jahren änderte. – Das stimmt nicht: Der Wandel war langsam, er dauerte Jahrtausende.
+  - ✗ Ja, weil sich alles in wenigen Jahren änderte, wie bei einem Umsturz. – Das stimmt nicht: Der Wandel war langsam, er dauerte Jahrtausende.
   - ✗ Nein, weil sich nur der Wohnort änderte, nicht Nahrung und Arbeit. – Doch: Nahrung, Wohnen und Arbeit änderten sich stark, nicht nur der Wohnort.
 - Lösung: Ja, als Wort für einen tiefen Wandel, auch wenn er lange dauerte.
 - Erklärung: Ein gutes Urteil sagt, was für das Wort spricht und was dagegen.

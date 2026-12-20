@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=dorf-ernte`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=von-ernte-zum-dorf`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/bauern-und-doerfer/jungsteinzeit/?via=tutor#dorf-ernte`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/bauern-und-doerfer/jungsteinzeit/?via=tutor#von-ernte-zum-dorf`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -89,54 +89,59 @@ Comparison table, part 2: Old and New Stone Age:
 
 ### Practice
 
-- Exercise `dorf-ernte` (below)
+- Exercise `von-ernte-zum-dorf` (below)
 
-- Exercise `dorf-teile` (below)
+- Exercise `dorf-vorteil` (below)
 
-- Exercise `jung-merkmale` (below)
+- Exercise `siedlung-deuten` (below)
 
-- Exercise `alle-gleichzeitig` (below)
+- Exercise `ausbreitung-bauern` (below)
 
 - Exercise `dauer-jungsteinzeit` (below)
 
 - Exercise `pfahlbau-schluss` (below)
 
-### Exercise dorf-ernte
+### Exercise von-ernte-zum-dorf
 
-- Task: From field to store. Put the steps in the right order.
+- Task: Why people could stay settled. Put the chain in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Clear forest and loosen the soil, 2. Sow grain, 3. Bring in the harvest, 4. Store the grain in the pit
-- Explanation: First the field, then sowing and harvest, last the store for the winter.
-- Link: [../?via=tutor#dorf-ernte](../?via=tutor#dorf-ernte)
+- Solution: 1. The harvest is good and brought in, 2. Stores last through the winter, 3. The group no longer has to follow the game, 4. Solid houses are worth building
+- Explanation: First harvest, then stores, then moving on is no longer needed, and only then is a solid house worth it.
+- Link: [../?via=tutor#von-ernte-zum-dorf](../?via=tutor#von-ernte-zum-dorf)
 
-### Exercise dorf-teile
+### Exercise dorf-vorteil
 
-- Task: Match each part of the village with its job. One answer fits none.
+- Task: Match each part of the village with the advantage it brought the farmers.
 - Answer format: match each item on the left with one on the right
-- Solution: Field – Growing grain; Pen – Keeping animals; Longhouse – Living; Storage pit – Keeping the harvest for winter
-- Explanation: Each part of the village had a fixed job. The farmers no longer hunted mammoths.
-- Link: [../?via=tutor#dorf-teile](../?via=tutor#dorf-teile)
+- Solution: Storage pit – The grain lasts through the winter, people need not move on.; Pen – Meat, milk and wool without far hunting.; Field – Harvest every year in the same place, if people can sow and reap.; Longhouse – Family and stores under one solid roof, protected from weather.
+- Explanation: Each part of the village made life in one place possible.
+- Link: [../?via=tutor#dorf-vorteil](../?via=tutor#dorf-vorteil)
 
-### Exercise jung-merkmale
+### Exercise siedlung-deuten
 
-- Task: Which features belong to the New Stone Age? Choose all correct ones.
+- Task: Researchers find in a settlement post holes of houses, grains of cereal, bones of sheep and cattle and flint arrowheads. What do they conclude? Choose all supported readings.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Solid houses in villages – Right: people who are settled build solid houses.
-  - ✓ Growing and harvesting grain – Right: that is farming.
-  - ✗ Constantly moving on with the group – Wrong: that was the way of life of hunters and gatherers.
-  - ✓ Keeping sheep and goats – Right: that is herding.
-- Solution: Solid houses in villages; Growing and harvesting grain; Keeping sheep and goats
-- Explanation: Farming, herding and solid houses belong together.
-- Link: [../?via=tutor#jung-merkmale](../?via=tutor#jung-merkmale)
+  - ✓ People lived in one place for a longer time. – Right: post holes of houses speak for permanent homes.
+  - ✓ People had grain and domestic animals. – Right: grains and bones of sheep and cattle show this.
+  - ✓ People went on hunting alongside. – Right: arrowheads show that hunting still played a role.
+  - ✗ People ate only grain and no meat. – Wrong: animal bones and arrowheads speak against it.
+- Solution: People lived in one place for a longer time.; People had grain and domestic animals.; People went on hunting alongside.
+- Explanation: Farmers of the New Stone Age mixed farming, herding and hunting.
+- Link: [../?via=tutor#siedlung-deuten](../?via=tutor#siedlung-deuten)
 
-### Exercise alle-gleichzeitig
+### Exercise ausbreitung-bauern
 
-- Task: True or false? All people became farmers at the same time.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. The first farmers lived in the Near East. Farming came to central Europe thousands of years later. Some groups kept hunting and gathering for a long time.
-- Link: [../?via=tutor#alle-gleichzeitig](../?via=tutor#alle-gleichzeitig)
+- Task: Farming exists in the Near East around 9500 BC, in central Europe around 5500 BC. Hunters and gatherers lived there before. What follows?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The change came in different regions at very different times. – Right: more than three thousand years lie between the two regions.
+  - ✗ The farmers pushed out the hunters in central Europe within a few years. – The change took centuries and went differently from place to place.
+  - ✗ Farming was invented in central Europe independently and at the same time. – Then both years would have to be equal. They differ by millennia.
+  - ✗ The hunters and gatherers died out before farmers came. – There is no hint of that. Both ways of life often existed side by side.
+- Solution: The change came in different regions at very different times.
+- Explanation: Settling down did not happen everywhere at the same time but place by place over millennia.
+- Link: [../?via=tutor#ausbreitung-bauern](../?via=tutor#ausbreitung-bauern)
 
 ### Exercise dauer-jungsteinzeit
 
@@ -150,12 +155,12 @@ Comparison table, part 2: Old and New Stone Age:
 
 ### Exercise pfahlbau-schluss
 
-- Task: In a lake bed you find wooden piles, clay pots and cereal grains. What can you conclude most safely?
+- Task: In a lake bed you find wooden piles, clay pots and grains of cereal. What can you conclude most safely?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ People lived there who had grain and made pots. – Right: piles, pots and grains show settled places with grain.
-  - ✗ Only hunters lived there. – Grains and pots rather point to farmers.
-  - ✗ A walled city stood there. – The find gives no hint of walled cities.
+  - ✗ Hunters lived there who kept moving on and left their things behind. – Fixed piles and pots speak for longer living, not for constant moving.
+  - ✗ A large city with walls, writing and a king stood there. – The find gives no hint of walls, writing or kings.
 - Solution: People lived there who had grain and made pots.
 - Explanation: You only conclude what the find shows: a settlement with grain and pots.
 - Link: [../?via=tutor#pfahlbau-schluss](../?via=tutor#pfahlbau-schluss)

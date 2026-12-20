@@ -107,42 +107,47 @@ Comparison table, part 1: Old Stone Age:
 
 - Exercise `darstellung-oder-quelle` (below)
 
-- Exercise `fund-und-schluss` (below)
+- Exercise `fund-deuten` (below)
 
-- Exercise `nur-hoehlen` (below)
+- Exercise `irrtum-gegenbefund` (below)
 
 - Exercise `jahrtausende` (below)
 
-- Exercise `faustkeil-herstellen` (below)
+- Exercise `quellenlupe-schritte` (below)
 
 ### Exercise darstellung-oder-quelle
 
 - Task: Which of these is an account and not a source from the Old Stone Age?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A flint hand axe dug up in a gravel pit – This is a find from back then, so a source (a remain).
-  - ✓ A drawing in a book from 2020 showing a hunting group – Right: it comes from today. Someone worked out how it looked, based on finds.
-  - ✗ The charred remains of a fireplace – That is a remain from back then, so a source.
-  - ✗ A bone with cut marks – That too is a find from back then, so a source.
+  - ✗ A flint hand axe dug up in a gravel pit – That is a find from back then, so a source (a remain).
+  - ✓ A drawing in a book from 2020 showing a hunting group – Right: it was made today. Someone imagined how it looked, based on finds.
+  - ✗ The charred remains of a fireplace from a cave – That is a remain from back then, so a source.
+  - ✗ A bone with cut marks from a camp – That too is a find from back then, so a source.
 - Solution: A drawing in a book from 2020 showing a hunting group
 - Explanation: Sources come from the time itself. Accounts are made later and rely on sources.
 - Link: [../?via=tutor#darstellung-oder-quelle](../?via=tutor#darstellung-oder-quelle)
 
-### Exercise fund-und-schluss
+### Exercise fund-deuten
 
-- Task: What does this find tell us? Match each find with what researchers conclude from it.
+- Task: Researchers find at an old camp a fireplace with ash, bones with cut marks and stone scrapers. Which reading is best supported by these finds?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ A group stayed here, butchered animals and worked hides. – Right: cut marks and scrapers support this, the fireplace shows the stay.
+  - ✗ A group lived here all year round in a permanent village. – There are no hints such as post holes of houses. That would only be the New Stone Age.
+  - ✗ A group grew grain here and kept animals in a pen. – Nothing in the find shows fields or pens. The bones show butchering, not keeping.
+  - ✗ A group lived here for long because the fireplace was so big. – From the size of a fireplace you cannot tell how long people stayed.
+- Solution: A group stayed here, butchered animals and worked hides.
+- Explanation: You may only conclude what the finds show: a stay, butchering animals, working hides.
+- Link: [../?via=tutor#fund-deuten](../?via=tutor#fund-deuten)
+
+### Exercise irrtum-gegenbefund
+
+- Task: Match each claim with what speaks against it.
 - Answer format: match each item on the left with one on the right
-- Solution: Fireplace with ash and charcoal – The group knew fire.; Bone with cut marks – They ate meat and butchered animals.; Stone spear point – They hunted animals.; Flute made from a bone, about 40,000 years old – People made music.
-- Explanation: Each find shows one part of life. You must not conclude more than it shows.
-- Link: [../?via=tutor#fund-und-schluss](../?via=tutor#fund-und-schluss)
-
-### Exercise nur-hoehlen
-
-- Task: True or false? All people of the Old Stone Age lived in caves.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Many lived in tents and huts. We only know many finds from caves because bones and tools survive well there.
-- Link: [../?via=tutor#nur-hoehlen](../?via=tutor#nur-hoehlen)
+- Solution: Hunters and gatherers lived only in caves. – There are traces of tents and huts in the open. Finds simply survive better in caves.; A hand axe came about by chance when banging stones. – The shape only comes from striking on purpose. People had to plan first.; Hunters and gatherers always stayed in the same place. – When food became scarce, the group moved on.
+- Explanation: You conclude carefully from finds. Caves preserve finds well, which does not mean everyone lived there.
+- Link: [../?via=tutor#irrtum-gegenbefund](../?via=tutor#irrtum-gegenbefund)
 
 ### Exercise jahrtausende
 
@@ -155,10 +160,10 @@ Comparison table, part 1: Old Stone Age:
   - 30: You divided by 10,000. A millennium is 1,000 years.
 - Link: [../?via=tutor#jahrtausende](../?via=tutor#jahrtausende)
 
-### Exercise faustkeil-herstellen
+### Exercise quellenlupe-schritte
 
-- Task: This is how a hand axe is made. Put the steps in the right order.
+- Task: This is how you deal with a find. Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Look for a suitable flint, 2. Strike the rough shape, 3. Strike the edges until they are sharp, 4. Use the hand axe
-- Explanation: First the material, then the rough shape, then the fine work. Planning was needed even then.
-- Link: [../?via=tutor#faustkeil-herstellen](../?via=tutor#faustkeil-herstellen)
+- Solution: 1. Look closely at the find, 2. Answer the questions of the source lens, 3. Draw a careful conclusion from it, 4. Check the conclusion against other finds
+- Explanation: First look closely, then the source lens, then a conclusion that is checked against other finds.
+- Link: [../?via=tutor#quellenlupe-schritte](../?via=tutor#quellenlupe-schritte)

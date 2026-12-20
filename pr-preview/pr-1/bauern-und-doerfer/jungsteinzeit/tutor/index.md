@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=dorf-ernte`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=von-ernte-zum-dorf`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bauern-und-doerfer/jungsteinzeit/?via=tutor#dorf-ernte`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bauern-und-doerfer/jungsteinzeit/?via=tutor#von-ernte-zum-dorf`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -89,54 +89,59 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 
 ### Übung
 
-- Aufgabe `dorf-ernte` (unten)
+- Aufgabe `von-ernte-zum-dorf` (unten)
 
-- Aufgabe `dorf-teile` (unten)
+- Aufgabe `dorf-vorteil` (unten)
 
-- Aufgabe `jung-merkmale` (unten)
+- Aufgabe `siedlung-deuten` (unten)
 
-- Aufgabe `alle-gleichzeitig` (unten)
+- Aufgabe `ausbreitung-bauern` (unten)
 
 - Aufgabe `dauer-jungsteinzeit` (unten)
 
 - Aufgabe `pfahlbau-schluss` (unten)
 
-### Aufgabe dorf-ernte
+### Aufgabe von-ernte-zum-dorf
 
-- Aufgabe: Vom Feld zum Vorrat. Bringe die Schritte in die richtige Reihenfolge.
+- Aufgabe: Warum Menschen sesshaft bleiben konnten. Bringe die Folge in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Wald roden und den Boden lockern, 2. Getreide säen, 3. Die Ernte einholen, 4. Das Korn in der Grube lagern
-- Erklärung: Erst das Feld, dann Saat und Ernte, zuletzt der Vorrat für den Winter.
-- Link: [../?via=tutor#dorf-ernte](../?via=tutor#dorf-ernte)
+- Lösung: 1. Die Ernte ist gut und eingebracht, 2. Vorräte reichen durch den Winter, 3. Die Gruppe muss nicht mehr dem Wild folgen, 4. Feste Häuser lohnen sich
+- Erklärung: Erst Ernte, dann Vorrat, dann entfällt das Weiterziehen, und erst dann lohnt sich ein festes Haus.
+- Link: [../?via=tutor#von-ernte-zum-dorf](../?via=tutor#von-ernte-zum-dorf)
 
-### Aufgabe dorf-teile
+### Aufgabe dorf-vorteil
 
-- Aufgabe: Ordne jedem Teil des Dorfes seine Aufgabe zu. Eine Antwort passt zu keinem.
+- Aufgabe: Ordne jedem Teil des Dorfes zu, welchen Vorteil er den Bauern brachte.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Feld – Getreide anbauen; Stall – Tiere halten; Langhaus – Wohnen; Vorratsgrube – Ernte für den Winter aufbewahren
-- Erklärung: Jeder Teil des Dorfes hatte eine feste Aufgabe. Mammuts jagten die Bauern nicht mehr.
-- Link: [../?via=tutor#dorf-teile](../?via=tutor#dorf-teile)
+- Lösung: Vorratsgrube – Das Korn reicht durch den Winter, man muss nicht weiterziehen.; Stall – Fleisch, Milch und Wolle ohne weite Jagd.; Feld – Jedes Jahr Ernte am selben Ort, wenn man säen und ernten kann.; Langhaus – Familie und Vorräte unter einem festen Dach, geschützt vor Wetter.
+- Erklärung: Jeder Teil des Dorfes machte das Leben an einem Ort möglich.
+- Link: [../?via=tutor#dorf-vorteil](../?via=tutor#dorf-vorteil)
 
-### Aufgabe jung-merkmale
+### Aufgabe siedlung-deuten
 
-- Aufgabe: Welche Merkmale gehören zur Jungsteinzeit? Wähle alle richtigen.
+- Aufgabe: Forschende finden in einer Siedlung Pfostenlöcher von Häusern, Getreidekörner, Knochen von Schafen und Rindern und Pfeilspitzen aus Feuerstein. Was schließen sie daraus? Wähle alle gestützten Deutungen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Feste Häuser in Dörfern – Richtig: Wer sesshaft ist, baut feste Häuser.
-  - ✓ Getreide anbauen und ernten – Richtig: Das ist der Ackerbau.
-  - ✗ Ständig mit der Gruppe weiterziehen – Falsch: Das war die Lebensweise der Jäger und Sammler.
-  - ✓ Schafe und Ziegen halten – Richtig: Das ist die Viehzucht.
-- Lösung: Feste Häuser in Dörfern; Getreide anbauen und ernten; Schafe und Ziegen halten
-- Erklärung: Ackerbau, Viehzucht und feste Häuser gehören zusammen.
-- Link: [../?via=tutor#jung-merkmale](../?via=tutor#jung-merkmale)
+  - ✓ Die Menschen wohnten längere Zeit an einem Ort. – Richtig: Pfostenlöcher von Häusern sprechen für feste Wohnplätze.
+  - ✓ Die Menschen hatten Getreide und Haustiere. – Richtig: Körner und Knochen von Schafen und Rindern zeigen das.
+  - ✓ Die Menschen jagten daneben weiterhin. – Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte.
+  - ✗ Die Menschen aßen nur Getreide und kein Fleisch. – Falsch: Knochen von Tieren und Pfeilspitzen sprechen dagegen.
+- Lösung: Die Menschen wohnten längere Zeit an einem Ort.; Die Menschen hatten Getreide und Haustiere.; Die Menschen jagten daneben weiterhin.
+- Erklärung: Bauern der Jungsteinzeit mischten Ackerbau, Viehzucht und Jagd.
+- Link: [../?via=tutor#siedlung-deuten](../?via=tutor#siedlung-deuten)
 
-### Aufgabe alle-gleichzeitig
+### Aufgabe ausbreitung-bauern
 
-- Aufgabe: Stimmt das? Alle Menschen wurden zur selben Zeit Bauern.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Die ersten Bauern lebten im Vorderen Orient. Nach Mitteleuropa kam der Ackerbau Jahrtausende später. Manche Gruppen jagten und sammelten noch lange weiter.
-- Link: [../?via=tutor#alle-gleichzeitig](../?via=tutor#alle-gleichzeitig)
+- Aufgabe: Ackerbau gibt es im Vorderen Orient um 9500 v. Chr., in Mitteleuropa um 5500 v. Chr. Dort wohnten davor Jäger und Sammler. Was folgt daraus?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten. – Richtig: Zwischen den beiden Gegenden liegen mehr als dreitausend Jahre.
+  - ✗ Die Bauern verdrängten die Jäger in Mitteleuropa innerhalb weniger Jahre. – Der Wandel dauerte Jahrhunderte und lief je nach Ort verschieden ab.
+  - ✗ Der Ackerbau wurde in Mitteleuropa unabhängig und gleichzeitig erfunden. – Dann müssten beide Jahreszahlen gleich sein. Sie unterscheiden sich um Jahrtausende.
+  - ✗ Die Jäger und Sammler starben aus, bevor Bauern kamen. – Dafür gibt es keinen Hinweis. Beide Lebensweisen bestanden oft nebeneinander.
+- Lösung: Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten.
+- Erklärung: Sesshaftwerden geschah nicht überall gleichzeitig, sondern über Jahrtausende von Ort zu Ort.
+- Link: [../?via=tutor#ausbreitung-bauern](../?via=tutor#ausbreitung-bauern)
 
 ### Aufgabe dauer-jungsteinzeit
 
@@ -154,8 +159,8 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Dort lebten Menschen, die Getreide hatten und Gefäße herstellten. – Richtig: Pfähle, Gefäße und Körner zeigen feste Wohnplätze mit Getreide.
-  - ✗ Dort lebten nur Jäger. – Getreidekörner und Gefäße sprechen eher für Bauern.
-  - ✗ Dort stand eine Stadt mit Mauern. – Für Städte mit Mauern gibt der Fund keinen Hinweis.
+  - ✗ Dort lebten Jäger, die ständig weiterzogen und ihre Sachen liegen ließen. – Feste Pfähle und Gefäße sprechen für längeres Wohnen, nicht für ständiges Weiterziehen.
+  - ✗ Dort stand eine große Stadt mit Mauern, Schrift und einem König. – Für Mauern, Schrift und Könige gibt der Fund keinen Hinweis.
 - Lösung: Dort lebten Menschen, die Getreide hatten und Gefäße herstellten.
 - Erklärung: Man schließt nur, was der Fund zeigt: eine Siedlung mit Getreide und Gefäßen.
 - Link: [../?via=tutor#pfahlbau-schluss](../?via=tutor#pfahlbau-schluss)

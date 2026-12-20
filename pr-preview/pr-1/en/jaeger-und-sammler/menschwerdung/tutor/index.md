@@ -86,13 +86,13 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 
 - Exercise `menschenformen-reihe` (below)
 
-- Exercise `vom-affen` (below)
+- Exercise `schaedel-aehnlich` (below)
 
-- Exercise `wohin-zuerst` (below)
+- Exercise `karte-aussage` (below)
 
 - Exercise `lange-in-afrika` (below)
 
-- Exercise `karte-lesen` (below)
+- Exercise `karte-darstellung` (below)
 
 ### Exercise menschenformen-reihe
 
@@ -102,25 +102,31 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Explanation: First the upright Australopithecus, then the tool-maker Homo habilis, then Homo erectus and last us, Homo sapiens (about 300,000 years ago).
 - Link: [../?via=tutor#menschenformen-reihe](../?via=tutor#menschenformen-reihe)
 
-### Exercise vom-affen
+### Exercise schaedel-aehnlich
 
-- Task: True or false? Modern humans descend from today's chimpanzee.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Humans and chimpanzees have common ancestors who lived many millions of years ago. Neither descends from the other.
-- Link: [../?via=tutor#vom-affen](../?via=tutor#vom-affen)
-
-### Exercise wohin-zuerst
-
-- Task: Where did Homo sapiens appear, and where did it go afterwards?
+- Task: The skull of an early human looks similar to a chimpanzee skull in some ways. What follows from this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In Africa; from there to other parts of the Earth – Right: the oldest finds come from Africa, from there the routes lead on.
-  - ✗ In Europe; from there to Africa – Wrong: Homo sapiens only reached Europe about 45,000 years ago.
-  - ✗ In the Americas; from there to Asia – Wrong: the Americas were among the last regions reached.
-- Solution: In Africa; from there to other parts of the Earth
-- Explanation: The oldest finds of Homo sapiens come from Africa.
-- Link: [../?via=tutor#wohin-zuerst](../?via=tutor#wohin-zuerst)
+  - ✓ Both have common ancestors who lived many millions of years ago. – Right: similarity shows kinship through common ancestors.
+  - ✗ Humans developed from today's chimpanzee. – Today's chimpanzee is no ancestor. It has also changed since the shared time.
+  - ✗ The skull belongs to a chimpanzee and not to a human. – Similar features do not mean it is the same species.
+  - ✗ The similarity is chance and says nothing about kinship. – Such similarities point to common ancestors.
+- Solution: Both have common ancestors who lived many millions of years ago.
+- Explanation: Humans and chimpanzees are relatives with common ancestors; neither descends from the other.
+- Link: [../?via=tutor#schaedel-aehnlich](../?via=tutor#schaedel-aehnlich)
+
+### Exercise karte-aussage
+
+- Task: On the map of the routes, dashed arrows start in Africa and five places carry numbers. Which statement about the map is right?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The arrows show directions of spread, the numbers only number places. – Right: the order of the numbers says nothing about time.
+  - ✗ The numbers show the order in which humans reached the places. – Asia was reached earlier than Europe, although Europe has the smaller number.
+  - ✗ The arrows show the exact routes of single people who were found. – The arrows are a reading of many finds and show no exact routes.
+  - ✗ The map proves that all groups travelled in one single move. – The spread happened in many steps over tens of thousands of years.
+- Solution: The arrows show directions of spread, the numbers only number places.
+- Explanation: The map is a simplified account: directions, not exact routes or times.
+- Link: [../?via=tutor#karte-aussage](../?via=tutor#karte-aussage)
 
 ### Exercise lange-in-afrika
 
@@ -132,14 +138,15 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
   - 345000: You added. You need the difference between the two points in time.
 - Link: [../?via=tutor#lange-in-afrika](../?via=tutor#lange-in-afrika)
 
-### Exercise karte-lesen
+### Exercise karte-darstellung
 
 - Task: Why is the map of the routes an account and not a source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Researchers worked it out from finds and drew it today. – Right: an account is made later and relies on sources.
-  - ✗ Because it has arrows. – Arrows say nothing about whether something is a source or an account. What matters is when it was made.
-  - ✗ Because it shows Africa. – The place does not decide that, but the time it was made.
+  - ✗ Because it relies on finds, it is itself a find from the Stone Age. – Relying on sources does not make something a source itself.
+  - ✗ Because it gives years that were written down back then. – In the Stone Age there was no writing and no years.
+  - ✗ Because maps can never be sources, whenever they are made. – A map from the time itself would be a source. What matters is when it was made.
 - Solution: Researchers worked it out from finds and drew it today.
 - Explanation: A source comes from the time itself, an account is made later.
-- Link: [../?via=tutor#karte-lesen](../?via=tutor#karte-lesen)
+- Link: [../?via=tutor#karte-darstellung](../?via=tutor#karte-darstellung)

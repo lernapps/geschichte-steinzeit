@@ -107,13 +107,13 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
 
 - Aufgabe `darstellung-oder-quelle` (unten)
 
-- Aufgabe `fund-und-schluss` (unten)
+- Aufgabe `fund-deuten` (unten)
 
-- Aufgabe `nur-hoehlen` (unten)
+- Aufgabe `irrtum-gegenbefund` (unten)
 
 - Aufgabe `jahrtausende` (unten)
 
-- Aufgabe `faustkeil-herstellen` (unten)
+- Aufgabe `quellenlupe-schritte` (unten)
 
 ### Aufgabe darstellung-oder-quelle
 
@@ -121,28 +121,33 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Faustkeil aus Feuerstein, ausgegraben in einer Kiesgrube – Das ist ein Fund von damals, also eine Quelle (ein Überrest).
-  - ✓ Eine Zeichnung in einem Buch von 2020, die eine Jagdgruppe zeigt – Richtig: Sie stammt von heute. Jemand hat sich ausgedacht, wie es aussah, gestützt auf Funde.
-  - ✗ Die verkohlten Reste einer Feuerstelle – Das ist ein Überrest von damals, also eine Quelle.
-  - ✗ Ein Knochen mit Schnittspuren – Auch das ist ein Fund von damals, also eine Quelle.
+  - ✓ Eine Zeichnung in einem Buch von 2020, die eine Jagdgruppe zeigt – Richtig: Sie entstand heute. Jemand hat sich vorgestellt, wie es aussah, gestützt auf Funde.
+  - ✗ Die verkohlten Reste einer Feuerstelle aus einer Höhle – Das ist ein Überrest von damals, also eine Quelle.
+  - ✗ Ein Knochen mit Schnittspuren aus einem Lagerplatz – Auch das ist ein Fund von damals, also eine Quelle.
 - Lösung: Eine Zeichnung in einem Buch von 2020, die eine Jagdgruppe zeigt
 - Erklärung: Quellen stammen aus der Zeit selbst. Darstellungen entstehen später und beruhen auf Quellen.
 - Link: [../?via=tutor#darstellung-oder-quelle](../?via=tutor#darstellung-oder-quelle)
 
-### Aufgabe fund-und-schluss
+### Aufgabe fund-deuten
 
-- Aufgabe: Was verrät dieser Fund? Ordne jedem Fund zu, was Forschende daraus schließen.
+- Aufgabe: Forschende finden an einem alten Lagerplatz eine Feuerstelle mit Asche, Knochen mit Schnittspuren und Steinschaber. Welche Deutung ist durch diese Funde am besten gestützt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle. – Richtig: Schnittspuren und Schaber stützen das, die Feuerstelle zeigt den Aufenthalt.
+  - ✗ Eine Gruppe wohnte hier das ganze Jahr in einem festen Dorf. – Dafür fehlen Hinweise wie Pfostenlöcher von Häusern. Das wäre erst die Jungsteinzeit.
+  - ✗ Eine Gruppe baute hier Getreide an und hielt Tiere im Stall. – Nichts im Fund zeigt Felder oder Ställe. Die Knochen zeigen Zerlegen, nicht Halten.
+  - ✗ Eine Gruppe lebte hier lange, weil die Feuerstelle so groß war. – Aus der Größe einer Feuerstelle kann man nicht auf die Dauer des Aufenthalts schließen.
+- Lösung: Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle.
+- Erklärung: Man darf nur schließen, was die Funde zeigen: Aufenthalt, Zerlegen von Tieren, Arbeit an Fellen.
+- Link: [../?via=tutor#fund-deuten](../?via=tutor#fund-deuten)
+
+### Aufgabe irrtum-gegenbefund
+
+- Aufgabe: Ordne jeder Behauptung zu, was dagegen spricht.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Feuerstelle mit Asche und Kohle – Die Gruppe kannte das Feuer.; Knochen mit Schnittspuren – Sie aßen Fleisch und zerlegten Tiere.; Speerspitze aus Stein – Sie jagten Tiere.; Flöte aus einem Knochen, etwa 40 000 Jahre alt – Menschen machten Musik.
-- Erklärung: Jeder Fund zeigt einen Teil des Lebens. Mehr als er zeigt, darf man nicht schließen.
-- Link: [../?via=tutor#fund-und-schluss](../?via=tutor#fund-und-schluss)
-
-### Aufgabe nur-hoehlen
-
-- Aufgabe: Stimmt das? Alle Menschen der Altsteinzeit wohnten in Höhlen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Viele lebten in Zelten und Hütten. Aus Höhlen kennen wir nur besonders viele Funde, weil sich dort Knochen und Werkzeuge gut erhalten.
-- Link: [../?via=tutor#nur-hoehlen](../?via=tutor#nur-hoehlen)
+- Lösung: Jäger und Sammler wohnten nur in Höhlen. – Es gibt Spuren von Zelten und Hütten im Freien. In Höhlen bleiben Funde nur besser erhalten.; Ein Faustkeil entstand zufällig beim Steineklopfen. – Die Form entsteht nur durch gezieltes Abschlagen. Man musste vorher planen.; Jäger und Sammler blieben immer am selben Ort. – Wurde die Nahrung knapp, zog die Gruppe weiter.
+- Erklärung: Aus Funden schließt man vorsichtig. Höhlen erhalten Funde gut, das heißt nicht, dass alle dort wohnten.
+- Link: [../?via=tutor#irrtum-gegenbefund](../?via=tutor#irrtum-gegenbefund)
 
 ### Aufgabe jahrtausende
 
@@ -155,10 +160,10 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
   - 30: Du hast durch 10 000 geteilt. Ein Jahrtausend sind 1000 Jahre.
 - Link: [../?via=tutor#jahrtausende](../?via=tutor#jahrtausende)
 
-### Aufgabe faustkeil-herstellen
+### Aufgabe quellenlupe-schritte
 
-- Aufgabe: So entsteht ein Faustkeil. Bringe die Schritte in die richtige Reihenfolge.
+- Aufgabe: So gehst du mit einem Fund um. Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Einen passenden Feuerstein suchen, 2. Grob die Form schlagen, 3. Die Kanten nachschlagen, bis sie scharf sind, 4. Den Faustkeil benutzen
-- Erklärung: Erst das Material, dann die Rohform, dann die Feinarbeit. Planen war schon damals nötig.
-- Link: [../?via=tutor#faustkeil-herstellen](../?via=tutor#faustkeil-herstellen)
+- Lösung: 1. Den Fund genau ansehen, 2. Die Fragen der Quellenlupe beantworten, 3. Daraus einen vorsichtigen Schluss ziehen, 4. Den Schluss mit weiteren Funden prüfen
+- Erklärung: Erst genau ansehen, dann die Quellenlupe, dann ein Schluss, der mit weiteren Funden geprüft wird.
+- Link: [../?via=tutor#quellenlupe-schritte](../?via=tutor#quellenlupe-schritte)

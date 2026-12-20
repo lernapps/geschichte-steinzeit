@@ -93,7 +93,7 @@ Tools of the Old Stone Age and what they were used for:
 
 - Exercise `feuer-schritte` (below)
 
-- Exercise `werkzeug-nutzen` (below)
+- Exercise `werkzeug-problem` (below)
 
 - Exercise `feuer-wirkung` (below)
 
@@ -115,25 +115,25 @@ The key question was: **How did people live before there were villages and field
 - Explanation: Without tinder a spark starts nothing. Only once the flame burns can thick branches keep the fire going.
 - Link: [../?via=tutor#feuer-schritte](../?via=tutor#feuer-schritte)
 
-### Exercise werkzeug-nutzen
+### Exercise werkzeug-problem
 
-- Task: Match each tool with what it was used for.
+- Task: Match each tool with the problem it solved.
 - Answer format: match each item on the left with one on the right
-- Solution: Spear – Hunting; Bone needle – Sewing clothes; Scraper – Cleaning hides; Hand axe – Cutting and chopping
-- Explanation: Each tool was made for one job. Hunters and gatherers did not plough fields yet.
-- Link: [../?via=tutor#werkzeug-nutzen](../?via=tutor#werkzeug-nutzen)
+- Solution: Spear – Hunting large animals from some distance; Bone needle – Making warm clothes from hides; Scraper – Removing bits of meat and hair from hides; Hand axe – Cutting up meat and working wood
+- Explanation: Each tool solved an everyday problem. Farmers' grinding stones for grain did not exist yet.
+- Link: [../?via=tutor#werkzeug-problem](../?via=tutor#werkzeug-problem)
 
 ### Exercise feuer-wirkung
 
 - Task: What did fire change in people's lives? Choose all correct answers.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People could cook food. – Right: cooked food is softer and easier to digest.
-  - ✓ It kept predators away. – Right: wild animals avoid fire.
+  - ✓ People could cook food and digest it better. – Right: cooked food is softer and easier to digest.
+  - ✓ Predators probably kept more distance from the group. – Right: wild animals mostly avoid fire; researchers think so.
   - ✓ The group could meet at the fire in the evening. – Right: the fire gave light and warmth.
-  - ✗ People used it to grow crops. – Wrong: fields only came much later.
-- Solution: People could cook food.; It kept predators away.; The group could meet at the fire in the evening.
-- Explanation: Fire warmed, protected, improved food and brought the group together.
+  - ✗ Thanks to fire the group never had to move on again. – Wrong: fire did not replace food. Groups moved on when it became scarce.
+- Solution: People could cook food and digest it better.; Predators probably kept more distance from the group.; The group could meet at the fire in the evening.
+- Explanation: Fire warmed, protected, improved food and brought the group together. It did not make people settle.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
 
 ### Exercise speere-verraten
@@ -142,8 +142,8 @@ The key question was: **How did people live before there were villages and field
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ People hunted large animals with spears. – Right: spears and butchered bones at the same place show this.
-  - ✗ People built villages. – The find gives no hint of that.
-  - ✗ People kept horses as pets. – Cut marks show that the animals were hunted and butchered.
+  - ✗ People kept horses in pens and only ate their milk. – Cut marks show that the animals were butchered. There is no trace of pens.
+  - ✗ The spears were only made for rituals; hunting was done by hand. – The cut marks on the bones speak for hunting and butchering, not for rituals.
 - Solution: People hunted large animals with spears.
 - Explanation: You may only conclude what the find shows: hunting with spears.
 - Link: [../?via=tutor#speere-verraten](../?via=tutor#speere-verraten)
@@ -155,7 +155,7 @@ The key question was: **How did people live before there were villages and field
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The Schöningen spears were carefully made of wood. – Right: this shows planning in material and shape.
   - ✓ Fireplaces speak for people meeting there. – Right: a shared fireplace points to living together.
-  - ✗ There are many villages with fields. – Wrong: villages and fields belong to the New Stone Age.
+  - ✗ There are many finds of ploughs and storehouses of the group. – Wrong: ploughs and storehouses belong to farmers, not to hunters and gatherers.
 - Solution: The Schöningen spears were carefully made of wood.; Fireplaces speak for people meeting there.
 - Explanation: Evidence comes from finds of the Old Stone Age, not from the time of the farmers.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -166,8 +166,8 @@ The key question was: **How did people live before there were villages and field
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ They roamed in small groups as hunters and gatherers and used fire and tools. – Right: this sums up food, housing, tools and living together.
-  - ✗ They lived in villages and grew grain. – That was only later.
-  - ✗ They lived alone and without tools. – The finds show groups and many tools.
+  - ✗ They lived in permanent villages, grew grain and kept animals for milk and wool. – That was only later, in the New Stone Age.
+  - ✗ They mostly lived alone because groups would have eaten each other's food. – The finds show groups who hunted and shared together.
 - Solution: They roamed in small groups as hunters and gatherers and used fire and tools.
 - Explanation: Hunters and gatherers lived on the move in small groups. In the next chapter you see what changes with villages.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

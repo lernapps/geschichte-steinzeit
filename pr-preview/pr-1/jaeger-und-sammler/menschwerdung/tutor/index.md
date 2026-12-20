@@ -86,13 +86,13 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 
 - Aufgabe `menschenformen-reihe` (unten)
 
-- Aufgabe `vom-affen` (unten)
+- Aufgabe `schaedel-aehnlich` (unten)
 
-- Aufgabe `wohin-zuerst` (unten)
+- Aufgabe `karte-aussage` (unten)
 
 - Aufgabe `lange-in-afrika` (unten)
 
-- Aufgabe `karte-lesen` (unten)
+- Aufgabe `karte-darstellung` (unten)
 
 ### Aufgabe menschenformen-reihe
 
@@ -102,25 +102,31 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Erklärung: Erst der aufrechte Australopithecus, dann der Werkzeugmacher Homo habilis, dann Homo erectus, zuletzt wir, der Homo sapiens (vor etwa 300 000 Jahren).
 - Link: [../?via=tutor#menschenformen-reihe](../?via=tutor#menschenformen-reihe)
 
-### Aufgabe vom-affen
+### Aufgabe schaedel-aehnlich
 
-- Aufgabe: Stimmt das? Der heutige Mensch stammt vom heutigen Schimpansen ab.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Menschen und Schimpansen haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. Keiner stammt vom anderen ab.
-- Link: [../?via=tutor#vom-affen](../?via=tutor#vom-affen)
-
-### Aufgabe wohin-zuerst
-
-- Aufgabe: Wo entstand der Homo sapiens, und wohin zog er danach?
+- Aufgabe: Der Schädel eines frühen Menschen sieht dem Schädel eines Schimpansen in manchem ähnlich. Was folgt daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In Afrika; von dort in andere Teile der Erde – Richtig: Die ältesten Funde stammen aus Afrika, von dort führen die Wege weiter.
-  - ✗ In Europa; von dort nach Afrika – Falsch: Europa erreichte der Homo sapiens erst vor etwa 45 000 Jahren.
-  - ✗ In Amerika; von dort nach Asien – Falsch: Amerika wurde als eines der letzten Gebiete erreicht.
-- Lösung: In Afrika; von dort in andere Teile der Erde
-- Erklärung: Die ältesten Funde des Homo sapiens stammen aus Afrika.
-- Link: [../?via=tutor#wohin-zuerst](../?via=tutor#wohin-zuerst)
+  - ✓ Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. – Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren.
+  - ✗ Der Mensch hat sich aus dem heutigen Schimpansen entwickelt. – Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
+  - ✗ Der Schädel gehört einem Schimpansen und nicht einem Menschen. – Ähnliche Merkmale heißen nicht, dass es dieselbe Art ist.
+  - ✗ Die Ähnlichkeit ist Zufall und sagt nichts über Verwandtschaft. – Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
+- Lösung: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
+- Erklärung: Menschen und Schimpansen sind Verwandte mit gemeinsamen Vorfahren, keiner stammt vom anderen ab.
+- Link: [../?via=tutor#schaedel-aehnlich](../?via=tutor#schaedel-aehnlich)
+
+### Aufgabe karte-aussage
+
+- Aufgabe: Auf der Karte der Wege gehen gestrichelte Pfeile von Afrika aus, und fünf Orte tragen Zahlen. Welche Aussage über die Karte stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen nummerieren nur Orte. – Richtig: Die Reihenfolge der Zahlen sagt nichts über die Zeit.
+  - ✗ Die Zahlen zeigen, in welcher Reihenfolge der Mensch die Orte erreichte. – Asien wurde früher erreicht als Europa, obwohl Europa die kleinere Zahl hat.
+  - ✗ Die Pfeile zeigen die genauen Wege einzelner Menschen, die man fand. – Die Pfeile sind eine Deutung aus vielen Funden und zeigen keine genauen Wege.
+  - ✗ Die Karte beweist, dass alle Gruppen in einem einzigen Zug wanderten. – Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
+- Lösung: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen nummerieren nur Orte.
+- Erklärung: Die Karte ist eine vereinfachte Darstellung: Richtungen, nicht genaue Wege oder Zeiten.
+- Link: [../?via=tutor#karte-aussage](../?via=tutor#karte-aussage)
 
 ### Aufgabe lange-in-afrika
 
@@ -132,14 +138,15 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
   - 345000: Du hast addiert. Gesucht ist der Unterschied zwischen den beiden Zeitpunkten.
 - Link: [../?via=tutor#lange-in-afrika](../?via=tutor#lange-in-afrika)
 
-### Aufgabe karte-lesen
+### Aufgabe karte-darstellung
 
 - Aufgabe: Warum ist die Karte der Wege eine Darstellung und keine Quelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Forschende haben sie heute aus Funden erschlossen und gezeichnet. – Richtig: Eine Darstellung entsteht später und beruht auf Quellen.
-  - ✗ Weil sie Pfeile hat. – Pfeile sagen nichts darüber, ob etwas Quelle oder Darstellung ist. Entscheidend ist, wann es entstand.
-  - ✗ Weil sie Afrika zeigt. – Der Ort entscheidet das nicht, sondern die Entstehungszeit.
+  - ✗ Weil sie auf Funden beruht, ist sie selbst ein Fund aus der Steinzeit. – Beruhen auf Quellen macht etwas nicht selbst zur Quelle.
+  - ✗ Weil sie Jahreszahlen nennt, die damals schon aufgeschrieben wurden. – In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
+  - ✗ Weil Karten nie Quellen sein können, egal wann sie entstehen. – Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
 - Lösung: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
 - Erklärung: Eine Quelle stammt aus der Zeit selbst, eine Darstellung entsteht später.
-- Link: [../?via=tutor#karte-lesen](../?via=tutor#karte-lesen)
+- Link: [../?via=tutor#karte-darstellung](../?via=tutor#karte-darstellung)

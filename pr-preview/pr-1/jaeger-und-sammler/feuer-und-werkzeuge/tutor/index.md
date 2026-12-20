@@ -93,7 +93,7 @@ Werkzeuge der Altsteinzeit und wofür man sie nutzte:
 
 - Aufgabe `feuer-schritte` (unten)
 
-- Aufgabe `werkzeug-nutzen` (unten)
+- Aufgabe `werkzeug-problem` (unten)
 
 - Aufgabe `feuer-wirkung` (unten)
 
@@ -115,25 +115,25 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Erklärung: Ohne Zunder fängt ein Funke nichts an. Erst wenn die Flamme brennt, halten dicke Äste das Feuer.
 - Link: [../?via=tutor#feuer-schritte](../?via=tutor#feuer-schritte)
 
-### Aufgabe werkzeug-nutzen
+### Aufgabe werkzeug-problem
 
-- Aufgabe: Ordne jedem Werkzeug zu, wofür man es nutzte.
+- Aufgabe: Ordne jedem Werkzeug zu, welches Problem es löste.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Speer – Jagen; Knochennadel – Kleidung nähen; Schaber – Felle säubern; Faustkeil – Schneiden und Hacken
-- Erklärung: Jedes Werkzeug war für eine Arbeit gemacht. Felder pflügten die Jäger und Sammler noch nicht.
-- Link: [../?via=tutor#werkzeug-nutzen](../?via=tutor#werkzeug-nutzen)
+- Lösung: Speer – Große Tiere aus einiger Entfernung jagen; Knochennadel – Aus Fellen wärmende Kleidung machen; Schaber – Fleischreste und Haare von Fellen entfernen; Faustkeil – Fleisch zerteilen und Holz bearbeiten
+- Erklärung: Jedes Werkzeug löste ein Problem des Alltags. Zum Getreidemahlen gab es noch keine Mühlsteine für Bauern.
+- Link: [../?via=tutor#werkzeug-problem](../?via=tutor#werkzeug-problem)
 
 ### Aufgabe feuer-wirkung
 
 - Aufgabe: Was änderte das Feuer im Leben der Menschen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man konnte Essen garen. – Richtig: Gegartes Essen ist weicher und leichter zu verdauen.
-  - ✓ Es hielt wohl Raubtiere fern. – Richtig: Wilde Tiere meiden meist das Feuer.
+  - ✓ Man konnte Essen garen und besser verdauen. – Richtig: Gegartes Essen ist weicher und leichter zu verdauen.
+  - ✓ Raubtiere hielten wohl mehr Abstand zur Gruppe. – Richtig: Wilde Tiere meiden meist das Feuer, das vermuten Forschende.
   - ✓ Die Gruppe konnte sich abends am Feuer treffen. – Richtig: Das Feuer gab Licht und Wärme.
-  - ✗ Man baute damit Felder an. – Falsch: Felder gab es erst viel später.
-- Lösung: Man konnte Essen garen.; Es hielt wohl Raubtiere fern.; Die Gruppe konnte sich abends am Feuer treffen.
-- Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen.
+  - ✗ Die Gruppe musste dank Feuer nie mehr weiterziehen. – Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde.
+- Lösung: Man konnte Essen garen und besser verdauen.; Raubtiere hielten wohl mehr Abstand zur Gruppe.; Die Gruppe konnte sich abends am Feuer treffen.
+- Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Es machte nicht sesshaft.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
 
 ### Aufgabe speere-verraten
@@ -142,8 +142,8 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Menschen jagten große Tiere mit Speeren. – Richtig: Speere und zerlegte Knochen am selben Ort zeigen das.
-  - ✗ Die Menschen bauten Dörfer. – Dafür gibt der Fund keinen Hinweis.
-  - ✗ Die Menschen hielten Pferde als Haustiere. – Schnittspuren zeigen, dass die Tiere gejagt und zerlegt wurden.
+  - ✗ Die Menschen hielten Pferde in Gehegen und aßen nur deren Milch. – Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
+  - ✗ Die Speere wurden nur für Rituale gemacht, gejagt wurde mit den Händen. – Die Schnittspuren an den Knochen sprechen für Jagd und Zerlegen, nicht für Rituale.
 - Lösung: Die Menschen jagten große Tiere mit Speeren.
 - Erklärung: Man darf nur schließen, was der Fund zeigt: Jagd mit Speeren.
 - Link: [../?via=tutor#speere-verraten](../?via=tutor#speere-verraten)
@@ -155,7 +155,7 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet. – Richtig: Das zeigt Planung bei Material und Form.
   - ✓ Feuerstellen sprechen dafür, dass Menschen sich dort trafen. – Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben.
-  - ✗ Es gibt viele Dörfer mit Feldern. – Falsch: Dörfer und Felder gehören zur Jungsteinzeit.
+  - ✗ Es gibt viele Funde von Pflügen und Vorratsspeichern der Gruppe. – Falsch: Pflüge und Speicher gehören zu Bauern, nicht zu Jägern und Sammlern.
 - Lösung: Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.; Feuerstellen sprechen dafür, dass Menschen sich dort trafen.
 - Erklärung: Belege stammen aus Funden der Altsteinzeit, nicht aus der Zeit der Bauern.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -166,8 +166,8 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge. – Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen.
-  - ✗ Sie wohnten in Dörfern und bauten Getreide an. – Das war erst später so.
-  - ✗ Sie lebten allein und ohne Werkzeuge. – Die Funde zeigen Gruppen und viele Werkzeuge.
+  - ✗ Sie lebten in festen Dörfern, bauten Getreide an und hielten Tiere für Milch und Wolle. – Das war erst später so, in der Jungsteinzeit.
+  - ✗ Sie lebten meist allein, weil Gruppen sich gegenseitig die Nahrung weggegessen hätten. – Die Funde zeigen Gruppen, die gemeinsam jagten und teilten.
 - Lösung: Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge.
 - Erklärung: Jäger und Sammler lebten beweglich in kleinen Gruppen. Im nächsten Kapitel siehst du, was sich mit den Dörfern ändert.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)
