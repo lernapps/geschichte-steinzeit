@@ -5,7 +5,8 @@ title:
 description:
   de: Du liest, wie sich die ersten Menschen in Afrika entwickelten und über die Erde zogen.
   en: You read how the first humans developed in Africa and spread across the Earth.
-competencies: [menschwerdung]
+competencies:
+  - menschwerdung
 blocks:
   - type: section
     id: einstieg
@@ -15,37 +16,75 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?** Dafür fragen wir zuerst: Woher kommen die Menschen, und wie kamen sie auf die ganze Erde?
+          de:
+            "**Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?** Dafür fragen wir zuerst: Woher kommen die Menschen, und wie kamen sie auf die ganze Erde?
+
 
             Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und sich ausbreiteten. Die Seite davor zeigt, wie man aus Funden auf das Leben schließt. Hier schaust du auf die Menschen selbst.
-          en: |
-            **Key question: How did people live before there were villages and fields?** First we ask: where do humans come from, and how did they reach the whole Earth?
+
+            "
+          en:
+            "**Key question: How did people live before there were villages and fields?** First we ask: where do humans come from, and how did they reach the whole Earth?
+
 
             After this page you can describe how the first humans developed in Africa and spread. The page before shows how finds tell us about life. Here you look at the humans themselves.
+
+            "
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: -2600000, bis: -10000, name: { de: Menschwerdung, en: Human evolution } }
+          abschnitt:
+            von: -2600000
+            bis: -10000
+            name:
+              de: Menschwerdung
+              en: Human evolution
           ereignisse:
-            - { name: { de: Homo sapiens entsteht, en: Homo sapiens appears }, jahr: -300000 }
+            - name:
+                de: Homo sapiens entsteht
+                en: Homo sapiens appears
+              jahr: -300000
           texte:
-            massstab: { de: "Zeitleiste: von der Urgeschichte bis heute", en: "Timeline: from prehistory to today" }
-            kaestchen: { de: "", en: "" }
+            massstab:
+              de: "Zeitleiste: von der Urgeschichte bis heute"
+              en: "Timeline: from prehistory to today"
+            kaestchen:
+              de: ""
+              en: ""
             satz:
               de: "Zeitstrahl: Die Menschwerdung liegt ganz in der Urgeschichte. Der Homo sapiens entsteht vor etwa 300 000 Jahren."
               en: "Timeline: Human evolution lies entirely in prehistory. Homo sapiens appears about 300,000 years ago."
-            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
-            antike: { de: "Antike", en: "Ancient times" }
-            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
-            neuzeit: { de: "Neuzeit", en: "Modern times" }
-            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
-            christi: { de: "Christi Geburt", en: "Birth of Christ" }
-            heute: { de: "heute", en: "today" }
-            vChr: { de: "v. Chr.", en: "BC" }
-            ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
         nojs:
           de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Menschwerdung füllt fast die ganze Urgeschichte. Eingetragen: vor etwa 300 000 Jahren entsteht der Homo sapiens."
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Human evolution fills almost all of prehistory. Marked: about 300,000 years ago Homo sapiens appears."
@@ -54,56 +93,47 @@ blocks:
           de: "Eine **Quelle** stammt aus der Zeit, über die wir etwas wissen wollen. Eine **Darstellung** entsteht später und beruht auf Quellen. Bei jeder Quelle stellst du die Fragen der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum? Die Antworten stehen auf einem Kärtchen."
           en: "A **source** comes from the time we want to know about. An **account** is made later and relies on sources. For every source you ask the questions of the **source lens**: What? Who? When? For whom? Why? The answers go on a card."
       - type: definition
-        term: { de: "Quellenlupe", en: "Source lens" }
+        term:
+          de: Quellenlupe
+          en: Source lens
         explanation:
-          de: "Die Fragen, die du an jede Quelle stellst, und das Kärtchen mit den Antworten."
-          en: "The questions you ask of every source, and the card with the answers."
+          de: Die Fragen, die du an jede Quelle stellst, und das Kärtchen mit den Antworten.
+          en: The questions you ask of every source, and the card with the answers.
       - type: table
         caption:
           de: "Quellenkärtchen: Knochenfunde aus Afrika"
           en: "Source card: bone finds from Africa"
-        header: [{ de: "Frage", en: "Question" }, { de: "Antwort", en: "Answer" }]
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
         rowHeaders: true
         rows:
-          - [
-              { de: "**Was?**", en: "**What?**" },
-              {
-                de: "Schädel und andere Knochen früher Menschen, Sachfunde.",
-                en: "Skulls and other bones of early humans, finds of objects.",
-              },
-            ]
-          - [
-              { de: "**Wer?**", en: "**Who?**" },
-              {
-                de: "Unbekannte frühe Menschen; Forschende haben sie später ausgegraben.",
-                en: "Unknown early humans; researchers dug them up later.",
-              },
-            ]
-          - [
-              { de: "**Wann?**", en: "**When?**" },
-              {
-                de: "Die ältesten Knochen sind viele hunderttausend Jahre alt, einige mehr als zwei Millionen.",
-                en: "The oldest bones are many hundreds of thousands of years old, some more than two million.",
-              },
-            ]
-          - [
-              { de: "**Für wen?**", en: "**For whom?**" },
-              {
-                de: "Für niemanden: Es sind Überreste, keine Botschaften.",
-                en: "For nobody: they are remains, not messages.",
-              },
-            ]
-          - [
-              { de: "**Warum?**", en: "**Why?**" },
-              {
-                de: "Sie sind übrig geblieben; sie sagen nichts über ihren Zweck.",
-                en: "They are what was left; they say nothing about a purpose.",
-              },
-            ]
-          - [
-              { de: "**Überrest oder Tradition?**", en: "**Unintentional or intentional?**" },
-              { de: "Überrest, unabsichtlich hinterlassen.", en: "Remain, left unintentionally." },
-            ]
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: Schädel und andere Knochen früher Menschen, Sachfunde.
+              en: Skulls and other bones of early humans, finds of objects.
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: Unbekannte frühe Menschen; Forschende haben sie später ausgegraben.
+              en: Unknown early humans; researchers dug them up later.
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: Die ältesten Knochen sind viele hunderttausend Jahre alt, einige mehr als zwei Millionen.
+              en: The oldest bones are many hundreds of thousands of years old, some more than two million.
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für niemanden: Es sind Überreste, keine Botschaften."
+              en: "For nobody: they are remains, not messages."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: Sie sind übrig geblieben; sie sagen nichts über ihren Zweck.
+              en: They are what was left; they say nothing about a purpose.
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Unintentional or intentional?**"
+            - de: Überrest, unabsichtlich hinterlassen.
+              en: Remain, left unintentionally.
   - type: section
     id: entwicklung
     title:
@@ -112,58 +142,49 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Die ältesten Knochen früher Menschen stammen aus **Afrika**. Dort entwickelten sich über Millionen Jahre verschiedene Menschenformen. Wichtig: Der heutige Mensch stammt nicht vom heutigen Affen ab. Menschen und Affen haben **gemeinsame Vorfahren**. Menschenformen sind Zweige eines Busches, keine Leiter: Einige lebten zur selben Zeit. Der Neandertaler ist nicht unser Vorfahr, sondern ein Verwandter. Er und der Homo sapiens begegneten sich.
-          en: |
-            The oldest bones of early humans come from **Africa**. There, different forms of humans developed over millions of years. Important: modern humans do not descend from today's apes. Humans and apes have **common ancestors**. Forms of humans are branches of a bush, not a ladder: some lived at the same time. The Neanderthal is not our ancestor but a relative. It and Homo sapiens met each other.
+          de:
+            "Die ältesten Knochen früher Menschen stammen aus **Afrika**. Dort entwickelten sich über Millionen Jahre verschiedene Menschenformen. Wichtig: Der heutige Mensch stammt nicht vom heutigen Affen ab. Menschen und Affen haben **gemeinsame Vorfahren**. Menschenformen sind Zweige eines Busches, keine Leiter: Einige lebten zur selben Zeit. Der Neandertaler ist nicht unser Vorfahr, sondern ein Verwandter. Er und der Homo sapiens begegneten sich.
+
+            "
+          en:
+            "The oldest bones of early humans come from **Africa**. There, different forms of humans developed over millions of years. Important: modern humans do not descend from today's apes. Humans and apes have **common ancestors**. Forms of humans are branches of a bush, not a ladder: some lived at the same time. The Neanderthal is not our ancestor but a relative. It and Homo sapiens met each other.
+
+            "
       - type: table
         caption:
-          de: "Menschenformen, ungefähr in der Reihenfolge ihres Auftretens"
-          en: "Forms of humans, roughly in the order in which they appeared"
+          de: Menschenformen, ungefähr in der Reihenfolge ihres Auftretens
+          en: Forms of humans, roughly in the order in which they appeared
         header:
-          [
-            { de: "Menschenform", en: "Form of human" },
-            { de: "Zeit, Ort, Besonderheit", en: "Time, place, special feature" },
-          ]
+          - de: Menschenform
+            en: Form of human
+          - de: Zeit, Ort, Besonderheit
+            en: Time, place, special feature
         rowHeaders: true
         rows:
-          - [
-              { de: "Australopithecus", en: "Australopithecus" },
-              {
-                de: "vor etwa 4 bis 2 Millionen Jahren in Afrika; ging aufrecht auf zwei Beinen",
-                en: "about 4 to 2 million years ago in Africa; walked upright on two legs",
-              },
-            ]
-          - [
-              { de: "Homo habilis", en: "Homo habilis" },
-              {
-                de: "vor etwa 2,5 Millionen Jahren in Afrika; stellte wohl einfache Steinwerkzeuge her",
-                en: "about 2.5 million years ago in Africa; probably made simple stone tools",
-              },
-            ]
-          - [
-              { de: "Homo erectus", en: "Homo erectus" },
-              {
-                de: "vor etwa 1,9 Millionen Jahren, erst in Afrika, dann auch in Asien und Europa; gehörte zu den Ersten, die Afrika verließen; nutzte vermutlich Feuer",
-                en: "about 1.9 million years ago, first in Africa, then also in Asia and Europe; one of the first to leave Africa; probably used fire",
-              },
-            ]
-          - [
-              { de: "Neandertaler", en: "Neanderthal" },
-              {
-                de: "vor etwa 400 000 bis 40 000 Jahren in Europa und Westasien; an die Kälte angepasst",
-                en: "about 400,000 to 40,000 years ago in Europe and western Asia; adapted to the cold",
-              },
-            ]
-          - [
-              { de: "Homo sapiens", en: "Homo sapiens" },
-              {
-                de: "ab etwa 300 000 Jahren in Afrika, später überall; das sind wir",
-                en: "from about 300,000 years ago in Africa, later everywhere; that is us",
-              },
-            ]
+          - - de: Australopithecus
+              en: Australopithecus
+            - de: vor etwa 4 bis 2 Millionen Jahren in Afrika; ging aufrecht auf zwei Beinen
+              en: about 4 to 2 million years ago in Africa; walked upright on two legs
+          - - de: Homo habilis
+              en: Homo habilis
+            - de: vor etwa 2,5 Millionen Jahren in Afrika; stellte wohl einfache Steinwerkzeuge her
+              en: about 2.5 million years ago in Africa; probably made simple stone tools
+          - - de: Homo erectus
+              en: Homo erectus
+            - de: vor etwa 1,9 Millionen Jahren, erst in Afrika, dann auch in Asien und Europa; gehörte zu den Ersten, die Afrika verließen; nutzte vermutlich Feuer
+              en: about 1.9 million years ago, first in Africa, then also in Asia and Europe; one of the first to leave Africa; probably used fire
+          - - de: Neandertaler
+              en: Neanderthal
+            - de: vor etwa 400 000 bis 40 000 Jahren in Europa und Westasien; an die Kälte angepasst
+              en: about 400,000 to 40,000 years ago in Europe and western Asia; adapted to the cold
+          - - de: Homo sapiens
+              en: Homo sapiens
+            - de: ab etwa 300 000 Jahren in Afrika, später überall; das sind wir
+              en: from about 300,000 years ago in Africa, later everywhere; that is us
       - type: definition
-        term: { de: "Homo sapiens", en: "Homo sapiens" }
+        term:
+          de: Homo sapiens
+          en: Homo sapiens
         explanation:
           de: Der heutige Mensch. Der Name ist Latein und heißt „der einsichtige Mensch“.
           en: The modern human. The name is Latin and means "wise human".
@@ -175,72 +196,58 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Die Karte zeigt die Wege schematisch. Sie ist eine **Darstellung**, kein Fund: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Die gestrichelten Pfeile zeigen die Richtung. Die Zahlen nummerieren Orte, nicht die zeitliche Reihenfolge. Der Pfeil nach Amerika führt über Asien und die Beringstraße. Die Jahre sind grobe Schätzungen und ändern sich mit neuen Funden.
-          en: |
-            The map shows the routes schematically. It is an **account**, not a find: researchers worked out the routes from bones and tools. The dashed arrows show the direction. The numbers number places, not the order in time. The arrow to the Americas leads across Asia and the Bering Strait. The years are rough estimates and change with new finds.
+          de:
+            "Die Karte zeigt die Wege schematisch. Sie ist eine **Darstellung**, kein Fund: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Die gestrichelten Pfeile zeigen die Richtung. Die Zahlen nummerieren Orte, nicht die zeitliche Reihenfolge. Der Pfeil nach Amerika führt über Asien und die Beringstraße. Die Jahre sind grobe Schätzungen und ändern sich mit neuen Funden.
+
+            "
+          en:
+            "The map shows the routes schematically. It is an **account**, not a find: researchers worked out the routes from bones and tools. The dashed arrows show the direction. The numbers number places, not the order in time. The arrow to the Americas leads across Asia and the Bering Strait. The years are rough estimates and change with new finds.
+
+            "
       - type: labelled-figure
         image: images/weltkarte-wege.svg
         legend: true
         alt:
-          de: "Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika."
-          en: "Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America."
+          de: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika.
+          en: Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America.
         caption:
           de: "Darstellung: Wege des Homo sapiens aus Afrika, vereinfacht gezeichnet."
           en: "Account: routes of Homo sapiens out of Africa, drawn in a simplified way."
-        source: { de: "eigene Zeichnung", en: "own drawing" }
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         licence: CC0-1.0
         labels:
-          - {
-              marker: "1",
-              x: 55.6,
-              y: 47.2,
-              text:
-                {
-                  de: "Afrika: Hier entsteht der Homo sapiens vor etwa 300 000 Jahren.",
-                  en: "Africa: Homo sapiens appears here about 300,000 years ago.",
-                },
-            }
-          - {
-              marker: "2",
-              x: 52.8,
-              y: 22.2,
-              text:
-                {
-                  de: "Europa: dauerhaft besiedelt seit etwa 45 000 Jahren.",
-                  en: "Europe: permanently settled since about 45,000 years ago.",
-                },
-            }
-          - {
-              marker: "3",
-              x: 76.4,
-              y: 25,
-              text:
-                {
-                  de: "Asien: Der Homo sapiens kam dort früher an als in Europa. Auch andere Menschenformen lebten schon dort.",
-                  en: "Asia: Homo sapiens arrived there earlier than in Europe. Other forms of humans already lived there too.",
-                },
-            }
-          - {
-              marker: "4",
-              x: 87.5,
-              y: 63.9,
-              text:
-                {
-                  de: "Australien: erreicht vor mehr als 50 000 Jahren.",
-                  en: "Australia: reached more than 50,000 years ago.",
-                },
-            }
-          - {
-              marker: "5",
-              x: 22.2,
-              y: 27.8,
-              text:
-                {
-                  de: "Amerika (Nord und Süd): erreicht vor mehr als 15 000 Jahren.",
-                  en: "The Americas (north and south): reached more than 15,000 years ago.",
-                },
-            }
+          - marker: "1"
+            x: 55.6
+            y: 47.2
+            text:
+              de: "Afrika: Hier entsteht der Homo sapiens vor etwa 300 000 Jahren."
+              en: "Africa: Homo sapiens appears here about 300,000 years ago."
+          - marker: "2"
+            x: 52.8
+            y: 22.2
+            text:
+              de: "Europa: dauerhaft besiedelt seit etwa 45 000 Jahren."
+              en: "Europe: permanently settled since about 45,000 years ago."
+          - marker: "3"
+            x: 76.4
+            y: 25
+            text:
+              de: "Asien: Der Homo sapiens kam dort früher an als in Europa. Auch andere Menschenformen lebten schon dort."
+              en: "Asia: Homo sapiens arrived there earlier than in Europe. Other forms of humans already lived there too."
+          - marker: "4"
+            x: 87.5
+            y: 63.9
+            text:
+              de: "Australien: erreicht vor mehr als 50 000 Jahren."
+              en: "Australia: reached more than 50,000 years ago."
+          - marker: "5"
+            x: 22.2
+            y: 27.8
+            text:
+              de: "Amerika (Nord und Süd): erreicht vor mehr als 15 000 Jahren."
+              en: "The Americas (north and south): reached more than 15,000 years ago."
   - type: section
     id: uebung
     title:
@@ -250,110 +257,159 @@ blocks:
       - type: ordering
         id: menschenformen-reihe
         text:
-          de: "Diese Menschenformen traten nacheinander auf. Bringe sie in die Reihenfolge, in der sie zuerst erschienen."
-          en: "These forms of humans appeared one after another. Put them in the order in which they first appeared."
+          de: Diese Menschenformen traten nacheinander auf. Bringe sie in die Reihenfolge, in der sie zuerst erschienen.
+          en: These forms of humans appeared one after another. Put them in the order in which they first appeared.
         items:
-          - { de: "Australopithecus", en: "Australopithecus" }
-          - { de: "Homo habilis", en: "Homo habilis" }
-          - { de: "Homo erectus", en: "Homo erectus" }
-          - { de: "Homo sapiens", en: "Homo sapiens" }
+          - de: Australopithecus
+            en: Australopithecus
+          - de: Homo habilis
+            en: Homo habilis
+          - de: Homo erectus
+            en: Homo erectus
+          - de: Homo sapiens
+            en: Homo sapiens
         explanation:
           de: Erst der aufrechte Australopithecus, dann der Werkzeugmacher Homo habilis, dann Homo erectus, zuletzt wir, der Homo sapiens (vor etwa 300 000 Jahren).
           en: First the upright Australopithecus, then the tool-maker Homo habilis, then Homo erectus and last us, Homo sapiens (about 300,000 years ago).
-      - type: true-false
-        id: vom-affen
+      - id: schaedel-aehnlich
+        type: single-choice
         text:
-          de: "Stimmt das? Der heutige Mensch stammt vom heutigen Schimpansen ab."
-          en: "True or false? Modern humans descend from today's chimpanzee."
-        answer: false
-        explanation:
-          de: Falsch. Menschen und Schimpansen haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. Keiner stammt vom anderen ab.
-          en: False. Humans and chimpanzees have common ancestors who lived many millions of years ago. Neither descends from the other.
-      - type: single-choice
-        id: wohin-zuerst
-        text:
-          de: "Wo entstand der Homo sapiens, und wohin zog er danach?"
-          en: "Where did Homo sapiens appear, and where did it go afterwards?"
+          de: Der Schädel eines frühen Menschen sieht dem Schädel eines Schimpansen in manchem ähnlich. Was folgt daraus?
+          en: The skull of an early human looks similar to a chimpanzee skull in some ways. What follows from this?
         options:
           - text:
-              {
-                de: "In Afrika; von dort in andere Teile der Erde",
-                en: "In Africa; from there to other parts of the Earth",
-              }
+              de: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
+              en: Both have common ancestors who lived many millions of years ago.
             correct: true
             info:
-              {
-                de: "Richtig: Die ältesten Funde stammen aus Afrika, von dort führen die Wege weiter.",
-                en: "Right: the oldest finds come from Africa, from there the routes lead on.",
-              }
-          - text: { de: "In Europa; von dort nach Afrika", en: "In Europe; from there to Africa" }
+              de: "Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren."
+              en: "Right: similarity shows kinship through common ancestors."
+          - text:
+              de: Der Mensch hat sich aus dem heutigen Schimpansen entwickelt.
+              en: Humans developed from today's chimpanzee.
             correct: false
             info:
-              {
-                de: "Falsch: Europa erreichte der Homo sapiens erst vor etwa 45 000 Jahren.",
-                en: "Wrong: Homo sapiens only reached Europe about 45,000 years ago.",
-              }
-          - text: { de: "In Amerika; von dort nach Asien", en: "In the Americas; from there to Asia" }
+              de: Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
+              en: Today's chimpanzee is no ancestor. It has also changed since the shared time.
+          - text:
+              de: Der Schädel gehört einem Schimpansen und nicht einem Menschen.
+              en: The skull belongs to a chimpanzee and not to a human.
             correct: false
             info:
-              {
-                de: "Falsch: Amerika wurde als eines der letzten Gebiete erreicht.",
-                en: "Wrong: the Americas were among the last regions reached.",
-              }
+              de: Ähnliche Merkmale heißen nicht, dass es dieselbe Art ist.
+              en: Similar features do not mean it is the same species.
+          - text:
+              de: Die Ähnlichkeit ist Zufall und sagt nichts über Verwandtschaft.
+              en: The similarity is chance and says nothing about kinship.
+            correct: false
+            info:
+              de: Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
+              en: Such similarities point to common ancestors.
         explanation:
-          de: Die ältesten Funde des Homo sapiens stammen aus Afrika.
-          en: The oldest finds of Homo sapiens come from Africa.
+          de: Menschen und Schimpansen sind Verwandte mit gemeinsamen Vorfahren, keiner stammt vom anderen ab.
+          en: Humans and chimpanzees are relatives with common ancestors; neither descends from the other.
+      - id: karte-aussage
+        type: single-choice
+        text:
+          de: Auf der Karte der Wege gehen gestrichelte Pfeile von Afrika aus, und fünf Orte tragen Zahlen. Welche Aussage über die Karte stimmt?
+          en: On the map of the routes, dashed arrows start in Africa and five places carry numbers. Which statement about the map is right?
+        material:
+          - type: figure
+            image: images/weltkarte-wege.svg
+            alt:
+              de: Vereinfachte Weltkarte mit gestrichelten Pfeilen, die von Afrika nach Europa, Asien, Australien und Amerika führen, und fünf nummerierten Orten.
+              en: Simplified world map with dashed arrows leading from Africa to Europe, Asia, Australia and the Americas, and five numbered places.
+            caption:
+              de: "Account: Wege des Homo sapiens, vereinfacht gezeichnet."
+              en: "Account: routes of Homo sapiens, drawn in a simplified way."
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+        options:
+          - text:
+              de: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen nummerieren nur Orte.
+              en: The arrows show directions of spread, the numbers only number places.
+            correct: true
+            info:
+              de: "Richtig: Die Reihenfolge der Zahlen sagt nichts über die Zeit."
+              en: "Right: the order of the numbers says nothing about time."
+          - text:
+              de: Die Zahlen zeigen, in welcher Reihenfolge der Mensch die Orte erreichte.
+              en: The numbers show the order in which humans reached the places.
+            correct: false
+            info:
+              de: Asien wurde früher erreicht als Europa, obwohl Europa die kleinere Zahl hat.
+              en: Asia was reached earlier than Europe, although Europe has the smaller number.
+          - text:
+              de: Die Pfeile zeigen die genauen Wege einzelner Menschen, die man fand.
+              en: The arrows show the exact routes of single people who were found.
+            correct: false
+            info:
+              de: Die Pfeile sind eine Deutung aus vielen Funden und zeigen keine genauen Wege.
+              en: The arrows are a reading of many finds and show no exact routes.
+          - text:
+              de: Die Karte beweist, dass alle Gruppen in einem einzigen Zug wanderten.
+              en: The map proves that all groups travelled in one single move.
+            correct: false
+            info:
+              de: Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
+              en: The spread happened in many steps over tens of thousands of years.
+        explanation:
+          de: "Die Karte ist eine vereinfachte Darstellung: Richtungen, nicht genaue Wege oder Zeiten."
+          en: "The map is a simplified account: directions, not exact routes or times."
       - type: number
         id: lange-in-afrika
         text:
-          de: "Der Homo sapiens entstand vor etwa 300 000 Jahren in Afrika. Dauerhaft besiedelte er Europa erst seit etwa 45 000 Jahren. Wie viele Jahre liegen dazwischen?"
-          en: "Homo sapiens appeared in Africa about 300,000 years ago. It settled Europe permanently only about 45,000 years ago. How many years lie between these two dates?"
+          de: Der Homo sapiens entstand vor etwa 300 000 Jahren in Afrika. Dauerhaft besiedelte er Europa erst seit etwa 45 000 Jahren. Wie viele Jahre liegen dazwischen?
+          en: Homo sapiens appeared in Africa about 300,000 years ago. It settled Europe permanently only about 45,000 years ago. How many years lie between these two dates?
         answer: 255000
         tolerance: 0
-        unit: { de: "Jahre", en: "years" }
+        unit:
+          de: Jahre
+          en: years
         mistakes:
-          - {
-              answer: 345000,
-              message:
-                {
-                  de: "Du hast addiert. Gesucht ist der Unterschied zwischen den beiden Zeitpunkten.",
-                  en: "You added. You need the difference between the two points in time.",
-                },
-            }
+          - answer: 345000
+            message:
+              de: Du hast addiert. Gesucht ist der Unterschied zwischen den beiden Zeitpunkten.
+              en: You added. You need the difference between the two points in time.
         explanation:
           de: 300 000 minus 45 000 ergibt 255 000 Jahre. Einzelne Gruppen verließen Afrika schon früher, aber dauerhaft in Europa blieben sie spät.
           en: 300,000 minus 45,000 is 255,000 years. Single groups left Africa earlier, but they stayed in Europe permanently only late.
-      - type: single-choice
-        id: karte-lesen
+      - id: karte-darstellung
+        type: single-choice
         text:
-          de: "Warum ist die Karte der Wege eine Darstellung und keine Quelle?"
-          en: "Why is the map of the routes an account and not a source?"
+          de: Warum ist die Karte der Wege eine Darstellung und keine Quelle?
+          en: Why is the map of the routes an account and not a source?
         options:
           - text:
-              {
-                de: "Forschende haben sie heute aus Funden erschlossen und gezeichnet.",
-                en: "Researchers worked it out from finds and drew it today.",
-              }
+              de: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
+              en: Researchers worked it out from finds and drew it today.
             correct: true
             info:
-              {
-                de: "Richtig: Eine Darstellung entsteht später und beruht auf Quellen.",
-                en: "Right: an account is made later and relies on sources.",
-              }
-          - text: { de: "Weil sie Pfeile hat.", en: "Because it has arrows." }
+              de: "Richtig: Eine Darstellung entsteht später und beruht auf Quellen."
+              en: "Right: an account is made later and relies on sources."
+          - text:
+              de: Weil sie auf Funden beruht, ist sie selbst ein Fund aus der Steinzeit.
+              en: Because it relies on finds, it is itself a find from the Stone Age.
             correct: false
             info:
-              {
-                de: "Pfeile sagen nichts darüber, ob etwas Quelle oder Darstellung ist. Entscheidend ist, wann es entstand.",
-                en: "Arrows say nothing about whether something is a source or an account. What matters is when it was made.",
-              }
-          - text: { de: "Weil sie Afrika zeigt.", en: "Because it shows Africa." }
+              de: Beruhen auf Quellen macht etwas nicht selbst zur Quelle.
+              en: Relying on sources does not make something a source itself.
+          - text:
+              de: Weil sie Jahreszahlen nennt, die damals schon aufgeschrieben wurden.
+              en: Because it gives years that were written down back then.
             correct: false
             info:
-              {
-                de: "Der Ort entscheidet das nicht, sondern die Entstehungszeit.",
-                en: "The place does not decide that, but the time it was made.",
-              }
+              de: In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
+              en: In the Stone Age there was no writing and no years.
+          - text:
+              de: Weil Karten nie Quellen sein können, egal wann sie entstehen.
+              en: Because maps can never be sources, whenever they are made.
+            correct: false
+            info:
+              de: Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
+              en: A map from the time itself would be a source. What matters is when it was made.
         explanation:
           de: Eine Quelle stammt aus der Zeit selbst, eine Darstellung entsteht später.
           en: A source comes from the time itself, an account is made later.
