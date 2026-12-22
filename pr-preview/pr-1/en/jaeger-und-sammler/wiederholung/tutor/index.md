@@ -48,6 +48,6 @@ Can you do this already?
 In short: **prehistory** is the time before writing. Because nobody wrote anything down, we only know it from finds. After it come ancient times, the Middle Ages and modern times.
 
 Short test: How do we know anything about prehistory?
-- From finds such as tools and bones ✓: Right: nobody wrote anything down back then. So researchers interpret finds.
 - From books written by people back then: Wrong: there was no writing yet.
+- From finds such as tools and bones ✓: Right: nobody wrote anything down back then. So researchers interpret finds.
 - From drawings by people of today: Wrong: such drawings are themselves based on finds.

@@ -159,10 +159,10 @@ Was die ersten Bauern begannen, wirkt bis heute. Brot kommt noch immer vom Feld,
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Menschen bauten ihr Essen an, statt es zu sammeln. – Richtig: Die Menschen erzeugten ihre Nahrung jetzt selbst.
-  - ✓ Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben. – Richtig: Das Wohnen änderte sich tief.
-  - ✓ Einige Familien hatten mehr Vieh und Vorräte als andere. – Richtig: Das veränderte das Zusammenleben.
   - ✗ Die Menschen jagten weiter Tiere, so wie ihre Vorfahren. – Das zeigt, was gleich blieb. Es spricht nicht für einen Umbruch.
+  - ✓ Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben. – Richtig: Das Wohnen änderte sich tief.
   - ✗ Ein bekannter Archäologe hat dem Wandel diesen Namen gegeben. – Ein Name allein belegt nicht, dass er passt.
+  - ✓ Einige Familien hatten mehr Vieh und Vorräte als andere. – Richtig: Das veränderte das Zusammenleben.
 - Lösung: Die Menschen bauten ihr Essen an, statt es zu sammeln.; Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben.; Einige Familien hatten mehr Vieh und Vorräte als andere.
 - Erklärung: Für „Revolution“ spricht, dass der Wandel tief ging. Dagegen spricht, dass er so lange dauerte.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -172,8 +172,8 @@ Was die ersten Bauern begannen, wirkt bis heute. Brot kommt noch immer vom Feld,
 - Aufgabe: Ist „Neolithische Revolution“ ein passendes Wort? Welches Urteil ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam. – Richtig: Dieses Urteil nennt einen Grund und eine Grenze.
   - ✗ Ja, denn die Menschen wurden rasch zu Bauern, wenn auch mit Mühe. – Das stimmt nicht: Der Wandel dauerte Jahrtausende.
+  - ✓ Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam. – Richtig: Dieses Urteil nennt einen Grund und eine Grenze.
   - ✗ Nein, denn vor allem der Wohnort wurde anders, wenn auch auf Dauer. – Nahrung und Arbeit änderten sich auch stark, nicht vor allem der Wohnort.
 - Lösung: Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam.
 - Erklärung: Ein gutes Urteil sagt, was für das Wort spricht und was dagegen. Dann entscheidet es.

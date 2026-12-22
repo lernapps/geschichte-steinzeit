@@ -159,10 +159,10 @@ What the first farmers began still matters today. Bread still comes from fields,
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ People grew their food instead of gathering it. – Right: people now produced their food themselves.
-  - ✓ Instead of carrying tents along, people built houses that stayed put. – Right: housing changed deeply.
-  - ✓ Some families had more livestock and stores than others. – Right: this changed living together.
   - ✗ People went on hunting animals, just like their ancestors. – This shows what stayed the same. It does not speak for an upheaval.
+  - ✓ Instead of carrying tents along, people built houses that stayed put. – Right: housing changed deeply.
   - ✗ A well-known archaeologist gave the change this name. – A name alone does not show that it fits.
+  - ✓ Some families had more livestock and stores than others. – Right: this changed living together.
 - Solution: People grew their food instead of gathering it.; Instead of carrying tents along, people built houses that stayed put.; Some families had more livestock and stores than others.
 - Explanation: The word fits because the change went deep. It fits less because the change took so long.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -172,8 +172,8 @@ What the first farmers began still matters today. Bread still comes from fields,
 - Task: Is "Neolithic Revolution" a suitable term? Which judgement is best justified?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Yes, because food, housing and work became different, though slowly. – Right: this judgement gives a reason and a limit.
   - ✗ Yes, because people quickly became farmers, though with effort. – That is not true: the change took thousands of years.
+  - ✓ Yes, because food, housing and work became different, though slowly. – Right: this judgement gives a reason and a limit.
   - ✗ No, because mainly the place of living became different, though for good. – Food and work changed greatly too, not mainly the place of living.
 - Solution: Yes, because food, housing and work became different, though slowly.
 - Explanation: A good judgement says what speaks for the word and what against it. Then it decides.

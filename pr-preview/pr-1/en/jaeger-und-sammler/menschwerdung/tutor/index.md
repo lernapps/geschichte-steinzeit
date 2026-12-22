@@ -127,9 +127,9 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Task: The skull of an early human looks similar to a chimpanzee skull in some ways. What follows from this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Both have common ancestors who lived many millions of years ago. – Right: similarity shows kinship through common ancestors.
   - ✗ Humans developed from today's chimpanzee. – Today's chimpanzee is no ancestor. It has also changed since the shared time.
   - ✗ In truth, the skull comes from a chimpanzee. – Similar features do not mean that the skull comes from a chimpanzee.
+  - ✓ Both have common ancestors who lived many millions of years ago. – Right: similarity shows kinship through common ancestors.
   - ✗ The similarity is chance, and the two are not related. – Such similarities point to common ancestors.
 - Solution: Both have common ancestors who lived many millions of years ago.
 - Explanation: Humans and chimpanzees are related because they have common ancestors. Neither descends from the other.
@@ -163,9 +163,9 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Task: Why is the map of the routes an account and not a source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Researchers worked it out from finds and drew it today. – Right: an account is made later and relies on sources.
   - ✗ Because it relies on finds, it is itself a find from the Stone Age. – Relying on sources does not make something a source itself.
   - ✗ Because it gives years that were written down back then. – In the Stone Age there was no writing and no years.
+  - ✓ Researchers worked it out from finds and drew it today. – Right: an account is made later and relies on sources.
   - ✗ Because a map cannot be a source, not even a very old one. – A map from the time itself would be a source. What matters is when it was made.
 - Solution: Researchers worked it out from finds and drew it today.
 - Explanation: A source comes from the time itself, an account is made later.

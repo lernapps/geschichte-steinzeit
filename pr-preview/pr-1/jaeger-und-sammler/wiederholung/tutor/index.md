@@ -48,6 +48,6 @@ Kannst du das schon?
 Kurz gesagt: Die **Urgeschichte** ist die Zeit vor der Schrift. Weil niemand etwas aufschrieb, kennen wir sie nur aus Funden. Danach kommen Antike, Mittelalter und Neuzeit.
 
 Kurztest: Woher wissen wir etwas über die Urgeschichte?
-- Aus Funden wie Werkzeugen und Knochen ✓: Richtig: Damals schrieb niemand etwas auf. Deshalb deuten Forschende Funde.
 - Aus Büchern der Menschen damals: Falsch: Damals gab es noch keine Schrift.
+- Aus Funden wie Werkzeugen und Knochen ✓: Richtig: Damals schrieb niemand etwas auf. Deshalb deuten Forschende Funde.
 - Aus Zeichnungen von Menschen von heute: Falsch: Solche Zeichnungen beruhen selbst erst auf Funden.

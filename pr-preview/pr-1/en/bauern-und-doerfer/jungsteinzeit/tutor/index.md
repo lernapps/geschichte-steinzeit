@@ -136,8 +136,8 @@ Comparison table, part 2: Old and New Stone Age:
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ People lived in one place for a longer time. – Right: people build solid houses when they stay longer.
   - ✓ People had grain and domestic animals. – Right: the grains and the bones of sheep and cattle show this.
-  - ✓ People went on hunting alongside. – Right: arrowheads show that hunting still played a role.
   - ✗ People had grain and therefore no longer needed to hunt. – The arrowheads show that people went on hunting.
+  - ✓ People went on hunting alongside. – Right: arrowheads show that hunting still played a role.
 - Solution: People lived in one place for a longer time.; People had grain and domestic animals.; People went on hunting alongside.
 - Explanation: Farmers of the New Stone Age grew grain, kept animals and still went hunting.
 - Link: [../?via=tutor#siedlung-deuten](../?via=tutor#siedlung-deuten)
@@ -147,9 +147,9 @@ Comparison table, part 2: Old and New Stone Age:
 - Task: The Near East (east of the Mediterranean) has farming from about 9500 BC, central Europe only from about 5500 BC. Before that, hunters and gatherers lived in central Europe. What follows?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The change came in different regions at very different times. – Right: more than three thousand years lie between the start in the two regions.
   - ✗ The farmers pushed out the hunters in central Europe within a few years. – The change took centuries and went differently from place to place.
   - ✗ Farming was invented in central Europe independently and at the same time. – Then farming would have to be equally old in both regions. But thousands of years lie between.
+  - ✓ The change came in different regions at very different times. – Right: more than three thousand years lie between the start in the two regions.
   - ✗ The hunters and gatherers died out before farmers came. – There is no hint of that. Both ways of life often existed side by side.
 - Solution: The change came in different regions at very different times.
 - Explanation: People did not settle everywhere at the same time. It happened bit by bit, over thousands of years.
@@ -170,8 +170,8 @@ Comparison table, part 2: Old and New Stone Age:
 - Task: In a lake bed you find wooden piles, clay pots and grains of cereal. What can you conclude most safely?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People lived there who had grain and made pots. – Right: piles, pots and grains show that people with grain lived there.
   - ✗ Hunters lived there who kept moving on and left their things behind. – People who drive piles into the ground want to stay. That does not fit constant moving.
+  - ✓ People lived there who had grain and made pots. – Right: piles, pots and grains show that people with grain lived there.
   - ✗ The houses of these people stood on the piles above the water. – This is uncertain. The piles alone do not show where the floor of the house was.
 - Solution: People lived there who had grain and made pots.
 - Explanation: You only conclude what the find shows: a settlement with grain and pots.

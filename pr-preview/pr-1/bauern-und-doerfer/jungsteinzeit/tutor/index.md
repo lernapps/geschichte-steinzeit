@@ -136,8 +136,8 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Menschen wohnten längere Zeit an einem Ort. – Richtig: Feste Häuser baut man, wenn man länger bleibt.
   - ✓ Die Menschen hatten Getreide und Haustiere. – Richtig: Die Körner und die Knochen von Schafen und Rindern zeigen das.
-  - ✓ Die Menschen jagten daneben weiterhin. – Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte.
   - ✗ Die Menschen hatten Getreide und mussten deshalb nicht mehr jagen. – Die Pfeilspitzen zeigen, dass die Menschen weiter jagten.
+  - ✓ Die Menschen jagten daneben weiterhin. – Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte.
 - Lösung: Die Menschen wohnten längere Zeit an einem Ort.; Die Menschen hatten Getreide und Haustiere.; Die Menschen jagten daneben weiterhin.
 - Erklärung: Die Bauern der Jungsteinzeit bauten Getreide an, hielten Tiere und jagten trotzdem weiter.
 - Link: [../?via=tutor#siedlung-deuten](../?via=tutor#siedlung-deuten)
@@ -147,9 +147,9 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Aufgabe: Im Vorderen Orient (östlich vom Mittelmeer) gibt es Ackerbau seit etwa 9500 v. Chr., in Mitteleuropa erst seit etwa 5500 v. Chr. Davor lebten in Mitteleuropa Jäger und Sammler. Was folgt daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten. – Richtig: Zwischen dem Beginn in den beiden Gegenden liegen mehr als dreitausend Jahre.
   - ✗ Die Bauern verdrängten die Jäger in Mitteleuropa innerhalb weniger Jahre. – Der Wandel dauerte Jahrhunderte und lief je nach Ort verschieden ab.
   - ✗ Der Ackerbau wurde in Mitteleuropa unabhängig und gleichzeitig erfunden. – Dann müsste der Ackerbau in beiden Gegenden gleich alt sein. Dazwischen liegen aber Jahrtausende.
+  - ✓ Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten. – Richtig: Zwischen dem Beginn in den beiden Gegenden liegen mehr als dreitausend Jahre.
   - ✗ Die Jäger und Sammler starben aus, bevor Bauern kamen. – Dafür gibt es keinen Hinweis. Beide Lebensweisen bestanden oft nebeneinander.
 - Lösung: Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten.
 - Erklärung: Die Menschen wurden nicht überall gleichzeitig sesshaft. Das geschah nach und nach, über Jahrtausende.
@@ -170,8 +170,8 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Aufgabe: In einem Seeboden findet man Holzpfähle, Tongefäße und Getreidekörner. Was schließt man am sichersten daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dort lebten Menschen, die Getreide hatten und Gefäße herstellten. – Richtig: Pfähle, Gefäße und Körner zeigen, dass dort Menschen mit Getreide wohnten.
   - ✗ Dort lebten Jäger, die ständig weiterzogen und ihre Sachen liegen ließen. – Wer Pfähle in den Boden setzt, will länger bleiben. Das passt nicht zu ständigem Weiterziehen.
+  - ✓ Dort lebten Menschen, die Getreide hatten und Gefäße herstellten. – Richtig: Pfähle, Gefäße und Körner zeigen, dass dort Menschen mit Getreide wohnten.
   - ✗ Die Häuser dieser Menschen standen auf den Pfählen über dem Wasser. – Das ist unsicher. Die Pfähle allein zeigen nicht, wo der Boden des Hauses lag.
 - Lösung: Dort lebten Menschen, die Getreide hatten und Gefäße herstellten.
 - Erklärung: Schließe nur, was der Fund zeigt: eine Siedlung mit Getreide und Gefäßen.

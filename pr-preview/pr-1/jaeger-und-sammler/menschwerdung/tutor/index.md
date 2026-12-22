@@ -127,9 +127,9 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Aufgabe: Der Schädel eines frühen Menschen sieht dem Schädel eines Schimpansen in manchem ähnlich. Was folgt daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. – Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren.
   - ✗ Der Mensch hat sich aus dem heutigen Schimpansen entwickelt. – Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
   - ✗ Der Schädel stammt in Wahrheit von einem Schimpansen. – Ähnliche Merkmale heißen nicht, dass der Schädel von einem Schimpansen stammt.
+  - ✓ Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. – Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren.
   - ✗ Die Ähnlichkeit ist Zufall, verwandt sind die beiden nicht. – Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
 - Lösung: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
 - Erklärung: Menschen und Schimpansen sind verwandt, weil sie gemeinsame Vorfahren haben. Keiner stammt vom anderen ab.
@@ -163,9 +163,9 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Aufgabe: Warum ist die Karte der Wege eine Darstellung und keine Quelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Forschende haben sie heute aus Funden erschlossen und gezeichnet. – Richtig: Eine Darstellung entsteht später und beruht auf Quellen.
   - ✗ Weil sie auf Funden beruht, ist sie selbst ein Fund aus der Steinzeit. – Beruhen auf Quellen macht etwas nicht selbst zur Quelle.
   - ✗ Weil sie Jahreszahlen nennt, die damals schon aufgeschrieben wurden. – In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
+  - ✓ Forschende haben sie heute aus Funden erschlossen und gezeichnet. – Richtig: Eine Darstellung entsteht später und beruht auf Quellen.
   - ✗ Weil eine Karte keine Quelle sein kann, auch eine sehr alte nicht. – Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
 - Lösung: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
 - Erklärung: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht erst später.

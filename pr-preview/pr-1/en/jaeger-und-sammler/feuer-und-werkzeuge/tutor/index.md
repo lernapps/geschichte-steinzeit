@@ -151,9 +151,9 @@ The key question was: **How did people live before there were villages and field
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ People could cook food and digest it better. – Right: cooked food is softer and easier to digest.
+  - ✗ Thanks to fire the group could stay in one place. – Wrong: fire did not replace food. Groups moved on when it became scarce.
   - ✓ Predators probably kept more distance from the group. – Right: wild animals mostly avoid fire; researchers think so.
   - ✓ The group could meet at the fire in the evening. – Right: the fire gave light and warmth.
-  - ✗ Thanks to fire the group could stay in one place. – Wrong: fire did not replace food. Groups moved on when it became scarce.
 - Solution: People could cook food and digest it better.; Predators probably kept more distance from the group.; The group could meet at the fire in the evening.
 - Explanation: Fire warmed, protected, improved food and brought the group together. Still, it did not make people settle, that is, stay in one place for good.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
@@ -163,8 +163,8 @@ The key question was: **How did people live before there were villages and field
 - Task: Near Schöningen, wooden spears and horse bones with cut marks were found. What can you conclude most safely?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People hunted large animals with spears. – Right: spears and butchered bones at the same place show this.
   - ✗ People kept horses in their pens. – Cut marks show that the animals were butchered. There is no trace of pens.
+  - ✓ People hunted large animals with spears. – Right: spears and butchered bones at the same place show this.
   - ✗ People hunted alone, each for themselves. – The find does not show that each person hunted alone. Large, fast animals are more likely hunted together.
 - Solution: People hunted large animals with spears.
 - Explanation: You may only conclude what the find shows: hunting with spears.
@@ -175,9 +175,9 @@ The key question was: **How did people live before there were villages and field
 - Task: Which finds speak for the idea that hunters and gatherers planned their lives and lived in groups? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Large storehouses show that the group planned for winter. – Wrong: such storehouses belong to farmers, not to hunters and gatherers.
   - ✓ The Schöningen spears were carefully made of wood. – Right: this shows planning in material and shape.
   - ✓ Fireplaces speak for people meeting there. – Right: a shared fireplace points to living together.
-  - ✗ Large storehouses show that the group planned for winter. – Wrong: such storehouses belong to farmers, not to hunters and gatherers.
 - Solution: The Schöningen spears were carefully made of wood.; Fireplaces speak for people meeting there.
 - Explanation: Only finds from the Old Stone Age count as evidence, not things from the time of the farmers.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -187,9 +187,9 @@ The key question was: **How did people live before there were villages and field
 - Task: Which answer to the key question fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They roamed in small groups as hunters and gatherers and used fire and tools. – Right: this sums up food, housing, tools and living together.
   - ✗ They lived in permanent villages, grew grain and kept animals for milk and wool. – That was only later, in the New Stone Age.
   - ✗ They lived in caves, always stayed there and hunted the animals that lived close by. – There were also tents and huts. When food became scarce, the group moved on.
+  - ✓ They roamed in small groups as hunters and gatherers and used fire and tools. – Right: this sums up food, housing, tools and living together.
 - Solution: They roamed in small groups as hunters and gatherers and used fire and tools.
 - Explanation: Hunters and gatherers lived in small groups and moved on when food became scarce. In the next chapter you see what changes with villages.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

@@ -151,9 +151,9 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Man konnte Essen garen und besser verdauen. – Richtig: Gegartes Essen ist weicher und leichter zu verdauen.
+  - ✗ Dank Feuer konnte die Gruppe an einem Ort bleiben. – Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde.
   - ✓ Raubtiere hielten wohl mehr Abstand zur Gruppe. – Richtig: Wilde Tiere meiden meist das Feuer, das vermuten Forschende.
   - ✓ Die Gruppe konnte sich abends am Feuer treffen. – Richtig: Das Feuer gab Licht und Wärme.
-  - ✗ Dank Feuer konnte die Gruppe an einem Ort bleiben. – Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde.
 - Lösung: Man konnte Essen garen und besser verdauen.; Raubtiere hielten wohl mehr Abstand zur Gruppe.; Die Gruppe konnte sich abends am Feuer treffen.
 - Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem wurde die Gruppe nicht sesshaft, sie blieb also nicht für immer an einem Ort.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
@@ -163,8 +163,8 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
 - Aufgabe: Bei Schöningen fand man Holzspeere und Pferdeknochen mit Schnittspuren. Was schließt man daraus am sichersten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Menschen jagten große Tiere mit Speeren. – Richtig: Speere und zerlegte Knochen am selben Ort zeigen das.
   - ✗ Die Menschen hielten Pferde in ihren Gehegen. – Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
+  - ✓ Die Menschen jagten große Tiere mit Speeren. – Richtig: Speere und zerlegte Knochen am selben Ort zeigen das.
   - ✗ Die Menschen jagten allein, jeder für sich. – Der Fund zeigt nicht, dass jeder allein jagte. Große, schnelle Tiere jagt man eher gemeinsam.
 - Lösung: Die Menschen jagten große Tiere mit Speeren.
 - Erklärung: Du darfst nur schließen, was der Fund zeigt: Jagd mit Speeren.
@@ -175,9 +175,9 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
 - Aufgabe: Welche Funde sprechen dafür, dass Jäger und Sammler ihr Leben planten und in Gruppen lebten? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante. – Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern.
   - ✓ Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet. – Richtig: Das zeigt Planung bei Material und Form.
   - ✓ Feuerstellen sprechen dafür, dass Menschen sich dort trafen. – Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben.
-  - ✗ Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante. – Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern.
 - Lösung: Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.; Feuerstellen sprechen dafür, dass Menschen sich dort trafen.
 - Erklärung: Als Beleg taugen nur Funde aus der Altsteinzeit, nicht Dinge aus der Zeit der Bauern.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -187,9 +187,9 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
 - Aufgabe: Welche Antwort auf die Leitfrage passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge. – Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen.
   - ✗ Sie lebten in festen Dörfern, bauten Getreide an und hielten Tiere für Milch und Wolle. – Das war erst später so, in der Jungsteinzeit.
   - ✗ Sie wohnten in Höhlen, blieben immer dort und jagten die Tiere in der nahen Umgebung. – Es gab auch Zelte und Hütten. Wurde die Nahrung knapp, zog die Gruppe weiter.
+  - ✓ Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge. – Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen.
 - Lösung: Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge.
 - Erklärung: Jäger und Sammler lebten in kleinen Gruppen und zogen weiter, wenn die Nahrung knapp wurde. Im nächsten Kapitel siehst du, was sich mit den Dörfern ändert.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)
