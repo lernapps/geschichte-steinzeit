@@ -370,19 +370,19 @@ blocks:
               de: "Richtig: Die Körner und die Knochen von Schafen und Rindern zeigen das."
               en: "Right: the grains and the bones of sheep and cattle show this."
           - text:
-              de: Die Menschen jagten daneben weiterhin.
-              en: People went on hunting alongside.
-            correct: true
-            info:
-              de: "Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte."
-              en: "Right: arrowheads show that hunting still played a role."
-          - text:
               de: "Die Menschen hatten Getreide und mussten deshalb nicht mehr jagen."
               en: "People had grain and therefore no longer needed to hunt."
             correct: false
             info:
               de: "Die Pfeilspitzen zeigen, dass die Menschen weiter jagten."
               en: "The arrowheads show that people went on hunting."
+          - text:
+              de: Die Menschen jagten daneben weiterhin.
+              en: People went on hunting alongside.
+            correct: true
+            info:
+              de: "Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte."
+              en: "Right: arrowheads show that hunting still played a role."
         explanation:
           de: Die Bauern der Jungsteinzeit bauten Getreide an, hielten Tiere und jagten trotzdem weiter.
           en: Farmers of the New Stone Age grew grain, kept animals and still went hunting.
@@ -392,13 +392,6 @@ blocks:
           de: Im Vorderen Orient (östlich vom Mittelmeer) gibt es Ackerbau seit etwa 9500 v. Chr., in Mitteleuropa erst seit etwa 5500 v. Chr. Davor lebten in Mitteleuropa Jäger und Sammler. Was folgt daraus?
           en: The Near East (east of the Mediterranean) has farming from about 9500 BC, central Europe only from about 5500 BC. Before that, hunters and gatherers lived in central Europe. What follows?
         options:
-          - text:
-              de: Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten.
-              en: The change came in different regions at very different times.
-            correct: true
-            info:
-              de: "Richtig: Zwischen dem Beginn in den beiden Gegenden liegen mehr als dreitausend Jahre."
-              en: "Right: more than three thousand years lie between the start in the two regions."
           - text:
               de: Die Bauern verdrängten die Jäger in Mitteleuropa innerhalb weniger Jahre.
               en: The farmers pushed out the hunters in central Europe within a few years.
@@ -413,6 +406,13 @@ blocks:
             info:
               de: Dann müsste der Ackerbau in beiden Gegenden gleich alt sein. Dazwischen liegen aber Jahrtausende.
               en: Then farming would have to be equally old in both regions. But thousands of years lie between.
+          - text:
+              de: Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten.
+              en: The change came in different regions at very different times.
+            correct: true
+            info:
+              de: "Richtig: Zwischen dem Beginn in den beiden Gegenden liegen mehr als dreitausend Jahre."
+              en: "Right: more than three thousand years lie between the start in the two regions."
           - text:
               de: Die Jäger und Sammler starben aus, bevor Bauern kamen.
               en: The hunters and gatherers died out before farmers came.
@@ -448,19 +448,19 @@ blocks:
           en: In a lake bed you find wooden piles, clay pots and grains of cereal. What can you conclude most safely?
         options:
           - text:
-              de: "Dort lebten Menschen, die Getreide hatten und Gefäße herstellten."
-              en: "People lived there who had grain and made pots."
-            correct: true
-            info:
-              de: "Richtig: Pfähle, Gefäße und Körner zeigen, dass dort Menschen mit Getreide wohnten."
-              en: "Right: piles, pots and grains show that people with grain lived there."
-          - text:
               de: "Dort lebten Jäger, die ständig weiterzogen und ihre Sachen liegen ließen."
               en: "Hunters lived there who kept moving on and left their things behind."
             correct: false
             info:
               de: "Wer Pfähle in den Boden setzt, will länger bleiben. Das passt nicht zu ständigem Weiterziehen."
               en: "People who drive piles into the ground want to stay. That does not fit constant moving."
+          - text:
+              de: "Dort lebten Menschen, die Getreide hatten und Gefäße herstellten."
+              en: "People lived there who had grain and made pots."
+            correct: true
+            info:
+              de: "Richtig: Pfähle, Gefäße und Körner zeigen, dass dort Menschen mit Getreide wohnten."
+              en: "Right: piles, pots and grains show that people with grain lived there."
           - text:
               de: "Die Häuser dieser Menschen standen auf den Pfählen über dem Wasser."
               en: "The houses of these people stood on the piles above the water."

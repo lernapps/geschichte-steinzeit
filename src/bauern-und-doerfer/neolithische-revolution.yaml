@@ -397,20 +397,6 @@ blocks:
               de: "Richtig: Die Menschen erzeugten ihre Nahrung jetzt selbst."
               en: "Right: people now produced their food themselves."
           - text:
-              de: "Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben."
-              en: "Instead of carrying tents along, people built houses that stayed put."
-            correct: true
-            info:
-              de: "Richtig: Das Wohnen änderte sich tief."
-              en: "Right: housing changed deeply."
-          - text:
-              de: "Einige Familien hatten mehr Vieh und Vorräte als andere."
-              en: "Some families had more livestock and stores than others."
-            correct: true
-            info:
-              de: "Richtig: Das veränderte das Zusammenleben."
-              en: "Right: this changed living together."
-          - text:
               de: "Die Menschen jagten weiter Tiere, so wie ihre Vorfahren."
               en: "People went on hunting animals, just like their ancestors."
             correct: false
@@ -418,12 +404,26 @@ blocks:
               de: "Das zeigt, was gleich blieb. Es spricht nicht für einen Umbruch."
               en: "This shows what stayed the same. It does not speak for an upheaval."
           - text:
+              de: "Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben."
+              en: "Instead of carrying tents along, people built houses that stayed put."
+            correct: true
+            info:
+              de: "Richtig: Das Wohnen änderte sich tief."
+              en: "Right: housing changed deeply."
+          - text:
               de: "Ein bekannter Archäologe hat dem Wandel diesen Namen gegeben."
               en: "A well-known archaeologist gave the change this name."
             correct: false
             info:
               de: "Ein Name allein belegt nicht, dass er passt."
               en: "A name alone does not show that it fits."
+          - text:
+              de: "Einige Familien hatten mehr Vieh und Vorräte als andere."
+              en: "Some families had more livestock and stores than others."
+            correct: true
+            info:
+              de: "Richtig: Das veränderte das Zusammenleben."
+              en: "Right: this changed living together."
         explanation:
           de: Für „Revolution“ spricht, dass der Wandel tief ging. Dagegen spricht, dass er so lange dauerte.
           en: The word fits because the change went deep. It fits less because the change took so long.
@@ -434,19 +434,19 @@ blocks:
           en: Is "Neolithic Revolution" a suitable term? Which judgement is best justified?
         options:
           - text:
-              de: "Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam."
-              en: "Yes, because food, housing and work became different, though slowly."
-            correct: true
-            info:
-              de: "Richtig: Dieses Urteil nennt einen Grund und eine Grenze."
-              en: "Right: this judgement gives a reason and a limit."
-          - text:
               de: "Ja, denn die Menschen wurden rasch zu Bauern, wenn auch mit Mühe."
               en: "Yes, because people quickly became farmers, though with effort."
             correct: false
             info:
               de: "Das stimmt nicht: Der Wandel dauerte Jahrtausende."
               en: "That is not true: the change took thousands of years."
+          - text:
+              de: "Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam."
+              en: "Yes, because food, housing and work became different, though slowly."
+            correct: true
+            info:
+              de: "Richtig: Dieses Urteil nennt einen Grund und eine Grenze."
+              en: "Right: this judgement gives a reason and a limit."
           - text:
               de: "Nein, denn vor allem der Wohnort wurde anders, wenn auch auf Dauer."
               en: "No, because mainly the place of living became different, though for good."

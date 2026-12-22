@@ -386,6 +386,13 @@ blocks:
               de: "Richtig: Gegartes Essen ist weicher und leichter zu verdauen."
               en: "Right: cooked food is softer and easier to digest."
           - text:
+              de: Dank Feuer konnte die Gruppe an einem Ort bleiben.
+              en: Thanks to fire the group could stay in one place.
+            correct: false
+            info:
+              de: "Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde."
+              en: "Wrong: fire did not replace food. Groups moved on when it became scarce."
+          - text:
               de: Raubtiere hielten wohl mehr Abstand zur Gruppe.
               en: Predators probably kept more distance from the group.
             correct: true
@@ -399,13 +406,6 @@ blocks:
             info:
               de: "Richtig: Das Feuer gab Licht und Wärme."
               en: "Right: the fire gave light and warmth."
-          - text:
-              de: Dank Feuer konnte die Gruppe an einem Ort bleiben.
-              en: Thanks to fire the group could stay in one place.
-            correct: false
-            info:
-              de: "Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde."
-              en: "Wrong: fire did not replace food. Groups moved on when it became scarce."
         explanation:
           de: "Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem wurde die Gruppe nicht sesshaft, sie blieb also nicht für immer an einem Ort."
           en: "Fire warmed, protected, improved food and brought the group together. Still, it did not make people settle, that is, stay in one place for good."
@@ -416,19 +416,19 @@ blocks:
           en: Near Schöningen, wooden spears and horse bones with cut marks were found. What can you conclude most safely?
         options:
           - text:
-              de: Die Menschen jagten große Tiere mit Speeren.
-              en: People hunted large animals with spears.
-            correct: true
-            info:
-              de: "Richtig: Speere und zerlegte Knochen am selben Ort zeigen das."
-              en: "Right: spears and butchered bones at the same place show this."
-          - text:
               de: Die Menschen hielten Pferde in ihren Gehegen.
               en: People kept horses in their pens.
             correct: false
             info:
               de: Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
               en: Cut marks show that the animals were butchered. There is no trace of pens.
+          - text:
+              de: Die Menschen jagten große Tiere mit Speeren.
+              en: People hunted large animals with spears.
+            correct: true
+            info:
+              de: "Richtig: Speere und zerlegte Knochen am selben Ort zeigen das."
+              en: "Right: spears and butchered bones at the same place show this."
           - text:
               de: Die Menschen jagten allein, jeder für sich.
               en: People hunted alone, each for themselves.
@@ -458,6 +458,13 @@ blocks:
           en: Which finds speak for the idea that hunters and gatherers planned their lives and lived in groups? Choose all.
         options:
           - text:
+              de: Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante.
+              en: Large storehouses show that the group planned for winter.
+            correct: false
+            info:
+              de: "Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern."
+              en: "Wrong: such storehouses belong to farmers, not to hunters and gatherers."
+          - text:
               de: Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.
               en: The Schöningen spears were carefully made of wood.
             correct: true
@@ -471,13 +478,6 @@ blocks:
             info:
               de: "Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben."
               en: "Right: a shared fireplace points to living together."
-          - text:
-              de: Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante.
-              en: Large storehouses show that the group planned for winter.
-            correct: false
-            info:
-              de: "Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern."
-              en: "Wrong: such storehouses belong to farmers, not to hunters and gatherers."
         explanation:
           de: Als Beleg taugen nur Funde aus der Altsteinzeit, nicht Dinge aus der Zeit der Bauern.
           en: Only finds from the Old Stone Age count as evidence, not things from the time of the farmers.
@@ -487,13 +487,6 @@ blocks:
           de: Welche Antwort auf die Leitfrage passt am besten?
           en: Which answer to the key question fits best?
         options:
-          - text:
-              de: Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge.
-              en: They roamed in small groups as hunters and gatherers and used fire and tools.
-            correct: true
-            info:
-              de: "Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen."
-              en: "Right: this sums up food, housing, tools and living together."
           - text:
               de: Sie lebten in festen Dörfern, bauten Getreide an und hielten Tiere für Milch und Wolle.
               en: They lived in permanent villages, grew grain and kept animals for milk and wool.
@@ -508,6 +501,13 @@ blocks:
             info:
               de: Es gab auch Zelte und Hütten. Wurde die Nahrung knapp, zog die Gruppe weiter.
               en: There were also tents and huts. When food became scarce, the group moved on.
+          - text:
+              de: Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge.
+              en: They roamed in small groups as hunters and gatherers and used fire and tools.
+            correct: true
+            info:
+              de: "Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen."
+              en: "Right: this sums up food, housing, tools and living together."
         explanation:
           de: Jäger und Sammler lebten in kleinen Gruppen und zogen weiter, wenn die Nahrung knapp wurde. Im nächsten Kapitel siehst du, was sich mit den Dörfern ändert.
           en: Hunters and gatherers lived in small groups and moved on when food became scarce. In the next chapter you see what changes with villages.

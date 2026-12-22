@@ -27,6 +27,9 @@ blocks:
       de: Woher wissen wir etwas über die Urgeschichte?
       en: How do we know anything about prehistory?
     options:
+      - text: { de: "Aus Büchern der Menschen damals", en: "From books written by people back then" }
+        correct: false
+        info: { de: "Falsch: Damals gab es noch keine Schrift.", en: "Wrong: there was no writing yet." }
       - text: { de: "Aus Funden wie Werkzeugen und Knochen", en: "From finds such as tools and bones" }
         correct: true
         info:
@@ -34,9 +37,6 @@ blocks:
             de: "Richtig: Damals schrieb niemand etwas auf. Deshalb deuten Forschende Funde.",
             en: "Right: nobody wrote anything down back then. So researchers interpret finds.",
           }
-      - text: { de: "Aus Büchern der Menschen damals", en: "From books written by people back then" }
-        correct: false
-        info: { de: "Falsch: Damals gab es noch keine Schrift.", en: "Wrong: there was no writing yet." }
       - text: { de: "Aus Zeichnungen von Menschen von heute", en: "From drawings by people of today" }
         correct: false
         info:

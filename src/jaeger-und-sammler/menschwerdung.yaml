@@ -309,13 +309,6 @@ blocks:
           en: The skull of an early human looks similar to a chimpanzee skull in some ways. What follows from this?
         options:
           - text:
-              de: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
-              en: Both have common ancestors who lived many millions of years ago.
-            correct: true
-            info:
-              de: "Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren."
-              en: "Right: similarity shows kinship through common ancestors."
-          - text:
               de: Der Mensch hat sich aus dem heutigen Schimpansen entwickelt.
               en: Humans developed from today's chimpanzee.
             correct: false
@@ -329,6 +322,13 @@ blocks:
             info:
               de: Ähnliche Merkmale heißen nicht, dass der Schädel von einem Schimpansen stammt.
               en: Similar features do not mean that the skull comes from a chimpanzee.
+          - text:
+              de: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
+              en: Both have common ancestors who lived many millions of years ago.
+            correct: true
+            info:
+              de: "Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren."
+              en: "Right: similarity shows kinship through common ancestors."
           - text:
               de: Die Ähnlichkeit ist Zufall, verwandt sind die beiden nicht.
               en: The similarity is chance, and the two are not related.
@@ -414,13 +414,6 @@ blocks:
           en: Why is the map of the routes an account and not a source?
         options:
           - text:
-              de: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
-              en: Researchers worked it out from finds and drew it today.
-            correct: true
-            info:
-              de: "Richtig: Eine Darstellung entsteht später und beruht auf Quellen."
-              en: "Right: an account is made later and relies on sources."
-          - text:
               de: Weil sie auf Funden beruht, ist sie selbst ein Fund aus der Steinzeit.
               en: Because it relies on finds, it is itself a find from the Stone Age.
             correct: false
@@ -434,6 +427,13 @@ blocks:
             info:
               de: In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
               en: In the Stone Age there was no writing and no years.
+          - text:
+              de: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
+              en: Researchers worked it out from finds and drew it today.
+            correct: true
+            info:
+              de: "Richtig: Eine Darstellung entsteht später und beruht auf Quellen."
+              en: "Right: an account is made later and relies on sources."
           - text:
               de: Weil eine Karte keine Quelle sein kann, auch eine sehr alte nicht.
               en: Because a map cannot be a source, not even a very old one.
