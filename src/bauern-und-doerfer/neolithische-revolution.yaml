@@ -99,8 +99,8 @@ blocks:
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC the first farmers in central Europe."
       - type: text
         text:
-          de: "Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt."
-          en: "The sign ≈ means: the timeline is strongly shortened here."
+          de: "Suche die beiden Anfänge im Zeitstrahl."
+          en: "Find the two beginnings on the timeline."
       - type: text
         text:
           de: "Als Mitteleuropa schon Bauern hatte, starb in den Alpen ein Mann. Wir nennen ihn Ötzi."
@@ -118,8 +118,8 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text:
-          de: "Was verrät uns der Fund über Ötzi? Das **Quellenkärtchen** prüft das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben."
-          en: "What does the find tell us about Ötzi? The **source card** checks this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later."
+          de: "Was verrät uns der Fund über Ötzi? Lies das **Quellenkärtchen**."
+          en: "What does the find tell us about Ötzi? Read the **source card**."
       - type: table
         caption:
           de: "Quellenkärtchen: Ötzi, der Mann aus dem Eis"
@@ -153,8 +153,8 @@ blocks:
               en: We do not know for sure why he was travelling. Researchers think his equipment fits a journey in the mountains.
           - - de: "**Überrest oder Tradition?**"
               en: "**Remain or tradition?**"
-            - de: Überrest, unabsichtlich hinterlassen.
-              en: Remain, left unintentionally.
+            - de: "Überrest: unabsichtlich übrig geblieben."
+              en: "Remain: left unintentionally."
       - type: text
         text:
           de: "Ötzi aß Getreide und Fleisch. Das verrät, was er aß. Ob er selbst Felder bestellte oder Tiere hielt, wissen wir dadurch nicht."
@@ -174,7 +174,7 @@ blocks:
             **Besitz:** Wer Getreide anbaut und Tiere hält, hat **Vorräte**. Deshalb gab es nun mehr Besitz: Land, Vieh und Vorräte. Manche hatten mehr als andere.
 
 
-            **Gewalt:** Auch in der Zeit der Bauern taten Menschen einander Gewalt an. Das zeigen Funde aus Talheim. Ob sie um Besitz stritten, wissen wir nicht.
+            **Gewalt:** Auch in der Zeit der Bauern taten Menschen einander Gewalt an. Das zeigen Funde aus Talheim in Süddeutschland. Ob sie um Besitz stritten, wissen wir nicht.
 
 
             **Arbeit:** Mit der Zeit machte nicht mehr jeder alles. Manche wurden Töpfer oder Weber und konnten das besonders gut. Das heißt **Arbeitsteilung**.
@@ -193,7 +193,7 @@ blocks:
             **Property:** Anyone who grows grain and keeps animals has **stores**. So there was now more property: land, livestock and stores. Some had more than others.
 
 
-            **Violence:** In the time of the farmers, too, people used violence against each other. Finds from Talheim show this. We do not know whether they fought over property.
+            **Violence:** In the time of the farmers, too, people used violence against each other. Finds from Talheim in southern Germany show this. We do not know whether they fought over property.
 
 
             **Work:** Over time, not everyone did everything any more. Some became potters or weavers and were especially good at it. This is called **division of labour**.
@@ -272,7 +272,10 @@ blocks:
           de: "Zurück zur Leitfrage: Passt das Wort „Revolution“?
 
 
-            **Dafür:** 1936 nannte der Archäologe Childe den Wandel so. Die Menschen erzeugten jetzt selbst Nahrung. Dabei veränderte sich ihr Zusammenleben stark.
+            Der Name stammt vom Archäologen Childe (1936). Ein Name allein beweist aber nichts, du brauchst Gründe.
+
+
+            **Dafür:** Die Menschen erzeugten jetzt selbst Nahrung. Dabei veränderte sich ihr Zusammenleben stark.
 
 
             **Dagegen:** Der Wandel dauerte Jahrtausende und kam nicht überall zur selben Zeit. Deshalb sagen viele heute lieber „neolithischer Übergang“, also ein allmählicher Wechsel.
@@ -284,7 +287,10 @@ blocks:
           en: "Back to the key question: does the word 'revolution' fit?
 
 
-            **For:** In 1936 the archaeologist Childe gave the change this name. People now produced food themselves. As a result, the way they lived together changed greatly.
+            The name comes from the archaeologist Childe (1936). But a name alone proves nothing, you need reasons.
+
+
+            **For:** People now produced food themselves. As a result, the way they lived together changed greatly.
 
 
             **Against:** The change took thousands of years and did not come everywhere at the same time. So many people today prefer 'Neolithic transition', meaning a gradual change.

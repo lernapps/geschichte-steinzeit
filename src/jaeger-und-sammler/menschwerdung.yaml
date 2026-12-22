@@ -21,13 +21,13 @@ blocks:
 
             Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und dann ausbreiteten.
 
-            Wann geschah das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+            Wann geschah das? Sieh auf den **Zeitstrahl** unten. Du kannst nichts anklicken, nur schauen. Die vier farbigen Felder reichen von der Urgeschichte bis heute. Der schwarze Balken zeigt, um welche Zeit es geht. Die Striche sind Jahreszahlen: Ab etwa 3000 v. Chr. (vor Christi Geburt) gab es Schrift. ≈ heißt: Hier ist stark gekürzt. Der Kasten „Ausschnitt“ vergrößert die Zeit, und die Zahl im Kreis erklärt die Liste darunter.
           en: |
             **Key question: How did people live before there were villages and fields?** To answer it, you first ask: where do humans come from, and how did they reach the whole Earth?
 
             After this page you can describe how the first humans developed in Africa and then spread.
 
-            When did this happen? The timeline shows it. ≈ means: the timeline is heavily shortened here.
+            When did this happen? Look at the **timeline** below. There is nothing to click, just look. The four coloured fields reach from prehistory to today. The black bar shows which time it is about. The ticks are years: writing began around 3000 BC (before the birth of Christ). ≈ means: heavily shortened here. The "Close-up" box enlarges the time, and the list below explains the number in the circle.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -111,9 +111,9 @@ blocks:
       - type: text
         text:
           de: |
-            Was können uns die Knochen aus Afrika verraten, und was nicht? Das Kärtchen gibt die Antwort.
+            Was können uns die Knochen aus Afrika verraten, und was nicht? Das **Quellenkärtchen** unten gibt die Antwort. Links steht jeweils die Frage, rechts die Antwort.
           en: |
-            What can the bones from Africa tell us, and what can they not? The card gives the answer.
+            What can the bones from Africa tell us, and what can they not? The **source card** below gives the answer. Each question is on the left, its answer on the right.
       - type: table
         caption:
           de: "Quellenkärtchen: Knochenfunde aus Afrika"
@@ -220,21 +220,21 @@ blocks:
       - type: text
         text:
           de: |
-            **Der Weg über die Erde.** Von Afrika aus zogen Menschen in andere Erdteile. Welche Wege nahm der Homo sapiens? Das zeigt die Karte mit gestrichelten Pfeilen.
+            **Der Weg über die Erde.** Von Afrika aus zogen Menschen in andere Erdteile. Welche Wege nahm der Homo sapiens? Sieh auf die **Karte** unten. Die gestrichelten Pfeile zeigen die Richtungen. Zu jeder Zahl steht unter der Karte ein Satz. Anklicken musst du nichts.
 
-            Niemand hat diese Wege damals aufgezeichnet. Deshalb ist die Karte kein Fund, sondern eine **Darstellung**: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Sie zeigt nur die Richtungen.
+            Niemand hat diese Wege damals aufgezeichnet. Deshalb ist die Karte kein Fund, sondern eine **Darstellung**: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen.
 
             Die Zahlen benennen Orte. Sie sagen nicht, welcher Ort zuerst erreicht wurde. Nach Amerika führt der Pfeil über Asien und die Beringstraße, eine Meerenge zwischen Asien und Amerika.
 
-            Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern.
+            Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern. Wie lange etwas später geschah, rechnest du aus: Zieh die kleinere Zahl von der größeren ab.
           en: |
-            **The way across the Earth.** From Africa, humans moved to other continents. Which routes did Homo sapiens take? The map shows them with dashed arrows.
+            **The way across the Earth.** From Africa, humans moved to other continents. Which routes did Homo sapiens take? Look at the **map** below. The dashed arrows show the directions. Below the map there is a sentence for each number. There is nothing to click.
 
-            Nobody recorded these routes back then. So the map is not a find but an **account**: researchers worked out the routes from bones and tools. It only shows the directions.
+            Nobody recorded these routes back then. So the map is not a find but an **account**: researchers worked out the routes from bones and tools.
 
             The numbers name places. They do not tell you which place was reached first. The arrow to the Americas leads across Asia and the Bering Strait, a narrow sea between Asia and America.
 
-            The years are rough estimates. New finds can change them.
+            The years are rough estimates. New finds can change them. To find out how much later something happened, take the smaller number from the larger one.
       - type: labelled-figure
         image: images/weltkarte-wege.svg
         legend: true
@@ -288,8 +288,8 @@ blocks:
       - type: ordering
         id: menschenformen-reihe
         text:
-          de: Diese Menschenformen traten nacheinander auf. Bringe sie in die Reihenfolge, in der sie zuerst erschienen.
-          en: These forms of humans appeared one after another. Put them in the order in which they first appeared.
+          de: Diese Menschenformen erschienen zu verschiedenen Zeiten zum ersten Mal. Bringe sie in diese Reihenfolge.
+          en: These forms of humans first appeared at different times. Put them in that order.
         items:
           - de: Australopithecus
             en: Australopithecus
@@ -316,12 +316,12 @@ blocks:
               de: Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
               en: Today's chimpanzee is no ancestor. It has also changed since the shared time.
           - text:
-              de: Der Schädel stammt in Wahrheit von einem Schimpansen.
-              en: In truth, the skull comes from a chimpanzee.
+              de: "Die Menschenformen bilden eine Leiter: erst Schimpanse, dann früher Mensch, dann wir."
+              en: "The forms of humans make a ladder: first chimpanzee, then early human, then us."
             correct: false
             info:
-              de: Ähnliche Merkmale heißen nicht, dass der Schädel von einem Schimpansen stammt.
-              en: Similar features do not mean that the skull comes from a chimpanzee.
+              de: Die Menschenformen gleichen einem Busch, und der heutige Schimpanse ist nicht unser Vorfahr.
+              en: The forms of humans are like a bush, and today's chimpanzee is not our ancestor.
           - text:
               de: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
               en: Both have common ancestors who lived many millions of years ago.
@@ -345,18 +345,50 @@ blocks:
           de: Auf der Karte der Wege gehen gestrichelte Pfeile von Afrika aus, und fünf Orte tragen Zahlen. Welche Aussage über die Karte stimmt?
           en: On the map of the routes, dashed arrows start in Africa and five places carry numbers. Which statement about the map is right?
         material:
-          - type: figure
+          - type: labelled-figure
             image: images/weltkarte-wege.svg
+            legend: true
             alt:
-              de: Vereinfachte Weltkarte mit gestrichelten Pfeilen, die von Afrika nach Europa, Asien, Australien und Amerika führen, und fünf nummerierten Orten.
-              en: Simplified world map with dashed arrows leading from Africa to Europe, Asia, Australia and the Americas, and five numbered places.
+              de: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika.
+              en: Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America.
             caption:
-              de: "Die Wege des Homo sapiens, vereinfacht. (Heute gezeichnet, kein Fund.)"
-              en: "The routes of Homo sapiens, simplified. (Drawn today, not a find.)"
+              de: "Die Wege des Homo sapiens aus Afrika, vereinfacht. Der Pfeil verlässt die Karte rechts und kommt links wieder herein, denn die Erde ist rund. Dort liegt die Beringstraße. (Heute gezeichnet, kein Fund.)"
+              en: "The routes of Homo sapiens out of Africa, simplified. The arrow leaves the map on the right and comes back in on the left, because the Earth is round. The Bering Strait lies there. (Drawn today, not a find.)"
             source:
               de: eigene Zeichnung
               en: own drawing
             licence: CC0-1.0
+            labels:
+              - marker: "1"
+                x: 55.6
+                y: 47.2
+                text:
+                  de: "Afrika: Hier entsteht der Homo sapiens vor etwa 300 000 Jahren."
+                  en: "Africa: Homo sapiens appears here about 300,000 years ago."
+              - marker: "2"
+                x: 52.8
+                y: 22.2
+                text:
+                  de: "Europa: dauerhaft besiedelt seit etwa 45 000 Jahren."
+                  en: "Europe: permanently settled since about 45,000 years ago."
+              - marker: "3"
+                x: 76.4
+                y: 25
+                text:
+                  de: "Asien: Der Homo sapiens kam dort früher an als in Europa. Auch andere Menschenformen lebten schon dort."
+                  en: "Asia: Homo sapiens arrived there earlier than in Europe. Other forms of humans already lived there too."
+              - marker: "4"
+                x: 87.5
+                y: 63.9
+                text:
+                  de: "Australien: erreicht vor mehr als 50 000 Jahren."
+                  en: "Australia: reached more than 50,000 years ago."
+              - marker: "5"
+                x: 22.2
+                y: 27.8
+                text:
+                  de: "Amerika (Nord und Süd): erreicht vor mehr als 15 000 Jahren."
+                  en: "The Americas (north and south): reached more than 15,000 years ago."
         options:
           - text:
               de: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen benennen Orte.
@@ -380,12 +412,12 @@ blocks:
               de: Die Pfeile sind eine Deutung aus vielen Funden und zeigen keine genauen Wege.
               en: The arrows are a reading of many finds and show no exact routes.
           - text:
-              de: Die Karte zeigt, dass die Menschen in einem einzigen Zug wanderten.
-              en: The map shows that people travelled in one single move.
+              de: Die Jahre zu den Zahlen sind genau und können sich nicht mehr ändern.
+              en: The years for the numbers are exact and can no longer change.
             correct: false
             info:
-              de: Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
-              en: The spread happened in many steps over tens of thousands of years.
+              de: Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern.
+              en: The years are rough estimates. New finds can change them.
         explanation:
           de: "Die Karte ist vereinfacht: Sie zeigt Richtungen, nicht genaue Wege oder Zeiten."
           en: "The map is simplified: it shows directions, not exact routes or times."
@@ -435,12 +467,12 @@ blocks:
               de: "Richtig: Eine Darstellung entsteht später und beruht auf Quellen."
               en: "Right: an account is made later and relies on sources."
           - text:
-              de: Weil eine Karte keine Quelle sein kann, auch eine sehr alte nicht.
-              en: Because a map cannot be a source, not even a very old one.
+              de: Weil sie nur Richtungen zeigt und deshalb zu ungenau für eine Quelle ist.
+              en: Because it only shows directions and is therefore too vague to be a source.
             correct: false
             info:
-              de: Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
-              en: A map from the time itself would be a source. What matters is when it was made.
+              de: Genau oder ungenau zählt hier nicht. Entscheidend ist, wann etwas entstand.
+              en: Exact or vague does not matter here. What matters is when something was made.
         explanation:
           de: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht erst später.
           en: A source comes from the time itself, an account is made later.

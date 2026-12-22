@@ -19,15 +19,15 @@ blocks:
           de: |
             **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?**
 
-            Nach dieser Seite kannst du beschreiben, wie Menschen in der **Altsteinzeit** lebten. Die Altsteinzeit ist der älteste und längste Teil der Steinzeit. Sie dauerte mehr als zwei Millionen Jahre.
+            Nach dieser Seite kannst du beschreiben, wie Menschen in der **Altsteinzeit** lebten. Die Altsteinzeit ist der älteste und längste Teil der Steinzeit. Sie dauerte mehr als zwei Millionen Jahre, also mehr als zweitausend Jahrtausende. Ein Jahrtausend hat 1000 Jahre.
 
-            Wann war das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+            Wann war das? Suche die Altsteinzeit im Zeitstrahl.
           en: |
             **Key question: How did people live before there were villages and fields?**
 
-            After this page you can describe how people lived in the **Old Stone Age**. The Old Stone Age is the oldest and longest part of the Stone Age. It lasted more than two million years.
+            After this page you can describe how people lived in the **Old Stone Age**. The Old Stone Age is the oldest and longest part of the Stone Age. It lasted more than two million years, that is more than two thousand millennia. A millennium is 1,000 years.
 
-            When was that? The timeline shows it. ≈ means: the timeline is heavily shortened here.
+            When was that? Find the Old Stone Age on the timeline.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,13 +40,13 @@ blocks:
               en: Old Stone Age
           ereignisse:
             - name:
-                de: Schöninger Speere (etwa)
-                en: Schöningen spears (about)
+                de: Faustkeile aus Chieti (mehr als 300 000 Jahre alt)
+                en: Hand axes from Chieti (more than 300,000 years old)
               jahr: -300000
             - name:
-                de: Ende der letzten Eiszeit (etwa)
-                en: End of the last ice age (about)
-              jahr: -9700
+                de: Höhlenbilder von Altamira (etwa)
+                en: Cave paintings of Altamira (about)
+              jahr: -15000
           texte:
             massstab:
               de: "Zeitstrahl: von der Urgeschichte bis heute"
@@ -89,14 +89,14 @@ blocks:
               en: "Already marked before:"
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere, um 9700 v. Chr. das Ende der letzten Eiszeit."
-          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: about 300,000 years ago the Schöningen spears, around 9700 BC the end of the last ice age."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor mehr als 300 000 Jahren die Faustkeile aus Chieti, um 15 000 v. Chr. die Höhlenbilder von Altamira."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: more than 300,000 years ago the hand axes from Chieti, around 15,000 BC the cave paintings of Altamira."
       - type: text
         text:
           de: |
             Ira findet auf einem Ausflug einen Stein. Eine Archäologin erklärt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie, weil sie wissen wollen, wie Menschen früher lebten.
 
-            Ira will das auch wissen. Deshalb „befragt“ Ira den Stein mit der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum?
+            Ira will das auch wissen. Deshalb „befragt“ Ira den Stein mit der **Quellenlupe**.
 
             *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
 
@@ -104,7 +104,7 @@ blocks:
           en: |
             On a trip Ira finds a stone. An archaeologist explains: that is a **hand axe**. Archaeologists dig up old things and interpret them because they want to know how people lived in the past.
 
-            Ira wants to know that too. So Ira "questions" the stone with the **source lens**: What? Who? When? For whom? Why?
+            Ira wants to know that too. So Ira "questions" the stone with the **source lens**.
 
             *Ira is invented. The hand axe is an example of many real finds.*
 
@@ -115,7 +115,7 @@ blocks:
           de: Foto von zwei Faustkeilen aus Feuerstein in einer Museumsvitrine. Beide sind tropfenförmig und haben viele abgeschlagene Kanten.
           en: Photo of two flint hand axes in a museum case. Both are drop-shaped and have many struck-off edges.
         caption:
-          de: "Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre."
+          de: "Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre."
           en: "Original finds: two flint hand axes found in the Abruzzo region in Italy, now in the museum in Chieti. They are very old, more than 300,000 years."
         source: https://commons.wikimedia.org/wiki/File:Paleolithic_hand_axes_-_Chieti_Museum_of_Biomedical_Sciences.jpg
         author: Cats' photos
@@ -123,9 +123,9 @@ blocks:
       - type: text
         text:
           de: |
-            Was wissen wir über die beiden Faustkeile? Das **Quellenkärtchen** sammelt die Antworten der Quellenlupe. Die letzte Zeile fragt: Blieb etwas unabsichtlich übrig (**Überrest**), oder wurde es mit Absicht für später weitergegeben (**Tradition**)?
+            Was wissen wir über die beiden Faustkeile? Lies das **Quellenkärtchen**.
           en: |
-            What do we know about the two hand axes? The **source card** collects the answers of the source lens. The last row asks: was something left unintentionally (a **remain**), or passed on on purpose for later (a **tradition**)?
+            What do we know about the two hand axes? Read the **source card**.
       - type: table
         caption:
           de: "Quellenkärtchen: Der Faustkeil"
@@ -173,10 +173,14 @@ blocks:
             Der Faustkeil sagt nicht, **wer** ihn gemacht hat. Trotzdem verrät er viel. Seine Kanten sind scharf, und er liegt gut in der Hand. Also konnten die Menschen Stein bearbeiten. Und sie planten, bevor sie zuschlugen, weil so eine Form nicht zufällig entsteht.
 
             Forschende setzen aus vielen solchen Funden ein Bild zusammen. Dieses Bild ist eine **Darstellung**, denn Menschen von heute haben es gemacht. Neue Funde können es ändern.
+
+            Der Faustkeil selbst ist dagegen eine **Quelle**: Er stammt aus der Zeit selbst, auch wenn er erst heute ausgegraben wird.
           en: |
             The hand axe does not say **who** made it. Still, it tells us a lot. Its edges are sharp, and it fits well in the hand. So people could work stone. And they planned before they struck, because such a shape does not come about by chance.
 
             Researchers put a picture together from many such finds. This picture is an **account**, because people of today made it. New finds can change it.
+
+            The hand axe itself, however, is a **source**: it comes from the time itself, even if it is only dug up today.
       - type: text
         text:
           de: |
@@ -189,7 +193,7 @@ blocks:
           de: Foto eines Höhlengewölbes mit gemalten Bisons in Rot, Braun und Schwarz auf hellem Fels.
           en: Photo of a cave ceiling with painted bison in red, brown and black on pale rock.
         caption:
-          de: "Original-Fund: Deckengemälde mit Bisons in der Höhle von Altamira in Spanien. Die Malereien sind etwa 15 000 bis 20 000 Jahre alt. Foto von 1959."
+          de: "Original-Fund: Deckengemälde mit Bisons in der Höhle von Altamira in Spanien. Die Malereien sind etwa 15 000 bis 20 000 Jahre alt. Foto von 1959."
           en: "Original find: ceiling painting of bison in the cave of Altamira in Spain. The paintings are about 15,000 to 20,000 years old. Photo from 1959."
         source: https://commons.wikimedia.org/wiki/File:Altamira_Nordspanien_Pr%C3%A4historische_H%C3%B6hlenmalerei_Deckengem%C3%A4lde_UniDiaVerlag_Nr._41501.tif
         author: Lissy Burges (Uni Dia Verlag)
@@ -282,9 +286,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wie veränderte sich das Leben von der Altsteinzeit zur Zeit der Bauern? Die Antworten sammelst du in einer Tabelle über beide Kapitel. Hier steht die Spalte der Altsteinzeit.
+            Wie veränderte sich das Leben von der Altsteinzeit zur Zeit der Bauern? Die Antworten sammelst du in der **Vergleichstabelle** über beide Kapitel. Links stehen die Merkmale, rechts daneben, wie es in der Altsteinzeit war.
           en: |
-            How did life change from the Old Stone Age to the time of the farmers? You collect the answers in a table over both chapters. Here is the Old Stone Age column.
+            How did life change from the Old Stone Age to the time of the farmers? You collect the answers in the **comparison table** over both chapters. The features are on the left, and next to them how it was in the Old Stone Age.
       - type: table
         caption:
           de: "Vergleichstabelle, Teil 1: Altsteinzeit"
@@ -373,22 +377,22 @@ blocks:
               en: A group lived here all year round in a permanent village.
             correct: false
             info:
-              de: Dafür fehlen Hinweise wie Löcher von Hauspfosten. Das wäre erst die Jungsteinzeit.
-              en: There are no hints such as holes left by house posts. That would only be the New Stone Age.
+              de: In der Altsteinzeit gab es keine festen Dörfer. Wurde die Nahrung knapp, zog die Gruppe weiter.
+              en: There were no permanent villages in the Old Stone Age. When food became scarce, the group moved on.
           - text:
-              de: Eine Gruppe baute hier Getreide an und hielt Tiere im Stall.
+              de: Eine Gruppe baute hier Getreide an und hielt Tiere in Gehegen.
               en: A group grew grain here and kept animals in a pen.
             correct: false
             info:
-              de: Nichts im Fund zeigt Felder oder Ställe. Die Knochen zeigen Zerlegen, nicht Halten.
-              en: Nothing in the find shows fields or pens. The bones show butchering, not keeping.
+              de: In der Altsteinzeit gab es noch keine Felder. Nichts im Fund zeigt Gehege. Die Knochen zeigen Zerlegen, nicht Halten.
+              en: There were no fields yet in the Old Stone Age. Nothing in the find shows pens. The bones show butchering, not keeping.
           - text:
-              de: Eine Gruppe lebte hier lange, weil die Feuerstelle so groß war.
-              en: A group lived here for long because the fireplace was so big.
+              de: Eine Gruppe blieb immer hier, weil es eine Feuerstelle gab.
+              en: A group always stayed here because there was a fireplace.
             correct: false
             info:
-              de: Aus der Größe einer Feuerstelle kann man nicht auf die Dauer des Aufenthalts schließen.
-              en: From the size of a fireplace you cannot tell how long people stayed.
+              de: Die Feuerstelle zeigt nur, dass Menschen hier waren. Wurde die Nahrung knapp, zog die Gruppe weiter.
+              en: The fireplace only shows that people were here. When food became scarce, the group moved on.
         explanation:
           de: "Du darfst nur schließen, was die Funde zeigen: Menschen waren hier, zerlegten Tiere und bearbeiteten Felle."
           en: "You may only conclude what the finds show: people were here, butchered animals and worked hides."

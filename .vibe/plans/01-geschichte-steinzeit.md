@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { app-content-guide: 2, checks-pass: 7 }
+failedChecks: { app-content-guide: 2, checks-pass: 8 }
 ---
 
 # Plan: geschichte-steinzeit, first version

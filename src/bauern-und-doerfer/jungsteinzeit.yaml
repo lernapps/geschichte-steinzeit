@@ -28,6 +28,9 @@ blocks:
             An manchen Seen stecken noch heute Holzpfähle im Boden. Sie stammen von **Pfahlbauten**, also von Siedlungen am Seeufer. Ob die Häuser über dem Wasser standen, ist unsicher. Manche Pfahlbauten sind aus der Jungsteinzeit, manche sind jünger.
 
 
+            Wann war das? Suche die Jungsteinzeit im Zeitstrahl. Bei Jahren v. Chr. liegt die größere Zahl weiter zurück. Für die Dauer ziehst du die kleinere Zahl von der größeren ab.
+
+
             Stell dir Tam vor, ein erfundenes Kind aus einem solchen Dorf. Was Tam dort sieht, zeigen dir die vier Bilder.
 
             "
@@ -41,6 +44,9 @@ blocks:
 
 
             In some lakes you can still find wooden piles in the ground. They come from **pile dwellings**, which are settlements on a lakeshore. We are not sure whether the houses stood over the water. Some pile dwellings are from the New Stone Age, some are younger.
+
+
+            When was that? Find the New Stone Age on the timeline. With years BC, the larger number is further back. For the length of a time, take the smaller number from the larger one.
 
 
             Imagine Tam, an invented child from such a village. The four pictures show you what Tam sees there.
@@ -61,10 +67,6 @@ blocks:
                 de: Erste Bauern in Mitteleuropa (etwa)
                 en: First farmers in central Europe (about)
               jahr: -5500
-            - name:
-                de: "Ötzi, der Mann aus dem Eis (etwa)"
-                en: "Ötzi, the man from the ice (about)"
-              jahr: -3300
           texte:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             massstab:
@@ -74,8 +76,8 @@ blocks:
               de: ""
               en: ""
             satz:
-              de: "Zeitstrahl: Die Jungsteinzeit in Mitteleuropa dauert von etwa 5500 v. Chr. bis etwa 2200 v. Chr. Ötzi lebt um 3300 v. Chr."
-              en: "Timeline: The New Stone Age in central Europe lasts from about 5500 BC to about 2200 BC. Ötzi lives around 3300 BC."
+              de: "Zeitstrahl: Die Jungsteinzeit in Mitteleuropa dauert von etwa 5500 v. Chr. bis etwa 2200 v. Chr."
+              en: "Timeline: The New Stone Age in central Europe lasts from about 5500 BC to about 2200 BC."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -107,16 +109,12 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Im Vorderen Orient gibt es um 3000 v. Chr. schon Schrift, in Mitteleuropa noch lange nicht. Eingetragen: um 5500 v. Chr. erste Bauern in Mitteleuropa, um 3300 v. Chr. Ötzi, der Mann aus dem Eis."
-          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. In the Near East there is writing by about 3000 BC, in central Europe not for a long time. Marked: around 5500 BC the first farmers in central Europe, around 3300 BC Ötzi, the man from the ice."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Eingetragen: um 5500 v. Chr. erste Bauern in Mitteleuropa."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. Marked: around 5500 BC the first farmers in central Europe."
       - type: text
         text:
-          de: "Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt."
-          en: "The sign ≈ means: the timeline is strongly shortened here."
-      - type: text
-        text:
-          de: "Woher wissen wir von den Pfahlbauten? Das **Quellenkärtchen** beantwortet das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben."
-          en: "How do we know about pile dwellings? The **source card** answers this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later."
+          de: "Woher wissen wir von den Pfahlbauten? Lies das **Quellenkärtchen**."
+          en: "How do we know about pile dwellings? Read the **source card**."
       - type: table
         caption:
           de: "Quellenkärtchen: Reste von Pfahlbauten"
@@ -150,8 +148,8 @@ blocks:
               en: People wanted to live and work by the water.
           - - de: "**Überrest oder Tradition?**"
               en: "**Remain or tradition?**"
-            - de: "Überrest: Niemand hat diese Dinge für uns hinterlassen."
-              en: "Remain, unintentional: nobody left these things for us."
+            - de: "Überrest: unabsichtlich übrig geblieben. Niemand hat diese Dinge für uns hinterlassen."
+              en: "Remain: left unintentionally. Nobody left these things for us."
   - type: section
     id: dorf
     title:
@@ -166,12 +164,18 @@ blocks:
 
             Was gehörte zu einem Dorf? Das zeigen die vier Bilder. Sie sind **Darstellungen**: Sie wurden erst heute gemacht. Dafür nutzt man Quellen, hier Funde von Pfosten, Gruben und Tongefäßen.
 
+
+            Die Bauern jagten trotzdem weiter, das zeigen Pfeilspitzen aus Feuerstein. Ackerbau gab es zuerst im Vorderen Orient (östlich vom Mittelmeer), seit etwa 9500 v. Chr. Nach Mitteleuropa kam er erst um 5500 v. Chr., nach und nach. Oft lebten Bauern sowie Jäger und Sammler nebeneinander.
+
             "
           en:
             "First some groups stayed longer in one place because lots of wild grain grew there. Then they sowed grain themselves. They had to wait for the harvest and became **settled**: they stayed for good.
 
 
             What did a village have? The four pictures show it. They are **accounts**: they were made only today. They rely on sources, here finds of posts, pits and clay pots.
+
+
+            The farmers still went hunting, as flint arrowheads show. Farming began in the Near East (east of the Mediterranean), about 9500 BC. It reached central Europe only around 5500 BC, bit by bit. Farmers and hunter-gatherers often lived side by side.
 
             "
       - type: figure
@@ -289,7 +293,7 @@ blocks:
             - de: "Kleine Gruppen, Aufgaben nach Alter und Können"
               en: "Small groups, jobs by age and skill"
             - de: Dorf mit Familien, mehr Arbeitsteilung (nicht alle machen dasselbe)
-              en: village with families, more division of labour (not everyone does the same job)
+              en: Village with families, more division of labour (not everyone does the same job)
   - type: section
     id: uebung
     title:

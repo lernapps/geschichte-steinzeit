@@ -23,7 +23,7 @@ blocks:
 
             Ira friert und fragt: Wie macht man Feuer, wenn es keine Streichhölzer gibt?
 
-            Wann lebten die Menschen, um die es hier geht? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+            Wann lebten die Menschen, um die es hier geht? Suche ihre Zeit im Zeitstrahl.
           en: |
             **Key question: How did people live before there were villages and fields?**
 
@@ -31,7 +31,7 @@ blocks:
 
             Ira is cold and asks: how do you make fire when there are no matches?
 
-            When did the people on this page live? The timeline shows it. ≈ means: the timeline is heavily shortened here.
+            When did the people on this page live? Find their time on the timeline.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,8 +40,8 @@ blocks:
             von: -2600000
             bis: -10000
             name:
-              de: Feuer und Werkzeuge
-              en: Fire and tools
+              de: Altsteinzeit
+              en: Old Stone Age
           ereignisse:
             - name:
                 de: Schöninger Speere (etwa)
@@ -100,13 +100,13 @@ blocks:
       - type: text
         text:
           de: |
-            Wie könnten die Menschen Feuer gemacht haben? Vier Bilder zeigen, wie Forschende sich das vorstellen.
+            Wie könnten die Menschen Feuer gemacht haben? Vier Bilder zeigen, wie Forschende sich das vorstellen. Lies sie von oben nach unten.
 
             Die Forschenden stützen sich auf alte Feuerstellen und auf eigene Versuche. Sie nutzen auch Funde von Pyrit (einem Mineral) und Zunderpilz, zum Beispiel bei Ötzi, einem Toten aus dem Eis der Alpen. Ötzi lebte aber viel später, in der Zeit der Bauern. Du lernst ihn im nächsten Kapitel kennen.
 
             Menschen nutzten Feuer schon lange davor. Wie die ersten Menschen an Feuer kamen, zeigen diese Bilder nicht. Die Zeichnungen sind von heute und keine Funde.
           en: |
-            How may people have made fire? Four pictures show how researchers imagine it.
+            How may people have made fire? Four pictures show how researchers imagine it. Read them from top to bottom.
 
             The researchers rely on old fireplaces and on their own experiments. They also use finds of pyrite (a mineral) and tinder fungus, for example with Ötzi, a dead man from the ice of the Alps. But Ötzi lived much later, in the time of the farmers. You will meet him in the next chapter.
 
@@ -164,11 +164,11 @@ blocks:
           de: |
             **Warum war Feuer so wichtig?** Es gab Wärme und Licht. Das half besonders in kalten Zeiten und in dunklen Nächten. Forschende vermuten, dass es auch Raubtiere fernhielt.
 
-            Außerdem konnten die Menschen ihr Essen garen. Gekochtes Essen ist weicher, deshalb ließ es sich leichter verdauen. Und am Feuer saß die Gruppe zusammen.
+            Außerdem konnten die Menschen ihr Essen garen. Gekochtes Essen ist weicher, deshalb ließ es sich leichter verdauen. Und am Feuer saß die Gruppe zusammen. Trotzdem blieb sie nicht für immer an einem Ort: Wurde die Nahrung knapp, zog sie weiter.
           en: |
             **Why was fire so important?** It gave warmth and light. That helped above all in cold times and on dark nights. Researchers think it also kept predators away.
 
-            People could also cook their food. Cooked food is softer, so it was easier to digest. And the group sat together around the fire.
+            People could also cook their food. Cooked food is softer, so it was easier to digest. And the group sat together around the fire. Still, it did not stay in one place for good: when food became scarce, it moved on.
       - type: definition
         term:
           de: Zunder
@@ -187,18 +187,18 @@ blocks:
           de: |
             Wie jagten die Menschen damals? Ein Fund aus Schöningen gibt Hinweise.
 
-            Du prüfst ihn mit der **Quellenlupe**. Denk daran: Eine **Quelle** stammt aus der Zeit selbst, eine **Darstellung** entsteht später. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
+            Prüfe ihn mit dem **Quellenkärtchen**.
           en: |
             How did people hunt back then? A find from Schöningen gives clues.
 
-            You check it with the **source lens**. Remember: a **source** comes from the time itself, an **account** is made later. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later.
+            Check it with the **source card**.
       - type: figure
         image: images/schoeninger-speere.jpg
         alt:
           de: Foto mehrerer langer, dünner Holzspeere nebeneinander auf schwarzem Grund, mit Maßstab und Nummern I bis VII und X. Darunter einige kurze Holzstücke.
           en: Photo of several long thin wooden spears next to each other on a black ground, with scale and numbers I to VII and X. Below them some short pieces of wood.
         caption:
-          de: "Original-Funde: Holzspeere aus Schöningen in Niedersachsen, rund 300 000 Jahre alt, mit Maßstab fotografiert."
+          de: "Original-Funde: Holzspeere aus Schöningen in Niedersachsen, rund 300 000 Jahre alt, mit Maßstab fotografiert."
           en: "Original finds: wooden spears from Schöningen in Lower Saxony, about 300,000 years old, photographed with a scale."
         source: https://commons.wikimedia.org/wiki/File:Sch%C3%B6ningen_wooden_artifacts_Lower_Palaeolithic.jpg
         author: Matthias Vogel
@@ -241,13 +241,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Was verraten die Speere?** Ein Speer entsteht nicht nebenbei. Also planten die Menschen ihre Jagd und konnten Holz bearbeiten. Wahrscheinlich jagten sie gemeinsam, denn Pferde sind große, schnelle Tiere.
+            **Was verraten die Speere?** Ein Speer entsteht nicht nebenbei. Also planten die Menschen ihre Jagd und konnten Holz bearbeiten. Wahrscheinlich jagten sie gemeinsam, denn Pferde sind große, schnelle Tiere. Tiere in Gehegen hielt damals noch niemand.
 
             **Warum die Mühe?** Mit **Waffen** und **Werkzeugen** bekamen die Menschen mehr Nahrung. Außerdem gewannen sie Felle und Knochen, aus denen sie neue Dinge machen konnten.
 
             Welches Werkzeug half bei welcher Arbeit? Die Tabelle zeigt es.
           en: |
-            **What do the spears tell us?** You do not make a spear in passing. So people planned their hunt and could work wood. They probably hunted together, because horses are large, fast animals.
+            **What do the spears tell us?** You do not make a spear in passing. So people planned their hunt and could work wood. They probably hunted together, because horses are large, fast animals. Nobody kept animals in pens back then.
 
             **Why the effort?** With **weapons** and **tools** people got more food. They also got hides and bones, which they could turn into new things.
 
@@ -277,8 +277,8 @@ blocks:
               en: Wood, later with a stone point
             - de: Jagen
               en: Hunting
-          - - de: Nadel
-              en: Needle
+          - - de: Knochennadel
+              en: Bone needle
             - de: Knochen
               en: Bone
             - de: Felle zu Kleidung nähen
@@ -301,7 +301,7 @@ blocks:
           de: Foto einer dünnen, hellen Knochenflöte auf einem dunklen Polster in einer Museumsvitrine.
           en: Photo of a thin pale bone flute on a dark cushion in a museum case.
         caption:
-          de: "Original-Fund: Flöte aus einem Gänsegeierknochen aus der Höhle Hohle Fels auf der Schwäbischen Alb, rund 40 000 Jahre alt. Foto im Urgeschichtlichen Museum Blaubeuren."
+          de: "Original-Fund: Flöte aus einem Gänsegeierknochen aus der Höhle Hohle Fels auf der Schwäbischen Alb, rund 40 000 Jahre alt. Foto im Urgeschichtlichen Museum Blaubeuren."
           en: "Original find: flute made from a griffon vulture bone from the cave Hohle Fels in the Swabian Jura, about 40,000 years old. Photo in the Museum of Prehistory in Blaubeuren."
         source: https://commons.wikimedia.org/wiki/File:Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg
         author: Tomatenpflanze
@@ -407,8 +407,8 @@ blocks:
               de: "Richtig: Das Feuer gab Licht und Wärme."
               en: "Right: the fire gave light and warmth."
         explanation:
-          de: "Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem wurde die Gruppe nicht sesshaft, sie blieb also nicht für immer an einem Ort."
-          en: "Fire warmed, protected, improved food and brought the group together. Still, it did not make people settle, that is, stay in one place for good."
+          de: "Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem blieb die Gruppe nicht für immer an einem Ort."
+          en: "Fire warmed, protected, improved food and brought the group together. Still, the group did not stay in one place for good."
       - id: speere-verraten
         type: single-choice
         text:
@@ -416,7 +416,7 @@ blocks:
           en: Near Schöningen, wooden spears and horse bones with cut marks were found. What can you conclude most safely?
         options:
           - text:
-              de: Die Menschen hielten Pferde in ihren Gehegen.
+              de: Die Menschen hielten Pferde in Gehegen.
               en: People kept horses in their pens.
             correct: false
             info:
@@ -458,12 +458,12 @@ blocks:
           en: Which finds speak for the idea that hunters and gatherers planned their lives and lived in groups? Choose all.
         options:
           - text:
-              de: Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante.
-              en: Large storehouses show that the group planned for winter.
+              de: Die Zeichnungen vom Feuermachen zeigen, wie die Gruppe zusammenarbeitete.
+              en: The drawings of fire making show how the group worked together.
             correct: false
             info:
-              de: "Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern."
-              en: "Wrong: such storehouses belong to farmers, not to hunters and gatherers."
+              de: "Falsch: Die Zeichnungen sind von heute und keine Funde."
+              en: "Wrong: the drawings are from today and are not finds."
           - text:
               de: Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.
               en: The Schöningen spears were carefully made of wood.
@@ -479,8 +479,8 @@ blocks:
               de: "Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben."
               en: "Right: a shared fireplace points to living together."
         explanation:
-          de: Als Beleg taugen nur Funde aus der Altsteinzeit, nicht Dinge aus der Zeit der Bauern.
-          en: Only finds from the Old Stone Age count as evidence, not things from the time of the farmers.
+          de: Als Beleg taugen nur Funde aus der Zeit selbst, keine Zeichnungen von heute.
+          en: Only finds from the time itself count as evidence, not drawings from today.
       - id: urteil-art
         type: single-choice
         text:
