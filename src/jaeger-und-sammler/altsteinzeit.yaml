@@ -1,0 +1,467 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Altsteinzeit: Jäger und Sammler"
+  en: "Old Stone Age: hunters and gatherers"
+description:
+  de: Du befragst einen Faustkeil und beschreibst, wie Jäger und Sammler lebten.
+  en: You question a hand axe and describe how hunters and gatherers lived.
+competencies:
+  - altsteinzeit
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Du befragst einen Fund
+      en: You question a find
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?**
+
+            Nach dieser Seite kannst du beschreiben, wie Menschen in der **Altsteinzeit** lebten. Die Altsteinzeit ist der älteste und längste Teil der Steinzeit. Sie dauerte mehr als zwei Millionen Jahre, also mehr als zweitausend Jahrtausende. Ein Jahrtausend hat 1000 Jahre.
+
+            Wann war das? Suche die Altsteinzeit im Zeitstrahl.
+          en: |
+            **Key question: How did people live before there were villages and fields?**
+
+            After this page you can describe how people lived in the **Old Stone Age**. The Old Stone Age is the oldest and longest part of the Stone Age. It lasted more than two million years, that is more than two thousand millennia. A millennium is 1,000 years.
+
+            When was that? Find the Old Stone Age on the timeline.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: -2600000
+            bis: -10000
+            name:
+              de: Altsteinzeit
+              en: Old Stone Age
+          ereignisse:
+            - name:
+                de: Faustkeile aus Chieti (mehr als 300 000 Jahre alt)
+                en: Hand axes from Chieti (more than 300,000 years old)
+              jahr: -300000
+            - name:
+                de: Höhlenbilder von Altamira (etwa)
+                en: Cave paintings of Altamira (about)
+              jahr: -15000
+          texte:
+            massstab:
+              de: "Zeitstrahl: von der Urgeschichte bis heute"
+              en: "Timeline: from prehistory to today"
+            kaestchen:
+              de: ""
+              en: ""
+            satz:
+              de: "Zeitstrahl: Die Altsteinzeit beginnt vor etwa 2,6 Millionen Jahren und endet um 10 000 v. Chr. Sie liegt ganz in der Urgeschichte, lange vor der Schrift."
+              en: "Timeline: The Old Stone Age begins about 2.6 million years ago and ends around 10,000 BC. It lies entirely in prehistory, long before writing."
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+        nojs:
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor mehr als 300 000 Jahren die Faustkeile aus Chieti, um 15 000 v. Chr. die Höhlenbilder von Altamira."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: more than 300,000 years ago the hand axes from Chieti, around 15,000 BC the cave paintings of Altamira."
+      - type: text
+        text:
+          de: |
+            Ira findet auf einem Ausflug einen Stein. Eine Archäologin erklärt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie, weil sie wissen wollen, wie Menschen früher lebten.
+
+            Ira will das auch wissen. Deshalb „befragt“ Ira den Stein mit der **Quellenlupe**.
+
+            *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
+
+            Wie sehen echte Faustkeile aus? Das Foto zeigt zwei.
+          en: |
+            On a trip Ira finds a stone. An archaeologist explains: that is a **hand axe**. Archaeologists dig up old things and interpret them because they want to know how people lived in the past.
+
+            Ira wants to know that too. So Ira "questions" the stone with the **source lens**.
+
+            *Ira is invented. The hand axe is an example of many real finds.*
+
+            What do real hand axes look like? The photo shows two.
+      - type: figure
+        image: images/faustkeile-chieti.jpg
+        alt:
+          de: Foto von zwei Faustkeilen aus Feuerstein in einer Museumsvitrine. Beide sind tropfenförmig und haben viele abgeschlagene Kanten.
+          en: Photo of two flint hand axes in a museum case. Both are drop-shaped and have many struck-off edges.
+        caption:
+          de: "Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre."
+          en: "Original finds: two flint hand axes found in the Abruzzo region in Italy, now in the museum in Chieti. They are very old, more than 300,000 years."
+        source: https://commons.wikimedia.org/wiki/File:Paleolithic_hand_axes_-_Chieti_Museum_of_Biomedical_Sciences.jpg
+        author: Cats' photos
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Was wissen wir über die beiden Faustkeile? Lies das **Quellenkärtchen**.
+          en: |
+            What do we know about the two hand axes? Read the **source card**.
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Der Faustkeil"
+          en: "Source card: the hand axe"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: Zwei Faustkeile aus Feuerstein, in Italien gefunden und im Museum fotografiert.
+              en: Two flint hand axes, found in Italy and photographed in a museum.
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: Unbekannte Menschen der Altsteinzeit haben sie gemacht.
+              en: Unknown people of the Old Stone Age made them.
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: Vor mehr als 300 000 Jahren.
+              en: More than 300,000 years ago.
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: Die Menschen machten sie für die eigene Gruppe, die sie im Alltag brauchte.
+              en: People made them for their own group, which needed them in daily life.
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: Die Menschen machten sie wahrscheinlich, um zu schneiden, zu schaben und zu hacken. Darauf deuten Spuren der Benutzung an vielen Faustkeilen.
+              en: People probably made them to cut, scrape and chop. Marks of use on many hand axes point to this.
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remain or tradition?**"
+            - de: "Überrest: unabsichtlich übrig geblieben."
+              en: "Remain: left unintentionally."
+  - type: section
+    id: lupe
+    title:
+      de: Was verrät der Faustkeil?
+      en: What does the hand axe tell us?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der Faustkeil sagt nicht, **wer** ihn gemacht hat. Trotzdem verrät er viel. Seine Kanten sind scharf, und er liegt gut in der Hand. Also konnten die Menschen Stein bearbeiten. Und sie planten, bevor sie zuschlugen, weil so eine Form nicht zufällig entsteht.
+
+            Forschende setzen aus vielen solchen Funden ein Bild zusammen. Dieses Bild ist eine **Darstellung**, denn Menschen von heute haben es gemacht. Neue Funde können es ändern.
+
+            Der Faustkeil selbst ist dagegen eine **Quelle**: Er stammt aus der Zeit selbst, auch wenn er erst heute ausgegraben wird.
+          en: |
+            The hand axe does not say **who** made it. Still, it tells us a lot. Its edges are sharp, and it fits well in the hand. So people could work stone. And they planned before they struck, because such a shape does not come about by chance.
+
+            Researchers put a picture together from many such finds. This picture is an **account**, because people of today made it. New finds can change it.
+
+            The hand axe itself, however, is a **source**: it comes from the time itself, even if it is only dug up today.
+      - type: text
+        text:
+          de: |
+            Nicht nur Werkzeuge erzählen von damals, auch Bilder. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände. Was haben sie gemalt? Sieh dir das Foto an.
+          en: |
+            Not only tools tell us about that time, pictures do too. People of the late Old Stone Age painted animals on cave walls. What did they paint? Look at the photo.
+      - type: figure
+        image: images/altamira-bisons.jpg
+        alt:
+          de: Foto eines Höhlengewölbes mit gemalten Bisons in Rot, Braun und Schwarz auf hellem Fels.
+          en: Photo of a cave ceiling with painted bison in red, brown and black on pale rock.
+        caption:
+          de: "Original-Fund: Deckengemälde mit Bisons in der Höhle von Altamira in Spanien. Die Malereien sind etwa 15 000 bis 20 000 Jahre alt. Foto von 1959."
+          en: "Original find: ceiling painting of bison in the cave of Altamira in Spain. The paintings are about 15,000 to 20,000 years old. Photo from 1959."
+        source: https://commons.wikimedia.org/wiki/File:Altamira_Nordspanien_Pr%C3%A4historische_H%C3%B6hlenmalerei_Deckengem%C3%A4lde_UniDiaVerlag_Nr._41501.tif
+        author: Lissy Burges (Uni Dia Verlag)
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term:
+          de: Faustkeil
+          en: Hand axe
+        explanation:
+          de: Ein Werkzeug aus Stein, an beiden Seiten scharf geschlagen. Man hielt es in der Faust.
+          en: A tool made of stone, struck sharp on both sides. People held it in the fist.
+      - type: definition
+        term:
+          de: Archäologin oder Archäologe
+          en: Archaeologist
+        explanation:
+          de: Eine Forscherin oder ein Forscher, die oder der alte Dinge ausgräbt und deutet.
+          en: A researcher who digs up old things and interprets them.
+  - type: section
+    id: leben
+    title:
+      de: So lebten Jäger und Sammler
+      en: How hunters and gatherers lived
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Nahrung.** In der Altsteinzeit gab es noch keine Felder. Deshalb lebten die Menschen als **Jäger und Sammler**: Sie jagten Tiere, fischten und sammelten Beeren, Nüsse und Wurzeln.
+
+            **Weiterziehen.** Wurde die Nahrung an einem Ort knapp, zog die Gruppe weiter, um satt zu werden. Deshalb gab es keine festen Dörfer.
+
+            **Wohnen.** Die Menschen wohnten in Zelten und Hütten aus Holz und Fell, manchmal auch in Höhlen. Spuren von Zelten und Hütten findet man auch im Freien. In Höhlen bleiben Funde besser erhalten.
+
+            **Aufgaben.** Berufe gab es noch nicht. Wer was tat, hing vom Alter und vom Können ab.
+
+            **Klima.** Sehr kalte und wärmere Zeiten wechselten sich ab. In einer **Eiszeit** war es in Mitteleuropa sehr kalt, und Gletscher (dicke Eismassen) bedeckten große Flächen. Dann lebten dort Tiere wie Mammut und Rentier.
+
+            Wie könnte ein Lager ausgesehen haben? Die Zeichnung zeigt eine Möglichkeit.
+          en: |
+            **Food.** In the Old Stone Age there were no fields yet. So people lived as **hunters and gatherers**: they hunted animals, fished and gathered berries, nuts and roots.
+
+            **Moving on.** When food became scarce in one place, the group moved on to have enough to eat. So there were no permanent villages.
+
+            **Housing.** People lived in tents and huts made of wood and hides, sometimes also in caves. Traces of tents and huts are also found in the open. Finds survive better in caves.
+
+            **Jobs.** There were no trades yet. Who did what depended on age and skill.
+
+            **Climate.** Very cold and warmer times took turns. In an **ice age** it was very cold in central Europe, and glaciers (thick masses of ice) covered large areas. Then animals such as mammoth and reindeer lived there.
+
+            What may a camp have looked like? The drawing shows one idea.
+      - type: figure
+        image: images/lager.svg
+        alt:
+          de: "Zeichnung eines Lagerplatzes: zwei Zelte aus Fell, dazwischen ein Feuer. Drei Menschen sitzen und stehen in der Nähe."
+          en: "Drawing of a camp: two tents made of hides with a fire between them. Three people sit and stand nearby."
+        caption:
+          de: "So könnte ein Lager von Jägern und Sammlern ausgesehen haben. (Heute gezeichnet, kein Fund.)"
+          en: "This is how a camp of hunters and gatherers may have looked. (Drawn today, not a find.)"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: definition
+        term:
+          de: Jäger und Sammler
+          en: Hunters and gatherers
+        explanation:
+          de: Menschen, die von dem leben, was sie jagen, fischen und sammeln. Sie bauen nichts selbst an.
+          en: People who live on what they hunt, fish and gather. They do not grow anything.
+      - type: definition
+        term:
+          de: Eiszeit
+          en: Ice age
+        explanation:
+          de: Eine lange, sehr kalte Zeit, in der Gletscher große Flächen bedecken. Dazwischen gab es Warmzeiten.
+          en: A long, very cold period in which glaciers cover large areas. In between there were warm periods.
+      - type: definition
+        term:
+          de: Altsteinzeit
+          en: Old Stone Age
+        explanation:
+          de: Der älteste Teil der Steinzeit, von vor etwa 2,6 Millionen Jahren bis etwa 10 000 v. Chr.
+          en: The oldest part of the Stone Age, from about 2.6 million years ago to about 10,000 BC.
+  - type: section
+    id: vergleich
+    title:
+      de: Die Vergleichstabelle beginnt
+      en: The comparison table starts
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie veränderte sich das Leben von der Altsteinzeit zur Zeit der Bauern? Die Antworten sammelst du in der **Vergleichstabelle** über beide Kapitel. Links stehen die Merkmale, rechts daneben, wie es in der Altsteinzeit war.
+          en: |
+            How did life change from the Old Stone Age to the time of the farmers? You collect the answers in the **comparison table** over both chapters. The features are on the left, and next to them how it was in the Old Stone Age.
+      - type: table
+        caption:
+          de: "Vergleichstabelle, Teil 1: Altsteinzeit"
+          en: "Comparison table, part 1: Old Stone Age"
+        header:
+          - de: Merkmal
+            en: Feature
+          - de: Altsteinzeit
+            en: Old Stone Age
+        rowHeaders: true
+        rows:
+          - - de: Nahrung
+              en: Food
+            - de: Jagen, Fischen, Sammeln
+              en: Hunting, fishing, gathering
+          - - de: Wohnen
+              en: Housing
+            - de: "Zelte und Hütten, manchmal Höhlen. Die Gruppe zieht weiter, wenn die Nahrung knapp wird."
+              en: "Tents and huts, sometimes caves. The group moves on when food becomes scarce."
+          - - de: Werkzeuge
+              en: Tools
+            - de: Faustkeil, Speer, Messer aus Stein, Holz und Knochen
+              en: Hand axe, spear, knife made of stone, wood and bone
+          - - de: Zusammenleben
+              en: Living together
+            - de: Kleine Gruppen, Aufgaben nach Alter und Können
+              en: Small groups, jobs by age and skill
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: darstellung-oder-quelle
+        type: single-choice
+        text:
+          de: Welches dieser Dinge ist eine Darstellung und keine Quelle aus der Altsteinzeit?
+          en: Which of these is an account and not a source from the Old Stone Age?
+        options:
+          - text:
+              de: Ein Faustkeil, 2020 in einer Kiesgrube ausgegraben
+              en: A hand axe dug up in a gravel pit in 2020
+            correct: false
+            info:
+              de: Er wurde zwar 2020 ausgegraben, stammt aber von damals. Also ist er eine Quelle (ein Überrest).
+              en: It was dug up in 2020, but it comes from back then. So it is a source (a remain).
+          - text:
+              de: Eine Zeichnung in einem Buch von 2020, die eine Jagdgruppe zeigt
+              en: A drawing in a book from 2020 showing a hunting group
+            correct: true
+            info:
+              de: "Richtig: Sie entstand heute. Jemand hat sich vorgestellt, wie es aussah, gestützt auf Funde."
+              en: "Right: it was made today. Someone imagined how it looked, based on finds."
+          - text:
+              de: Die verkohlten Reste einer Feuerstelle aus einer Höhle
+              en: The charred remains of a fireplace from a cave
+            correct: false
+            info:
+              de: Das ist ein Überrest von damals, also eine Quelle.
+              en: That is a remain from back then, so a source.
+          - text:
+              de: Ein Knochen mit Schnittspuren aus einem Lagerplatz
+              en: A bone with cut marks from a camp
+            correct: false
+            info:
+              de: Auch das ist ein Fund von damals, also eine Quelle.
+              en: That too is a find from back then, so a source.
+        explanation:
+          de: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht später und beruht auf Quellen.
+          en: A source comes from the time itself. An account is made later and relies on sources.
+      - id: fund-deuten
+        type: single-choice
+        text:
+          de: Forschende finden an einem alten Lagerplatz eine Feuerstelle mit Asche, Knochen mit Schnittspuren und Schaber aus Stein (damit säubert man Felle). Welche Deutung ist durch diese Funde am besten gestützt?
+          en: Researchers find at an old camp a fireplace with ash, bones with cut marks and stone scrapers (used to clean hides). Which reading is best supported by these finds?
+        options:
+          - text:
+              de: Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle.
+              en: A group stayed here, butchered animals and worked hides.
+            correct: true
+            info:
+              de: "Richtig: Schnittspuren und Schaber stützen das, die Feuerstelle zeigt den Aufenthalt."
+              en: "Right: cut marks and scrapers support this, the fireplace shows the stay."
+          - text:
+              de: Eine Gruppe wohnte hier das ganze Jahr in einem festen Dorf.
+              en: A group lived here all year round in a permanent village.
+            correct: false
+            info:
+              de: In der Altsteinzeit gab es keine festen Dörfer. Wurde die Nahrung knapp, zog die Gruppe weiter.
+              en: There were no permanent villages in the Old Stone Age. When food became scarce, the group moved on.
+          - text:
+              de: Eine Gruppe baute hier Getreide an und hielt Tiere in Gehegen.
+              en: A group grew grain here and kept animals in a pen.
+            correct: false
+            info:
+              de: In der Altsteinzeit gab es noch keine Felder. Nichts im Fund zeigt Gehege. Die Knochen zeigen Zerlegen, nicht Halten.
+              en: There were no fields yet in the Old Stone Age. Nothing in the find shows pens. The bones show butchering, not keeping.
+          - text:
+              de: Eine Gruppe blieb immer hier, weil es eine Feuerstelle gab.
+              en: A group always stayed here because there was a fireplace.
+            correct: false
+            info:
+              de: Die Feuerstelle zeigt nur, dass Menschen hier waren. Wurde die Nahrung knapp, zog die Gruppe weiter.
+              en: The fireplace only shows that people were here. When food became scarce, the group moved on.
+        explanation:
+          de: "Du darfst nur schließen, was die Funde zeigen: Menschen waren hier, zerlegten Tiere und bearbeiteten Felle."
+          en: "You may only conclude what the finds show: people were here, butchered animals and worked hides."
+      - id: irrtum-gegenbefund
+        type: matching
+        text:
+          de: Ordne jeder Behauptung zu, was dagegen spricht.
+          en: Match each claim with what speaks against it.
+        pairs:
+          - left:
+              de: Jäger und Sammler wohnten nur in Höhlen.
+              en: Hunters and gatherers lived only in caves.
+            right:
+              de: Spuren von Zelten und Hütten liegen auch im Freien.
+              en: Traces of tents and huts are also found in the open.
+          - left:
+              de: Ein Faustkeil entstand zufällig beim Steineklopfen.
+              en: A hand axe came about by chance when banging stones.
+            right:
+              de: Seine Form verlangt gezielte Schläge und einen Plan.
+              en: Its shape needs careful blows and a plan.
+          - left:
+              de: Jäger und Sammler blieben immer am selben Ort.
+              en: Hunters and gatherers always stayed in the same place.
+            right:
+              de: Wurde die Nahrung knapp, zog die Gruppe weiter.
+              en: When food became scarce, the group moved on.
+        distractors:
+          - de: Die Gruppe teilte alle Arbeit nach festen Berufen.
+            en: The group shared all work by fixed trades.
+        explanation:
+          de: Aus Funden musst du vorsichtig schließen. In Höhlen bleiben Funde gut erhalten. Trotzdem wohnten nicht alle dort.
+          en: You must conclude carefully from finds. Caves preserve finds well. Still, not everyone lived there.
+      - type: number
+        id: jahrtausende
+        text:
+          de: Ein Fund ist 300 000 Jahre alt. Wie viele Jahrtausende sind das? (Ein Jahrtausend hat 1000 Jahre.)
+          en: A find is 300,000 years old. How many millennia is that? (A millennium is 1,000 years.)
+        answer: 300
+        tolerance: 0
+        unit:
+          de: Jahrtausende
+          en: millennia
+        mistakes:
+          - answer: 3000
+            message:
+              de: Das sind Jahrhunderte. Ein Jahrtausend hat zehn Jahrhunderte.
+              en: Those are centuries. A millennium has ten centuries.
+          - answer: 30
+            message:
+              de: Du hast durch 10 000 geteilt. Ein Jahrtausend sind 1000 Jahre.
+              en: You divided by 10,000. A millennium is 1,000 years.
+        explanation:
+          de: 300 000 geteilt durch 1000 ergibt 300. So lange ist das her, und die Altsteinzeit begann noch viel früher.
+          en: 300,000 divided by 1,000 is 300. That is how long ago it was, and the Old Stone Age began much earlier still.
+      - id: quellenlupe-schritte
+        type: ordering
+        text:
+          de: So gehst du mit einem Fund um. Bringe die Schritte in die richtige Reihenfolge.
+          en: This is how you deal with a find. Put the steps in the right order.
+        items:
+          - de: Den Fund genau ansehen
+            en: Look closely at the find
+          - de: Die Fragen der Quellenlupe beantworten
+            en: Answer the questions of the source lens
+          - de: Daraus einen vorsichtigen Schluss ziehen
+            en: Draw a careful conclusion from it
+          - de: Den Schluss mit weiteren Funden prüfen
+            en: Check the conclusion against other finds
+        explanation:
+          de: Zuerst siehst du genau hin, dann nutzt du die Quellenlupe. Danach ziehst du einen Schluss und prüfst ihn mit weiteren Funden.
+          en: First you look closely, then you use the source lens. After that you draw a conclusion and check it against other finds.

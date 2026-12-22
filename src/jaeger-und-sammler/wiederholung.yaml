@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [geschichte/archaeologie, geschichte/epochen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        **Archäologie:** Ich kann erklären, wie Archäologinnen und Archäologen Funde ausgraben, ihr Alter bestimmen und sie deuten.
+
+        **Epochen der Geschichte (große Zeitabschnitte):** Ich kann Urgeschichte, Antike, Mittelalter und Neuzeit ordnen und sagen, wann sie ungefähr waren.
+
+        Kurz gesagt: Die **Urgeschichte** ist die Zeit vor der Schrift. Weil niemand etwas aufschrieb, kennen wir sie nur aus Funden. Danach kommen Antike, Mittelalter und Neuzeit.
+      en: |
+        Can you do this already?
+
+        **Archaeology:** I can explain how archaeologists dig up finds, work out their age and interpret them.
+
+        **Periods of history (long stretches of time):** I can order prehistory, ancient times, the Middle Ages and modern times and say roughly when they were.
+
+        In short: **prehistory** is the time before writing. Because nobody wrote anything down, we only know it from finds. After it come ancient times, the Middle Ages and modern times.
+  - type: self-test
+    question:
+      de: Woher wissen wir etwas über die Urgeschichte?
+      en: How do we know anything about prehistory?
+    options:
+      - text: { de: "Aus Büchern der Menschen damals", en: "From books written by people back then" }
+        correct: false
+        info: { de: "Falsch: Damals gab es noch keine Schrift.", en: "Wrong: there was no writing yet." }
+      - text: { de: "Aus Funden wie Werkzeugen und Knochen", en: "From finds such as tools and bones" }
+        correct: true
+        info:
+          {
+            de: "Richtig: Damals schrieb niemand etwas auf. Deshalb deuten Forschende Funde.",
+            en: "Right: nobody wrote anything down back then. So researchers interpret finds.",
+          }
+      - text: { de: "Aus Zeichnungen von Menschen von heute", en: "From drawings by people of today" }
+        correct: false
+        info:
+          {
+            de: "Falsch: Solche Zeichnungen beruhen selbst erst auf Funden.",
+            en: "Wrong: such drawings are themselves based on finds.",
+          }

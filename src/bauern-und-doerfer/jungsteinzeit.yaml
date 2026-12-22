@@ -1,0 +1,477 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Jungsteinzeit: Bauern und Dörfer"
+  en: "New Stone Age: farmers and villages"
+description:
+  de: Du baust ein Dorf der Jungsteinzeit Schritt für Schritt auf. Dann vergleichst du es mit dem Leben in der Altsteinzeit.
+  en: You build a New Stone Age village step by step. Then you compare it with life in the Old Stone Age.
+competencies:
+  - jungsteinzeit
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Pfahlbau erzählt
+      en: A pile dwelling tells a story
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
+
+
+            Nach dieser Seite kannst du beschreiben, wie Menschen als Bauern in Dörfern lebten.
+
+
+            Diese Zeit heißt **Jungsteinzeit**. Sie folgt auf die Altsteinzeit und die Mittelsteinzeit. In der Mittelsteinzeit war das Klima schon wärmer, aber die Menschen jagten und sammelten noch. In Mitteleuropa dauerte sie etwa von 9600 bis 5500 v. Chr.
+
+
+            An manchen Seen stecken noch heute Holzpfähle im Boden. Sie stammen von **Pfahlbauten**, also von Siedlungen am Seeufer. Ob die Häuser über dem Wasser standen, ist unsicher. Manche Pfahlbauten sind aus der Jungsteinzeit, manche sind jünger.
+
+
+            Wann war das? Suche die Jungsteinzeit im Zeitstrahl. Bei Jahren v. Chr. liegt die größere Zahl weiter zurück. Für die Dauer ziehst du die kleinere Zahl von der größeren ab.
+
+
+            Stell dir Tam vor, ein erfundenes Kind aus einem solchen Dorf. Was Tam dort sieht, zeigen dir die vier Bilder.
+
+            "
+          en: "**Key question: Was the change to village and field really a revolution?**
+
+
+            After this page you can describe how people lived as farmers in villages.
+
+
+            This time is called the **New Stone Age**. It follows the Old Stone Age and the Middle Stone Age. In the Middle Stone Age the climate was already warmer, but people still hunted and gathered. In central Europe it lasted from about 9600 to 5500 BC.
+
+
+            In some lakes you can still find wooden piles in the ground. They come from **pile dwellings**, which are settlements on a lakeshore. We are not sure whether the houses stood over the water. Some pile dwellings are from the New Stone Age, some are younger.
+
+
+            When was that? Find the New Stone Age on the timeline. With years BC, the larger number is further back. For the length of a time, take the smaller number from the larger one.
+
+
+            Imagine Tam, an invented child from such a village. The four pictures show you what Tam sees there.
+
+            "
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: -5500
+            bis: -2200
+            name:
+              de: Jungsteinzeit
+              en: New Stone Age
+          ereignisse:
+            - name:
+                de: Erste Bauern in Mitteleuropa (etwa)
+                en: First farmers in central Europe (about)
+              jahr: -5500
+          texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            massstab:
+              de: "Zeitstrahl: von der Urgeschichte bis heute"
+              en: "Timeline: from prehistory to today"
+            kaestchen:
+              de: ""
+              en: ""
+            satz:
+              de: "Zeitstrahl: Die Jungsteinzeit in Mitteleuropa dauert von etwa 5500 v. Chr. bis etwa 2200 v. Chr."
+              en: "Timeline: The New Stone Age in central Europe lasts from about 5500 BC to about 2200 BC."
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+        nojs:
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Eingetragen: um 5500 v. Chr. erste Bauern in Mitteleuropa."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. Marked: around 5500 BC the first farmers in central Europe."
+      - type: text
+        text:
+          de: "Woher wissen wir von den Pfahlbauten? Lies das **Quellenkärtchen**."
+          en: "How do we know about pile dwellings? Read the **source card**."
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Reste von Pfahlbauten"
+          en: "Source card: remains of pile dwellings"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: Holzpfähle im Boden von Seen und Mooren, dazu Tongefäße, Getreide und Stoffreste. Sie blieben erhalten, weil sie im Wasser lagen.
+              en: Wooden piles in the ground of lakes and bogs, with clay pots, grain and scraps of cloth. They survived because they lay in water.
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: Bauern, die am Seeufer wohnten. Wir kennen sie nicht.
+              en: Farmers who lived on the lakeshore. We do not know them.
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: Meist vor etwa 6000 bis 3000 Jahren, je nach Siedlung.
+              en: Mostly about 6,000 to 3,000 years ago, depending on the settlement.
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: Für die Menschen im Dorf selbst.
+              en: For the people of the village themselves.
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: Die Menschen wollten am Wasser wohnen und arbeiten.
+              en: People wanted to live and work by the water.
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remain or tradition?**"
+            - de: "Überrest: unabsichtlich übrig geblieben. Niemand hat diese Dinge für uns hinterlassen."
+              en: "Remain: left unintentionally. Nobody left these things for us."
+  - type: section
+    id: dorf
+    title:
+      de: Das Dorf entsteht in vier Schritten
+      en: The village grows in four steps
+    blocks:
+      - type: text
+        text:
+          de:
+            "Zuerst blieben manche Gruppen länger an einem Ort, weil dort viel wildes Getreide wuchs. Dann säten sie selbst Getreide. Sie mussten auf die Ernte warten und wurden **sesshaft**: Sie blieben dauerhaft.
+
+
+            Was gehörte zu einem Dorf? Das zeigen die vier Bilder. Sie sind **Darstellungen**: Sie wurden erst heute gemacht. Dafür nutzt man Quellen, hier Funde von Pfosten, Gruben und Tongefäßen.
+
+
+            Die Bauern jagten trotzdem weiter, das zeigen Pfeilspitzen aus Feuerstein. Ackerbau gab es zuerst im Vorderen Orient (östlich vom Mittelmeer), seit etwa 9500 v. Chr. Nach Mitteleuropa kam er erst um 5500 v. Chr., nach und nach. Oft lebten Bauern sowie Jäger und Sammler nebeneinander.
+
+            "
+          en:
+            "First some groups stayed longer in one place because lots of wild grain grew there. Then they sowed grain themselves. They had to wait for the harvest and became **settled**: they stayed for good.
+
+
+            What did a village have? The four pictures show it. They are **accounts**: they were made only today. They rely on sources, here finds of posts, pits and clay pots.
+
+
+            The farmers still went hunting, as flint arrowheads show. Farming began in the Near East (east of the Mediterranean), about 9500 BC. It reached central Europe only around 5500 BC, bit by bit. Farmers and hunter-gatherers often lived side by side.
+
+            "
+      - type: figure
+        image: images/dorf-1-feld.svg
+        alt:
+          de: "Zeichnung: Reihen junger Getreidepflanzen und eine Hacke aus Holz."
+          en: "Drawing: rows of young grain plants and a wooden hoe."
+        caption:
+          de: "**Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald: Sie entfernen die Bäume. Dann lockern sie den Boden und säen Getreide wie Einkorn und Emmer (alte Weizenarten). Im Herbst ernten sie. (Heute gezeichnet, kein Fund.)"
+          en: "**Step 1: The field.** The farmers clear a piece of forest: they remove the trees. Then they loosen the soil and sow grain such as einkorn and emmer (old kinds of wheat). In autumn they harvest. (Drawn today, not a find.)"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: figure
+        image: images/dorf-2-stall.svg
+        alt:
+          de: "Zeichnung: Ein Zaun aus Holz mit drei Schafen."
+          en: "Drawing: a wooden fence with three sheep."
+        caption:
+          de: "**Schritt 2: Das Gehege.** Die Bauern halten Schafe, Ziegen, Rinder und Schweine. So bekommen sie Fleisch, Milch, Wolle und Felle. (Heute gezeichnet, kein Fund.)"
+          en: "**Step 2: The pen.** The farmers keep sheep, goats, cattle and pigs. This gives them meat, milk, wool and hides. (Drawn today, not a find.)"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: figure
+        image: images/dorf-3-haus.svg
+        alt:
+          de: "Zeichnung: Ein langes Haus mit Holzpfosten, Lehmwänden und einem breiten Dach."
+          en: "Drawing: a long house with wooden posts, clay walls and a wide roof."
+        caption:
+          de: "**Schritt 3: Das Haus.** Weil sie bleiben, bauen sie feste Häuser aus Holzpfosten, Lehm und Flechtwerk (geflochtenen Zweigen). Das Dach ist aus Stroh oder Schilf. Ein Langhaus bot Platz für eine Familie und ihre Vorräte. (Heute gezeichnet, kein Fund.)"
+          en: "**Step 3: The house.** Because they stay, they build solid houses of wooden posts, clay and wickerwork (woven twigs). The roof is made of straw or reed. A longhouse had room for a family and its stores. (Drawn today, not a find.)"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: figure
+        image: images/dorf-4-vorrat.svg
+        alt:
+          de: "Zeichnung: Eine Grube im Boden mit zwei Tongefäßen, in einem liegt Getreide."
+          en: "Drawing: a pit in the ground with two clay pots, one holding grain."
+        caption:
+          de: "**Schritt 4: Die Vorratsgrube.** Im Winter wächst kein Getreide. Deshalb bewahren die Bauern die Ernte in Gruben und Tongefäßen auf. So reicht das Essen durch den Winter. (Heute gezeichnet, kein Fund.)"
+          en: "**Step 4: The storage pit.** No grain grows in winter. So the farmers keep the harvest in pits and clay pots. That way the food lasts through the winter. (Drawn today, not a find.)"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: definition
+        term:
+          de: sesshaft
+          en: settled
+        explanation:
+          de: Menschen sind sesshaft, wenn sie dauerhaft an einem Ort wohnen.
+          en: People are settled when they live permanently in one place.
+      - type: definition
+        term:
+          de: Ackerbau und Viehzucht
+          en: Farming and herding
+        explanation:
+          de: Man baut Pflanzen an und hält Tiere, statt nur zu jagen und zu sammeln.
+          en: You grow plants and keep animals instead of only hunting and gathering.
+      - type: definition
+        term:
+          de: Jungsteinzeit
+          en: New Stone Age
+        explanation:
+          de: Der Teil der Steinzeit mit Ackerbau und Viehzucht. In Mitteleuropa etwa 5500 bis 2200 v. Chr.
+          en: The part of the Stone Age with farming and herding. In central Europe about 5500 to 2200 BC.
+  - type: section
+    id: vergleich
+    title:
+      de: Die zweite Spalte der Vergleichstabelle
+      en: The second column of the comparison table
+    blocks:
+      - type: text
+        text:
+          de: "Was änderte sich, als die Menschen sesshaft wurden? Die Tabelle stellt die Altsteinzeit neben die Jungsteinzeit."
+          en: "What changed when people became settled? The table puts the Old Stone Age next to the New Stone Age."
+      - type: table
+        caption:
+          de: "Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit"
+          en: "Comparison table, part 2: Old and New Stone Age"
+        header:
+          - de: Merkmal
+            en: Feature
+          - de: Altsteinzeit
+            en: Old Stone Age
+          - de: Jungsteinzeit
+            en: New Stone Age
+        rowHeaders: true
+        rows:
+          - - de: Nahrung
+              en: Food
+            - de: Jagen, Fischen, Sammeln
+              en: Hunting, fishing, gathering
+            - de: Getreide anbauen, Tiere halten
+              en: Growing grain, keeping animals
+          - - de: Wohnen
+              en: Housing
+            - de: "Zelte und Hütten, manchmal Höhlen. Die Gruppe zieht weiter, wenn die Nahrung knapp wird."
+              en: "Tents and huts, sometimes caves. The group moves on when food becomes scarce."
+            - de: "Feste Häuser im Dorf. Die Menschen bleiben an einem Ort."
+              en: "Solid houses in a village. People stay in one place."
+          - - de: Werkzeuge
+              en: Tools
+            - de: "Faustkeil, Speer, Messer aus Stein, Holz und Knochen"
+              en: "Hand axe, spear, knife made of stone, wood and bone"
+            - de: "Geschliffene Beile, Hacken, Tongefäße"
+              en: "Polished axes, hoes, clay pots"
+          - - de: Zusammenleben
+              en: Living together
+            - de: "Kleine Gruppen, Aufgaben nach Alter und Können"
+              en: "Small groups, jobs by age and skill"
+            - de: Dorf mit Familien, mehr Arbeitsteilung (nicht alle machen dasselbe)
+              en: Village with families, more division of labour (not everyone does the same job)
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - id: von-ernte-zum-dorf
+        type: ordering
+        text:
+          de: Wie wurden manche Gruppen sesshaft? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did some groups become settled? Put the steps in the right order.
+        items:
+          - de: "An einer Stelle wächst viel wildes Getreide"
+            en: "Lots of wild grain grows in one spot"
+          - de: "Eine Gruppe lagert dort länger als früher"
+            en: "A group camps there longer than before"
+          - de: "Die Menschen bringen selbst Körner in den Boden"
+            en: "People put seeds into the soil themselves"
+          - de: "Sie warten auf die Ernte und ziehen nicht mehr weg"
+            en: "They wait for the harvest and no longer move away"
+        explanation:
+          de: Zuerst blieben manche Gruppen länger, weil dort viel wuchs. Dann säten sie selbst. Weil sie auf die Ernte warten mussten, blieben sie dauerhaft.
+          en: First some groups stayed longer because a lot grew there. Then they sowed themselves. Because they had to wait for the harvest, they stayed for good.
+      - id: dorf-vorteil
+        type: matching
+        text:
+          de: Ordne jedem Teil des Dorfes zu, welchen Vorteil er den Bauern brachte.
+          en: Match each part of the village with the advantage it brought the farmers.
+        pairs:
+          - left:
+              de: Vorratsgrube
+              en: Storage pit
+            right:
+              de: "Auch wenn nichts wächst, gibt es zu essen."
+              en: "There is food even when nothing grows."
+          - left:
+              de: Gehege
+              en: Pen
+            right:
+              de: "Milch und Wolle sind immer nah, ohne Jagd."
+              en: "Milk and wool are always close by, without hunting."
+          - left:
+              de: Feld
+              en: Field
+            right:
+              de: "Was man gesät hat, wächst hier jedes Jahr neu."
+              en: "What people sow grows here anew each year."
+          - left:
+              de: Langhaus
+              en: Longhouse
+            right:
+              de: "Die Menschen sind vor Regen und Kälte geschützt."
+              en: "People are protected from rain and cold."
+        distractors:
+          - de: Die Gruppe folgt Herden und baut ihr Lager jedes Mal neu auf.
+            en: The group follows herds and builds its camp anew every time.
+        explanation:
+          de: Jeder Teil des Dorfes machte das Leben an einem Ort möglich.
+          en: Each part of the village made life in one place possible.
+      - id: siedlung-deuten
+        type: multiple-choice
+        text:
+          de: Forschende finden in einer Siedlung Löcher von Hauspfosten, Getreidekörner, Knochen von Schafen und Rindern und Pfeilspitzen aus Feuerstein. Was können sie daraus schließen? Wähle alle Schlüsse, die zu den Funden passen.
+          en: In a settlement, researchers find holes left by house posts, grains of cereal, bones of sheep and cattle and flint arrowheads. What can they conclude? Choose all conclusions that fit the finds.
+        options:
+          - text:
+              de: Die Menschen wohnten längere Zeit an einem Ort.
+              en: People lived in one place for a longer time.
+            correct: true
+            info:
+              de: "Richtig: Feste Häuser baut man, wenn man länger bleibt."
+              en: "Right: people build solid houses when they stay longer."
+          - text:
+              de: Die Menschen hatten Getreide und Haustiere.
+              en: People had grain and domestic animals.
+            correct: true
+            info:
+              de: "Richtig: Die Körner und die Knochen von Schafen und Rindern zeigen das."
+              en: "Right: the grains and the bones of sheep and cattle show this."
+          - text:
+              de: "Die Menschen hatten Getreide und mussten deshalb nicht mehr jagen."
+              en: "People had grain and therefore no longer needed to hunt."
+            correct: false
+            info:
+              de: "Die Pfeilspitzen zeigen, dass die Menschen weiter jagten."
+              en: "The arrowheads show that people went on hunting."
+          - text:
+              de: Die Menschen jagten daneben weiterhin.
+              en: People went on hunting alongside.
+            correct: true
+            info:
+              de: "Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte."
+              en: "Right: arrowheads show that hunting still played a role."
+        explanation:
+          de: Die Bauern der Jungsteinzeit bauten Getreide an, hielten Tiere und jagten trotzdem weiter.
+          en: Farmers of the New Stone Age grew grain, kept animals and still went hunting.
+      - id: ausbreitung-bauern
+        type: single-choice
+        text:
+          de: Im Vorderen Orient (östlich vom Mittelmeer) gibt es Ackerbau seit etwa 9500 v. Chr., in Mitteleuropa erst seit etwa 5500 v. Chr. Davor lebten in Mitteleuropa Jäger und Sammler. Was folgt daraus?
+          en: The Near East (east of the Mediterranean) has farming from about 9500 BC, central Europe only from about 5500 BC. Before that, hunters and gatherers lived in central Europe. What follows?
+        options:
+          - text:
+              de: Die Bauern verdrängten die Jäger in Mitteleuropa innerhalb weniger Jahre.
+              en: The farmers pushed out the hunters in central Europe within a few years.
+            correct: false
+            info:
+              de: Der Wandel dauerte Jahrhunderte und lief je nach Ort verschieden ab.
+              en: The change took centuries and went differently from place to place.
+          - text:
+              de: Der Ackerbau wurde in Mitteleuropa unabhängig und gleichzeitig erfunden.
+              en: Farming was invented in central Europe independently and at the same time.
+            correct: false
+            info:
+              de: Dann müsste der Ackerbau in beiden Gegenden gleich alt sein. Dazwischen liegen aber Jahrtausende.
+              en: Then farming would have to be equally old in both regions. But thousands of years lie between.
+          - text:
+              de: Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten.
+              en: The change came in different regions at very different times.
+            correct: true
+            info:
+              de: "Richtig: Zwischen dem Beginn in den beiden Gegenden liegen mehr als dreitausend Jahre."
+              en: "Right: more than three thousand years lie between the start in the two regions."
+          - text:
+              de: Die Jäger und Sammler starben aus, bevor Bauern kamen.
+              en: The hunters and gatherers died out before farmers came.
+            correct: false
+            info:
+              de: Dafür gibt es keinen Hinweis. Beide Lebensweisen bestanden oft nebeneinander.
+              en: There is no hint of that. Both ways of life often existed side by side.
+        explanation:
+          de: Die Menschen wurden nicht überall gleichzeitig sesshaft. Das geschah nach und nach, über Jahrtausende.
+          en: People did not settle everywhere at the same time. It happened bit by bit, over thousands of years.
+      - type: number
+        id: dauer-jungsteinzeit
+        text:
+          de: Die Jungsteinzeit in Mitteleuropa dauerte von etwa 5500 v. Chr. bis etwa 2200 v. Chr. Wie viele Jahre waren das?
+          en: The New Stone Age in central Europe lasted from about 5500 BC to about 2200 BC. How many years was that?
+        answer: 3300
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        mistakes:
+          - answer: 7700
+            message:
+              de: Du hast addiert. Beide Jahre liegen vor Christi Geburt. Zieh deshalb die kleinere Zahl von der größeren ab.
+              en: You added. Both years are before the birth of Christ. So take the smaller number from the larger one.
+        explanation:
+          de: 5500 minus 2200 ergibt 3300 Jahre. Die Jungsteinzeit dauerte also sehr lange.
+          en: 5500 minus 2200 is 3300 years. So the New Stone Age lasted a very long time.
+      - id: pfahlbau-schluss
+        type: single-choice
+        text:
+          de: In einem Seeboden findet man Holzpfähle, Tongefäße und Getreidekörner. Was schließt man am sichersten daraus?
+          en: In a lake bed you find wooden piles, clay pots and grains of cereal. What can you conclude most safely?
+        options:
+          - text:
+              de: "Dort lebten Jäger, die ständig weiterzogen und ihre Sachen liegen ließen."
+              en: "Hunters lived there who kept moving on and left their things behind."
+            correct: false
+            info:
+              de: "Wer Pfähle in den Boden setzt, will länger bleiben. Das passt nicht zu ständigem Weiterziehen."
+              en: "People who drive piles into the ground want to stay. That does not fit constant moving."
+          - text:
+              de: "Dort lebten Menschen, die Getreide hatten und Gefäße herstellten."
+              en: "People lived there who had grain and made pots."
+            correct: true
+            info:
+              de: "Richtig: Pfähle, Gefäße und Körner zeigen, dass dort Menschen mit Getreide wohnten."
+              en: "Right: piles, pots and grains show that people with grain lived there."
+          - text:
+              de: "Die Häuser dieser Menschen standen auf den Pfählen über dem Wasser."
+              en: "The houses of these people stood on the piles above the water."
+            correct: false
+            info:
+              de: "Das ist unsicher. Die Pfähle allein zeigen nicht, wo der Boden des Hauses lag."
+              en: "This is uncertain. The piles alone do not show where the floor of the house was."
+        explanation:
+          de: "Schließe nur, was der Fund zeigt: eine Siedlung mit Getreide und Gefäßen."
+          en: "You only conclude what the find shows: a settlement with grain and pots."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/urgeschichte
+title:
+  de: Leben in der Steinzeit
+  en: Life in the Stone Age
+intro:
+  de: |
+    In der Steinzeit gab es noch keine Schrift. Deshalb wissen wir von ihr nur durch **Funde**: Werkzeuge, Knochen, Asche oder Reste von Häusern. Du arbeitest wie eine Archäologin oder ein Archäologe, also wie jemand, der alte Dinge ausgräbt und deutet. Du siehst dir einen Fund an, fragst, was er verrät, und schließt auf das Leben der Menschen.
+
+    In zwei Kapiteln lernst du zwei Lebensweisen kennen. Zuerst geht es um Menschen, die jagen und sammeln. Danach geht es um Menschen, die Felder bestellen und in Dörfern wohnen. Am Ende entscheidest du, ob dieser Wechsel eine „Revolution“ war, also ein sehr großer Umbruch.
+
+    Ira und Tam sind **erfundene** Kinder. Sie erleben, was Funde und Forschung über das Leben damals zeigen.
+  en: |
+    In the Stone Age there was no writing yet. So we only know about it from **finds**: tools, bones, ash or remains of houses. You work like an archaeologist, that is, like someone who digs up old things and interprets them. You look at a find, ask what it tells us and work out how people lived.
+
+    In two chapters you meet two ways of life. First come people who hunt and gather. Then come people who farm and live in villages. At the end you decide whether this change was a "revolution", that is, a very big turning point.
+
+    Ira and Tam are **invented** children. They live through what finds and research tell us about life back then.
+languages: [de, en]
+chapters: [jaeger-und-sammler, bauern-und-doerfer]
+sources:
+  - title:
+      {
+        de: "Lernlandkarte Geschichte (lernapps.net), Strang Urgeschichte",
+        en: "Learning map History (lernapps.net), strand Prehistory",
+      }
+    url: https://lernapps.net/apps/map/geschichte/
