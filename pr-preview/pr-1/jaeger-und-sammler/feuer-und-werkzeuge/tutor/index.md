@@ -49,13 +49,13 @@ Nach dieser Seite kannst du erklären, wie Feuer, Werkzeuge und Waffen das Leben
 
 Ira friert und fragt: Wie macht man Feuer, wenn es keine Streichhölzer gibt?
 
-Wann lebten die Menschen, um die es hier geht? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+Wann lebten die Menschen, um die es hier geht? Suche ihre Zeit im Zeitstrahl.
 
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Feuer und Werkzeuge liegen in der Altsteinzeit. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere.
 
 ### Feuer machen in vier Schritten
 
-Wie könnten die Menschen Feuer gemacht haben? Vier Bilder zeigen, wie Forschende sich das vorstellen.
+Wie könnten die Menschen Feuer gemacht haben? Vier Bilder zeigen, wie Forschende sich das vorstellen. Lies sie von oben nach unten.
 
 Die Forschenden stützen sich auf alte Feuerstellen und auf eigene Versuche. Sie nutzen auch Funde von Pyrit (einem Mineral) und Zunderpilz, zum Beispiel bei Ötzi, einem Toten aus dem Eis der Alpen. Ötzi lebte aber viel später, in der Zeit der Bauern. Du lernst ihn im nächsten Kapitel kennen.
 
@@ -71,7 +71,7 @@ Bild: Zeichnung: Ein Feuer aus aufgestellten Ästen. Bildunterschrift: **Schritt
 
 **Warum war Feuer so wichtig?** Es gab Wärme und Licht. Das half besonders in kalten Zeiten und in dunklen Nächten. Forschende vermuten, dass es auch Raubtiere fernhielt.
 
-Außerdem konnten die Menschen ihr Essen garen. Gekochtes Essen ist weicher, deshalb ließ es sich leichter verdauen. Und am Feuer saß die Gruppe zusammen.
+Außerdem konnten die Menschen ihr Essen garen. Gekochtes Essen ist weicher, deshalb ließ es sich leichter verdauen. Und am Feuer saß die Gruppe zusammen. Trotzdem blieb sie nicht für immer an einem Ort: Wurde die Nahrung knapp, zog sie weiter.
 
 - **Zunder**: Trockenes, leicht brennbares Material wie Gras oder ein Pilz, in dem ein Funke zu glimmen beginnt.
 
@@ -79,7 +79,7 @@ Außerdem konnten die Menschen ihr Essen garen. Gekochtes Essen ist weicher, des
 
 Wie jagten die Menschen damals? Ein Fund aus Schöningen gibt Hinweise.
 
-Du prüfst ihn mit der **Quellenlupe**. Denk daran: Eine **Quelle** stammt aus der Zeit selbst, eine **Darstellung** entsteht später. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
+Prüfe ihn mit dem **Quellenkärtchen**.
 
 Bild: Foto mehrerer langer, dünner Holzspeere nebeneinander auf schwarzem Grund, mit Maßstab und Nummern I bis VII und X. Darunter einige kurze Holzstücke. Bildunterschrift: Original-Funde: Holzspeere aus Schöningen in Niedersachsen, rund 300 000 Jahre alt, mit Maßstab fotografiert.
 
@@ -92,7 +92,7 @@ Quellenkärtchen: Die Schöninger Speere:
 - **Warum?** | Sie wollten damit große Tiere jagen und die Gruppe ernähren.
 - **Überrest oder Tradition?** | Überrest: unabsichtlich übrig geblieben.
 
-**Was verraten die Speere?** Ein Speer entsteht nicht nebenbei. Also planten die Menschen ihre Jagd und konnten Holz bearbeiten. Wahrscheinlich jagten sie gemeinsam, denn Pferde sind große, schnelle Tiere.
+**Was verraten die Speere?** Ein Speer entsteht nicht nebenbei. Also planten die Menschen ihre Jagd und konnten Holz bearbeiten. Wahrscheinlich jagten sie gemeinsam, denn Pferde sind große, schnelle Tiere. Tiere in Gehegen hielt damals noch niemand.
 
 **Warum die Mühe?** Mit **Waffen** und **Werkzeugen** bekamen die Menschen mehr Nahrung. Außerdem gewannen sie Felle und Knochen, aus denen sie neue Dinge machen konnten.
 
@@ -102,7 +102,7 @@ Werkzeuge der Altsteinzeit und wofür man sie nutzte:
 - Werkzeug | Material | Nutzen
 - Faustkeil | Stein | Schneiden, Schaben, Hacken
 - Speer | Holz, später mit Steinspitze | Jagen
-- Nadel | Knochen | Felle zu Kleidung nähen
+- Knochennadel | Knochen | Felle zu Kleidung nähen
 - Schaber | Stein | Felle säubern
 
 Stellten die Menschen nur Dinge her, die sie zum Überleben brauchten? Sieh dir diesen Fund an.
@@ -155,7 +155,7 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
   - ✓ Raubtiere hielten wohl mehr Abstand zur Gruppe. – Richtig: Wilde Tiere meiden meist das Feuer, das vermuten Forschende.
   - ✓ Die Gruppe konnte sich abends am Feuer treffen. – Richtig: Das Feuer gab Licht und Wärme.
 - Lösung: Man konnte Essen garen und besser verdauen.; Raubtiere hielten wohl mehr Abstand zur Gruppe.; Die Gruppe konnte sich abends am Feuer treffen.
-- Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem wurde die Gruppe nicht sesshaft, sie blieb also nicht für immer an einem Ort.
+- Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem blieb die Gruppe nicht für immer an einem Ort.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
 
 ### Aufgabe speere-verraten
@@ -163,7 +163,7 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
 - Aufgabe: Bei Schöningen fand man Holzspeere und Pferdeknochen mit Schnittspuren. Was schließt man daraus am sichersten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Menschen hielten Pferde in ihren Gehegen. – Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
+  - ✗ Die Menschen hielten Pferde in Gehegen. – Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
   - ✓ Die Menschen jagten große Tiere mit Speeren. – Richtig: Speere und zerlegte Knochen am selben Ort zeigen das.
   - ✗ Die Menschen jagten allein, jeder für sich. – Der Fund zeigt nicht, dass jeder allein jagte. Große, schnelle Tiere jagt man eher gemeinsam.
 - Lösung: Die Menschen jagten große Tiere mit Speeren.
@@ -175,11 +175,11 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jet
 - Aufgabe: Welche Funde sprechen dafür, dass Jäger und Sammler ihr Leben planten und in Gruppen lebten? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante. – Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern.
+  - ✗ Die Zeichnungen vom Feuermachen zeigen, wie die Gruppe zusammenarbeitete. – Falsch: Die Zeichnungen sind von heute und keine Funde.
   - ✓ Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet. – Richtig: Das zeigt Planung bei Material und Form.
   - ✓ Feuerstellen sprechen dafür, dass Menschen sich dort trafen. – Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben.
 - Lösung: Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.; Feuerstellen sprechen dafür, dass Menschen sich dort trafen.
-- Erklärung: Als Beleg taugen nur Funde aus der Altsteinzeit, nicht Dinge aus der Zeit der Bauern.
+- Erklärung: Als Beleg taugen nur Funde aus der Zeit selbst, keine Zeichnungen von heute.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-art

@@ -47,7 +47,7 @@ Du liest, wie sich die ersten Menschen in Afrika entwickelten und dann über die
 
 Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und dann ausbreiteten.
 
-Wann geschah das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+Wann geschah das? Sieh auf den **Zeitstrahl** unten. Du kannst nichts anklicken, nur schauen. Die vier farbigen Felder reichen von der Urgeschichte bis heute. Der schwarze Balken zeigt, um welche Zeit es geht. Die Striche sind Jahreszahlen: Ab etwa 3000 v. Chr. (vor Christi Geburt) gab es Schrift. ≈ heißt: Hier ist stark gekürzt. Der Kasten „Ausschnitt“ vergrößert die Zeit, und die Zahl im Kreis erklärt die Liste darunter.
 
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Menschwerdung füllt fast die ganze Urgeschichte. Eingetragen: vor etwa 300 000 Jahren entsteht der Homo sapiens.
 
@@ -59,7 +59,7 @@ Die letzte Frage lautet: Überrest oder Tradition? Ein **Überrest** blieb unabs
 
 - **Quellenlupe**: Die Fragen, die du an jede Quelle stellst. Die Antworten stehen auf einem Kärtchen.
 
-Was können uns die Knochen aus Afrika verraten, und was nicht? Das Kärtchen gibt die Antwort.
+Was können uns die Knochen aus Afrika verraten, und was nicht? Das **Quellenkärtchen** unten gibt die Antwort. Links steht jeweils die Frage, rechts die Antwort.
 
 Quellenkärtchen: Knochenfunde aus Afrika:
 - Frage | Antwort
@@ -92,13 +92,13 @@ Menschenformen, ungefähr in der Reihenfolge ihres Auftretens:
 
 ### Der Weg über die Erde
 
-**Der Weg über die Erde.** Von Afrika aus zogen Menschen in andere Erdteile. Welche Wege nahm der Homo sapiens? Das zeigt die Karte mit gestrichelten Pfeilen.
+**Der Weg über die Erde.** Von Afrika aus zogen Menschen in andere Erdteile. Welche Wege nahm der Homo sapiens? Sieh auf die **Karte** unten. Die gestrichelten Pfeile zeigen die Richtungen. Zu jeder Zahl steht unter der Karte ein Satz. Anklicken musst du nichts.
 
-Niemand hat diese Wege damals aufgezeichnet. Deshalb ist die Karte kein Fund, sondern eine **Darstellung**: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Sie zeigt nur die Richtungen.
+Niemand hat diese Wege damals aufgezeichnet. Deshalb ist die Karte kein Fund, sondern eine **Darstellung**: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen.
 
 Die Zahlen benennen Orte. Sie sagen nicht, welcher Ort zuerst erreicht wurde. Nach Amerika führt der Pfeil über Asien und die Beringstraße, eine Meerenge zwischen Asien und Amerika.
 
-Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern.
+Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern. Wie lange etwas später geschah, rechnest du aus: Zieh die kleinere Zahl von der größeren ab.
 
 Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika. Bildunterschrift: Die Wege des Homo sapiens aus Afrika, vereinfacht. Der Pfeil verlässt die Karte rechts und kommt links wieder herein, denn die Erde ist rund. Dort liegt die Beringstraße. (Heute gezeichnet, kein Fund.) Beschriftungen: 1 Afrika: Hier entsteht der Homo sapiens vor etwa 300 000 Jahren., 2 Europa: dauerhaft besiedelt seit etwa 45 000 Jahren., 3 Asien: Der Homo sapiens kam dort früher an als in Europa. Auch andere Menschenformen lebten schon dort., 4 Australien: erreicht vor mehr als 50 000 Jahren., 5 Amerika (Nord und Süd): erreicht vor mehr als 15 000 Jahren.
 
@@ -116,7 +116,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 
 ### Aufgabe menschenformen-reihe
 
-- Aufgabe: Diese Menschenformen traten nacheinander auf. Bringe sie in die Reihenfolge, in der sie zuerst erschienen.
+- Aufgabe: Diese Menschenformen erschienen zu verschiedenen Zeiten zum ersten Mal. Bringe sie in diese Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Australopithecus, 2. Homo habilis, 3. Homo erectus, 4. Homo sapiens
 - Erklärung: Zuerst erschien Australopithecus, der aufrecht ging. Dann kam Homo habilis, der wohl Werkzeuge machte, dann Homo erectus. Zuletzt erschien der Homo sapiens, also wir (vor etwa 300 000 Jahren).
@@ -128,7 +128,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Mensch hat sich aus dem heutigen Schimpansen entwickelt. – Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
-  - ✗ Der Schädel stammt in Wahrheit von einem Schimpansen. – Ähnliche Merkmale heißen nicht, dass der Schädel von einem Schimpansen stammt.
+  - ✗ Die Menschenformen bilden eine Leiter: erst Schimpanse, dann früher Mensch, dann wir. – Die Menschenformen gleichen einem Busch, und der heutige Schimpanse ist nicht unser Vorfahr.
   - ✓ Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. – Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren.
   - ✗ Die Ähnlichkeit ist Zufall, verwandt sind die beiden nicht. – Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
 - Lösung: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
@@ -143,7 +143,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
   - ✓ Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen benennen Orte. – Richtig: Die Reihenfolge der Zahlen sagt nichts über die Zeit.
   - ✗ Die Zahlen zeigen, in welcher Reihenfolge der Mensch die Orte erreichte. – Asien wurde früher erreicht als Europa, obwohl Europa die kleinere Zahl hat.
   - ✗ Die Pfeile zeigen die genauen Wege einzelner Menschen, die man fand. – Die Pfeile sind eine Deutung aus vielen Funden und zeigen keine genauen Wege.
-  - ✗ Die Karte zeigt, dass die Menschen in einem einzigen Zug wanderten. – Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
+  - ✗ Die Jahre zu den Zahlen sind genau und können sich nicht mehr ändern. – Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern.
 - Lösung: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen benennen Orte.
 - Erklärung: Die Karte ist vereinfacht: Sie zeigt Richtungen, nicht genaue Wege oder Zeiten.
 - Link: [../?via=tutor#karte-aussage](../?via=tutor#karte-aussage)
@@ -166,7 +166,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
   - ✗ Weil sie auf Funden beruht, ist sie selbst ein Fund aus der Steinzeit. – Beruhen auf Quellen macht etwas nicht selbst zur Quelle.
   - ✗ Weil sie Jahreszahlen nennt, die damals schon aufgeschrieben wurden. – In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
   - ✓ Forschende haben sie heute aus Funden erschlossen und gezeichnet. – Richtig: Eine Darstellung entsteht später und beruht auf Quellen.
-  - ✗ Weil eine Karte keine Quelle sein kann, auch eine sehr alte nicht. – Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
+  - ✗ Weil sie nur Richtungen zeigt und deshalb zu ungenau für eine Quelle ist. – Genau oder ungenau zählt hier nicht. Entscheidend ist, wann etwas entstand.
 - Lösung: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
 - Erklärung: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht erst später.
 - Link: [../?via=tutor#karte-darstellung](../?via=tutor#karte-darstellung)

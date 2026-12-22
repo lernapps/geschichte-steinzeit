@@ -51,13 +51,13 @@ Diese Zeit heißt **Jungsteinzeit**. Sie folgt auf die Altsteinzeit und die Mitt
 
 An manchen Seen stecken noch heute Holzpfähle im Boden. Sie stammen von **Pfahlbauten**, also von Siedlungen am Seeufer. Ob die Häuser über dem Wasser standen, ist unsicher. Manche Pfahlbauten sind aus der Jungsteinzeit, manche sind jünger.
 
+Wann war das? Suche die Jungsteinzeit im Zeitstrahl. Bei Jahren v. Chr. liegt die größere Zahl weiter zurück. Für die Dauer ziehst du die kleinere Zahl von der größeren ab.
+
 Stell dir Tam vor, ein erfundenes Kind aus einem solchen Dorf. Was Tam dort sieht, zeigen dir die vier Bilder.
 
-Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Im Vorderen Orient gibt es um 3000 v. Chr. schon Schrift, in Mitteleuropa noch lange nicht. Eingetragen: um 5500 v. Chr. erste Bauern in Mitteleuropa, um 3300 v. Chr. Ötzi, der Mann aus dem Eis.
+Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Eingetragen: um 5500 v. Chr. erste Bauern in Mitteleuropa.
 
-Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
-
-Woher wissen wir von den Pfahlbauten? Das **Quellenkärtchen** beantwortet das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
+Woher wissen wir von den Pfahlbauten? Lies das **Quellenkärtchen**.
 
 Quellenkärtchen: Reste von Pfahlbauten:
 - Frage | Antwort
@@ -66,13 +66,15 @@ Quellenkärtchen: Reste von Pfahlbauten:
 - **Wann?** | Meist vor etwa 6000 bis 3000 Jahren, je nach Siedlung.
 - **Für wen?** | Für die Menschen im Dorf selbst.
 - **Warum?** | Die Menschen wollten am Wasser wohnen und arbeiten.
-- **Überrest oder Tradition?** | Überrest: Niemand hat diese Dinge für uns hinterlassen.
+- **Überrest oder Tradition?** | Überrest: unabsichtlich übrig geblieben. Niemand hat diese Dinge für uns hinterlassen.
 
 ### Das Dorf entsteht in vier Schritten
 
 Zuerst blieben manche Gruppen länger an einem Ort, weil dort viel wildes Getreide wuchs. Dann säten sie selbst Getreide. Sie mussten auf die Ernte warten und wurden **sesshaft**: Sie blieben dauerhaft.
 
 Was gehörte zu einem Dorf? Das zeigen die vier Bilder. Sie sind **Darstellungen**: Sie wurden erst heute gemacht. Dafür nutzt man Quellen, hier Funde von Pfosten, Gruben und Tongefäßen.
+
+Die Bauern jagten trotzdem weiter, das zeigen Pfeilspitzen aus Feuerstein. Ackerbau gab es zuerst im Vorderen Orient (östlich vom Mittelmeer), seit etwa 9500 v. Chr. Nach Mitteleuropa kam er erst um 5500 v. Chr., nach und nach. Oft lebten Bauern sowie Jäger und Sammler nebeneinander.
 
 Bild: Zeichnung: Reihen junger Getreidepflanzen und eine Hacke aus Holz. Bildunterschrift: **Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald: Sie entfernen die Bäume. Dann lockern sie den Boden und säen Getreide wie Einkorn und Emmer (alte Weizenarten). Im Herbst ernten sie. (Heute gezeichnet, kein Fund.)
 

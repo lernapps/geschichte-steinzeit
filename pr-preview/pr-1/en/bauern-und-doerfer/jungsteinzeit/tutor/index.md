@@ -51,13 +51,13 @@ This time is called the **New Stone Age**. It follows the Old Stone Age and the 
 
 In some lakes you can still find wooden piles in the ground. They come from **pile dwellings**, which are settlements on a lakeshore. We are not sure whether the houses stood over the water. Some pile dwellings are from the New Stone Age, some are younger.
 
+When was that? Find the New Stone Age on the timeline. With years BC, the larger number is further back. For the length of a time, take the smaller number from the larger one.
+
 Imagine Tam, an invented child from such a village. The four pictures show you what Tam sees there.
 
-Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. In the Near East there is writing by about 3000 BC, in central Europe not for a long time. Marked: around 5500 BC the first farmers in central Europe, around 3300 BC Ötzi, the man from the ice.
+Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. Marked: around 5500 BC the first farmers in central Europe.
 
-The sign ≈ means: the timeline is strongly shortened here.
-
-How do we know about pile dwellings? The **source card** answers this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later.
+How do we know about pile dwellings? Read the **source card**.
 
 Source card: remains of pile dwellings:
 - Question | Answer
@@ -66,13 +66,15 @@ Source card: remains of pile dwellings:
 - **When?** | Mostly about 6,000 to 3,000 years ago, depending on the settlement.
 - **For whom?** | For the people of the village themselves.
 - **Why?** | People wanted to live and work by the water.
-- **Remain or tradition?** | Remain, unintentional: nobody left these things for us.
+- **Remain or tradition?** | Remain: left unintentionally. Nobody left these things for us.
 
 ### The village grows in four steps
 
 First some groups stayed longer in one place because lots of wild grain grew there. Then they sowed grain themselves. They had to wait for the harvest and became **settled**: they stayed for good.
 
 What did a village have? The four pictures show it. They are **accounts**: they were made only today. They rely on sources, here finds of posts, pits and clay pots.
+
+The farmers still went hunting, as flint arrowheads show. Farming began in the Near East (east of the Mediterranean), about 9500 BC. It reached central Europe only around 5500 BC, bit by bit. Farmers and hunter-gatherers often lived side by side.
 
 Picture: Drawing: rows of young grain plants and a wooden hoe. Caption: **Step 1: The field.** The farmers clear a piece of forest: they remove the trees. Then they loosen the soil and sow grain such as einkorn and emmer (old kinds of wheat). In autumn they harvest. (Drawn today, not a find.)
 
@@ -97,7 +99,7 @@ Comparison table, part 2: Old and New Stone Age:
 - Food | Hunting, fishing, gathering | Growing grain, keeping animals
 - Housing | Tents and huts, sometimes caves. The group moves on when food becomes scarce. | Solid houses in a village. People stay in one place.
 - Tools | Hand axe, spear, knife made of stone, wood and bone | Polished axes, hoes, clay pots
-- Living together | Small groups, jobs by age and skill | village with families, more division of labour (not everyone does the same job)
+- Living together | Small groups, jobs by age and skill | Village with families, more division of labour (not everyone does the same job)
 
 ### Practice
 

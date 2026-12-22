@@ -45,15 +45,15 @@ Du befragst einen Faustkeil und beschreibst, wie Jäger und Sammler lebten.
 
 **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?**
 
-Nach dieser Seite kannst du beschreiben, wie Menschen in der **Altsteinzeit** lebten. Die Altsteinzeit ist der älteste und längste Teil der Steinzeit. Sie dauerte mehr als zwei Millionen Jahre.
+Nach dieser Seite kannst du beschreiben, wie Menschen in der **Altsteinzeit** lebten. Die Altsteinzeit ist der älteste und längste Teil der Steinzeit. Sie dauerte mehr als zwei Millionen Jahre, also mehr als zweitausend Jahrtausende. Ein Jahrtausend hat 1000 Jahre.
 
-Wann war das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+Wann war das? Suche die Altsteinzeit im Zeitstrahl.
 
-Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere, um 9700 v. Chr. das Ende der letzten Eiszeit.
+Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor mehr als 300 000 Jahren die Faustkeile aus Chieti, um 15 000 v. Chr. die Höhlenbilder von Altamira.
 
 Ira findet auf einem Ausflug einen Stein. Eine Archäologin erklärt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie, weil sie wissen wollen, wie Menschen früher lebten.
 
-Ira will das auch wissen. Deshalb „befragt“ Ira den Stein mit der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum?
+Ira will das auch wissen. Deshalb „befragt“ Ira den Stein mit der **Quellenlupe**.
 
 *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
 
@@ -61,7 +61,7 @@ Wie sehen echte Faustkeile aus? Das Foto zeigt zwei.
 
 Bild: Foto von zwei Faustkeilen aus Feuerstein in einer Museumsvitrine. Beide sind tropfenförmig und haben viele abgeschlagene Kanten. Bildunterschrift: Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre.
 
-Was wissen wir über die beiden Faustkeile? Das **Quellenkärtchen** sammelt die Antworten der Quellenlupe. Die letzte Zeile fragt: Blieb etwas unabsichtlich übrig (**Überrest**), oder wurde es mit Absicht für später weitergegeben (**Tradition**)?
+Was wissen wir über die beiden Faustkeile? Lies das **Quellenkärtchen**.
 
 Quellenkärtchen: Der Faustkeil:
 - Frage | Antwort
@@ -77,6 +77,8 @@ Quellenkärtchen: Der Faustkeil:
 Der Faustkeil sagt nicht, **wer** ihn gemacht hat. Trotzdem verrät er viel. Seine Kanten sind scharf, und er liegt gut in der Hand. Also konnten die Menschen Stein bearbeiten. Und sie planten, bevor sie zuschlugen, weil so eine Form nicht zufällig entsteht.
 
 Forschende setzen aus vielen solchen Funden ein Bild zusammen. Dieses Bild ist eine **Darstellung**, denn Menschen von heute haben es gemacht. Neue Funde können es ändern.
+
+Der Faustkeil selbst ist dagegen eine **Quelle**: Er stammt aus der Zeit selbst, auch wenn er erst heute ausgegraben wird.
 
 Nicht nur Werkzeuge erzählen von damals, auch Bilder. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände. Was haben sie gemalt? Sieh dir das Foto an.
 
@@ -110,7 +112,7 @@ Bild: Zeichnung eines Lagerplatzes: zwei Zelte aus Fell, dazwischen ein Feuer. D
 
 ### Die Vergleichstabelle beginnt
 
-Wie veränderte sich das Leben von der Altsteinzeit zur Zeit der Bauern? Die Antworten sammelst du in einer Tabelle über beide Kapitel. Hier steht die Spalte der Altsteinzeit.
+Wie veränderte sich das Leben von der Altsteinzeit zur Zeit der Bauern? Die Antworten sammelst du in der **Vergleichstabelle** über beide Kapitel. Links stehen die Merkmale, rechts daneben, wie es in der Altsteinzeit war.
 
 Vergleichstabelle, Teil 1: Altsteinzeit:
 - Merkmal | Altsteinzeit
@@ -150,9 +152,9 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle. – Richtig: Schnittspuren und Schaber stützen das, die Feuerstelle zeigt den Aufenthalt.
-  - ✗ Eine Gruppe wohnte hier das ganze Jahr in einem festen Dorf. – Dafür fehlen Hinweise wie Löcher von Hauspfosten. Das wäre erst die Jungsteinzeit.
-  - ✗ Eine Gruppe baute hier Getreide an und hielt Tiere im Stall. – Nichts im Fund zeigt Felder oder Ställe. Die Knochen zeigen Zerlegen, nicht Halten.
-  - ✗ Eine Gruppe lebte hier lange, weil die Feuerstelle so groß war. – Aus der Größe einer Feuerstelle kann man nicht auf die Dauer des Aufenthalts schließen.
+  - ✗ Eine Gruppe wohnte hier das ganze Jahr in einem festen Dorf. – In der Altsteinzeit gab es keine festen Dörfer. Wurde die Nahrung knapp, zog die Gruppe weiter.
+  - ✗ Eine Gruppe baute hier Getreide an und hielt Tiere in Gehegen. – In der Altsteinzeit gab es noch keine Felder. Nichts im Fund zeigt Gehege. Die Knochen zeigen Zerlegen, nicht Halten.
+  - ✗ Eine Gruppe blieb immer hier, weil es eine Feuerstelle gab. – Die Feuerstelle zeigt nur, dass Menschen hier waren. Wurde die Nahrung knapp, zog die Gruppe weiter.
 - Lösung: Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle.
 - Erklärung: Du darfst nur schließen, was die Funde zeigen: Menschen waren hier, zerlegten Tiere und bearbeiteten Felle.
 - Link: [../?via=tutor#fund-deuten](../?via=tutor#fund-deuten)

@@ -51,13 +51,13 @@ The first farmers lived in the Near East, east of the Mediterranean. Only thousa
 
 Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC the first farmers in central Europe.
 
-The sign ≈ means: the timeline is strongly shortened here.
+Find the two beginnings on the timeline.
 
 When central Europe already had farmers, a man died in the Alps. We call him Ötzi.
 
 Picture: Photo of a small copper axe with a trapezoid blade in a museum case. A label plate is below it. Caption: Original find: Ötzi's copper axe, 3300 to 3100 BC, in the South Tyrol Museum of Archaeology in Bolzano.
 
-What does the find tell us about Ötzi? The **source card** checks this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later.
+What does the find tell us about Ötzi? Read the **source card**.
 
 Source card: Ötzi, the man from the ice:
 - Question | Answer
@@ -66,7 +66,7 @@ Source card: Ötzi, the man from the ice:
 - **When?** | Around 3300 BC (more exactly 3350 to 3100 BC).
 - **For whom?** | For himself: it was his own equipment.
 - **Why?** | We do not know for sure why he was travelling. Researchers think his equipment fits a journey in the mountains.
-- **Remain or tradition?** | Remain, left unintentionally.
+- **Remain or tradition?** | Remain: left unintentionally.
 
 Ötzi ate grain and meat. This tells us what he ate. It does not tell us whether he farmed fields or kept animals himself.
 
@@ -76,7 +76,7 @@ Source card: Ötzi, the man from the ice:
 
 **Property:** Anyone who grows grain and keeps animals has **stores**. So there was now more property: land, livestock and stores. Some had more than others.
 
-**Violence:** In the time of the farmers, too, people used violence against each other. Finds from Talheim show this. We do not know whether they fought over property.
+**Violence:** In the time of the farmers, too, people used violence against each other. Finds from Talheim in southern Germany show this. We do not know whether they fought over property.
 
 **Work:** Over time, not everyone did everything any more. Some became potters or weavers and were especially good at it. This is called **division of labour**.
 
@@ -102,7 +102,9 @@ Comparison table, part 3: consequences:
 
 Back to the key question: does the word 'revolution' fit?
 
-**For:** In 1936 the archaeologist Childe gave the change this name. People now produced food themselves. As a result, the way they lived together changed greatly.
+The name comes from the archaeologist Childe (1936). But a name alone proves nothing, you need reasons.
+
+**For:** People now produced food themselves. As a result, the way they lived together changed greatly.
 
 **Against:** The change took thousands of years and did not come everywhere at the same time. So many people today prefer 'Neolithic transition', meaning a gradual change.
 

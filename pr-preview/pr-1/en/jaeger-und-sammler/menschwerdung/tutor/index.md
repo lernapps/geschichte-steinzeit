@@ -47,7 +47,7 @@ You read how the first humans developed in Africa and then spread across the Ear
 
 After this page you can describe how the first humans developed in Africa and then spread.
 
-When did this happen? The timeline shows it. ≈ means: the timeline is heavily shortened here.
+When did this happen? Look at the **timeline** below. There is nothing to click, just look. The four coloured fields reach from prehistory to today. The black bar shows which time it is about. The ticks are years: writing began around 3000 BC (before the birth of Christ). ≈ means: heavily shortened here. The "Close-up" box enlarges the time, and the list below explains the number in the circle.
 
 Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Human evolution fills almost all of prehistory. Marked: about 300,000 years ago Homo sapiens appears.
 
@@ -59,7 +59,7 @@ The last question is: remain or tradition? A **remain** was left unintentionally
 
 - **Source lens**: The questions you ask of every source. The answers go on a card.
 
-What can the bones from Africa tell us, and what can they not? The card gives the answer.
+What can the bones from Africa tell us, and what can they not? The **source card** below gives the answer. Each question is on the left, its answer on the right.
 
 Source card: bone finds from Africa:
 - Question | Answer
@@ -92,13 +92,13 @@ Forms of humans, roughly in the order in which they appeared:
 
 ### The way across the Earth
 
-**The way across the Earth.** From Africa, humans moved to other continents. Which routes did Homo sapiens take? The map shows them with dashed arrows.
+**The way across the Earth.** From Africa, humans moved to other continents. Which routes did Homo sapiens take? Look at the **map** below. The dashed arrows show the directions. Below the map there is a sentence for each number. There is nothing to click.
 
-Nobody recorded these routes back then. So the map is not a find but an **account**: researchers worked out the routes from bones and tools. It only shows the directions.
+Nobody recorded these routes back then. So the map is not a find but an **account**: researchers worked out the routes from bones and tools.
 
 The numbers name places. They do not tell you which place was reached first. The arrow to the Americas leads across Asia and the Bering Strait, a narrow sea between Asia and America.
 
-The years are rough estimates. New finds can change them.
+The years are rough estimates. New finds can change them. To find out how much later something happened, take the smaller number from the larger one.
 
 Picture: Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America. Caption: The routes of Homo sapiens out of Africa, simplified. The arrow leaves the map on the right and comes back in on the left, because the Earth is round. The Bering Strait lies there. (Drawn today, not a find.) Labels: 1 Africa: Homo sapiens appears here about 300,000 years ago., 2 Europe: permanently settled since about 45,000 years ago., 3 Asia: Homo sapiens arrived there earlier than in Europe. Other forms of humans already lived there too., 4 Australia: reached more than 50,000 years ago., 5 The Americas (north and south): reached more than 15,000 years ago.
 
@@ -116,7 +116,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 
 ### Exercise menschenformen-reihe
 
-- Task: These forms of humans appeared one after another. Put them in the order in which they first appeared.
+- Task: These forms of humans first appeared at different times. Put them in that order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Australopithecus, 2. Homo habilis, 3. Homo erectus, 4. Homo sapiens
 - Explanation: First came Australopithecus, who walked upright. Then came Homo habilis, who probably made tools, then Homo erectus. Homo sapiens, that is us, appeared last (about 300,000 years ago).
@@ -128,7 +128,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Humans developed from today's chimpanzee. – Today's chimpanzee is no ancestor. It has also changed since the shared time.
-  - ✗ In truth, the skull comes from a chimpanzee. – Similar features do not mean that the skull comes from a chimpanzee.
+  - ✗ The forms of humans make a ladder: first chimpanzee, then early human, then us. – The forms of humans are like a bush, and today's chimpanzee is not our ancestor.
   - ✓ Both have common ancestors who lived many millions of years ago. – Right: similarity shows kinship through common ancestors.
   - ✗ The similarity is chance, and the two are not related. – Such similarities point to common ancestors.
 - Solution: Both have common ancestors who lived many millions of years ago.
@@ -143,7 +143,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
   - ✓ The arrows show directions of spread, the numbers name places. – Right: the order of the numbers says nothing about time.
   - ✗ The numbers show the order in which humans reached the places. – Asia was reached earlier than Europe, although Europe has the smaller number.
   - ✗ The arrows show the exact routes of single people who were found. – The arrows are a reading of many finds and show no exact routes.
-  - ✗ The map shows that people travelled in one single move. – The spread happened in many steps over tens of thousands of years.
+  - ✗ The years for the numbers are exact and can no longer change. – The years are rough estimates. New finds can change them.
 - Solution: The arrows show directions of spread, the numbers name places.
 - Explanation: The map is simplified: it shows directions, not exact routes or times.
 - Link: [../?via=tutor#karte-aussage](../?via=tutor#karte-aussage)
@@ -166,7 +166,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
   - ✗ Because it relies on finds, it is itself a find from the Stone Age. – Relying on sources does not make something a source itself.
   - ✗ Because it gives years that were written down back then. – In the Stone Age there was no writing and no years.
   - ✓ Researchers worked it out from finds and drew it today. – Right: an account is made later and relies on sources.
-  - ✗ Because a map cannot be a source, not even a very old one. – A map from the time itself would be a source. What matters is when it was made.
+  - ✗ Because it only shows directions and is therefore too vague to be a source. – Exact or vague does not matter here. What matters is when something was made.
 - Solution: Researchers worked it out from finds and drew it today.
 - Explanation: A source comes from the time itself, an account is made later.
 - Link: [../?via=tutor#karte-darstellung](../?via=tutor#karte-darstellung)

@@ -45,15 +45,15 @@ You question a hand axe and describe how hunters and gatherers lived.
 
 **Key question: How did people live before there were villages and fields?**
 
-After this page you can describe how people lived in the **Old Stone Age**. The Old Stone Age is the oldest and longest part of the Stone Age. It lasted more than two million years.
+After this page you can describe how people lived in the **Old Stone Age**. The Old Stone Age is the oldest and longest part of the Stone Age. It lasted more than two million years, that is more than two thousand millennia. A millennium is 1,000 years.
 
-When was that? The timeline shows it. ≈ means: the timeline is heavily shortened here.
+When was that? Find the Old Stone Age on the timeline.
 
-Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: about 300,000 years ago the Schöningen spears, around 9700 BC the end of the last ice age.
+Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: more than 300,000 years ago the hand axes from Chieti, around 15,000 BC the cave paintings of Altamira.
 
 On a trip Ira finds a stone. An archaeologist explains: that is a **hand axe**. Archaeologists dig up old things and interpret them because they want to know how people lived in the past.
 
-Ira wants to know that too. So Ira "questions" the stone with the **source lens**: What? Who? When? For whom? Why?
+Ira wants to know that too. So Ira "questions" the stone with the **source lens**.
 
 *Ira is invented. The hand axe is an example of many real finds.*
 
@@ -61,7 +61,7 @@ What do real hand axes look like? The photo shows two.
 
 Picture: Photo of two flint hand axes in a museum case. Both are drop-shaped and have many struck-off edges. Caption: Original finds: two flint hand axes found in the Abruzzo region in Italy, now in the museum in Chieti. They are very old, more than 300,000 years.
 
-What do we know about the two hand axes? The **source card** collects the answers of the source lens. The last row asks: was something left unintentionally (a **remain**), or passed on on purpose for later (a **tradition**)?
+What do we know about the two hand axes? Read the **source card**.
 
 Source card: the hand axe:
 - Question | Answer
@@ -77,6 +77,8 @@ Source card: the hand axe:
 The hand axe does not say **who** made it. Still, it tells us a lot. Its edges are sharp, and it fits well in the hand. So people could work stone. And they planned before they struck, because such a shape does not come about by chance.
 
 Researchers put a picture together from many such finds. This picture is an **account**, because people of today made it. New finds can change it.
+
+The hand axe itself, however, is a **source**: it comes from the time itself, even if it is only dug up today.
 
 Not only tools tell us about that time, pictures do too. People of the late Old Stone Age painted animals on cave walls. What did they paint? Look at the photo.
 
@@ -110,7 +112,7 @@ Picture: Drawing of a camp: two tents made of hides with a fire between them. Th
 
 ### The comparison table starts
 
-How did life change from the Old Stone Age to the time of the farmers? You collect the answers in a table over both chapters. Here is the Old Stone Age column.
+How did life change from the Old Stone Age to the time of the farmers? You collect the answers in the **comparison table** over both chapters. The features are on the left, and next to them how it was in the Old Stone Age.
 
 Comparison table, part 1: Old Stone Age:
 - Feature | Old Stone Age
@@ -150,9 +152,9 @@ Comparison table, part 1: Old Stone Age:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ A group stayed here, butchered animals and worked hides. – Right: cut marks and scrapers support this, the fireplace shows the stay.
-  - ✗ A group lived here all year round in a permanent village. – There are no hints such as holes left by house posts. That would only be the New Stone Age.
-  - ✗ A group grew grain here and kept animals in a pen. – Nothing in the find shows fields or pens. The bones show butchering, not keeping.
-  - ✗ A group lived here for long because the fireplace was so big. – From the size of a fireplace you cannot tell how long people stayed.
+  - ✗ A group lived here all year round in a permanent village. – There were no permanent villages in the Old Stone Age. When food became scarce, the group moved on.
+  - ✗ A group grew grain here and kept animals in a pen. – There were no fields yet in the Old Stone Age. Nothing in the find shows pens. The bones show butchering, not keeping.
+  - ✗ A group always stayed here because there was a fireplace. – The fireplace only shows that people were here. When food became scarce, the group moved on.
 - Solution: A group stayed here, butchered animals and worked hides.
 - Explanation: You may only conclude what the finds show: people were here, butchered animals and worked hides.
 - Link: [../?via=tutor#fund-deuten](../?via=tutor#fund-deuten)

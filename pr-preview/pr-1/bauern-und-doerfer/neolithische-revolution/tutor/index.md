@@ -51,13 +51,13 @@ Die ersten Bauern lebten im Vorderen Orient, östlich vom Mittelmeer. Erst Jahrt
 
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. die ersten Bauern in Mitteleuropa.
 
-Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+Suche die beiden Anfänge im Zeitstrahl.
 
 Als Mitteleuropa schon Bauern hatte, starb in den Alpen ein Mann. Wir nennen ihn Ötzi.
 
 Bild: Foto eines kleinen Kupferbeils mit trapezförmiger Klinge in einer Museumsvitrine. Darunter eine Beschriftungstafel. Bildunterschrift: Original-Fund: Das Kupferbeil von Ötzi, 3300 bis 3100 v. Chr., im Südtiroler Archäologiemuseum in Bozen.
 
-Was verrät uns der Fund über Ötzi? Das **Quellenkärtchen** prüft das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
+Was verrät uns der Fund über Ötzi? Lies das **Quellenkärtchen**.
 
 Quellenkärtchen: Ötzi, der Mann aus dem Eis:
 - Frage | Antwort
@@ -66,7 +66,7 @@ Quellenkärtchen: Ötzi, der Mann aus dem Eis:
 - **Wann?** | Um 3300 v. Chr. (genauer 3350 bis 3100 v. Chr.)
 - **Für wen?** | Für ihn selbst: Es war seine Ausrüstung.
 - **Warum?** | Warum er unterwegs war, wissen wir nicht sicher. Forschende meinen: Seine Ausrüstung passt zu einem Weg im Gebirge.
-- **Überrest oder Tradition?** | Überrest, unabsichtlich hinterlassen.
+- **Überrest oder Tradition?** | Überrest: unabsichtlich übrig geblieben.
 
 Ötzi aß Getreide und Fleisch. Das verrät, was er aß. Ob er selbst Felder bestellte oder Tiere hielt, wissen wir dadurch nicht.
 
@@ -76,7 +76,7 @@ Quellenkärtchen: Ötzi, der Mann aus dem Eis:
 
 **Besitz:** Wer Getreide anbaut und Tiere hält, hat **Vorräte**. Deshalb gab es nun mehr Besitz: Land, Vieh und Vorräte. Manche hatten mehr als andere.
 
-**Gewalt:** Auch in der Zeit der Bauern taten Menschen einander Gewalt an. Das zeigen Funde aus Talheim. Ob sie um Besitz stritten, wissen wir nicht.
+**Gewalt:** Auch in der Zeit der Bauern taten Menschen einander Gewalt an. Das zeigen Funde aus Talheim in Süddeutschland. Ob sie um Besitz stritten, wissen wir nicht.
 
 **Arbeit:** Mit der Zeit machte nicht mehr jeder alles. Manche wurden Töpfer oder Weber und konnten das besonders gut. Das heißt **Arbeitsteilung**.
 
@@ -102,7 +102,9 @@ Vergleichstabelle, Teil 3: Folgen:
 
 Zurück zur Leitfrage: Passt das Wort „Revolution“?
 
-**Dafür:** 1936 nannte der Archäologe Childe den Wandel so. Die Menschen erzeugten jetzt selbst Nahrung. Dabei veränderte sich ihr Zusammenleben stark.
+Der Name stammt vom Archäologen Childe (1936). Ein Name allein beweist aber nichts, du brauchst Gründe.
+
+**Dafür:** Die Menschen erzeugten jetzt selbst Nahrung. Dabei veränderte sich ihr Zusammenleben stark.
 
 **Dagegen:** Der Wandel dauerte Jahrtausende und kam nicht überall zur selben Zeit. Deshalb sagen viele heute lieber „neolithischer Übergang“, also ein allmählicher Wechsel.
 
