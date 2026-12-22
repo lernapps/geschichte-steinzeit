@@ -41,38 +41,44 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 You question a hand axe and describe how hunters and gatherers lived.
 
-### A find is questioned
+### You question a find
 
 **Key question: How did people live before there were villages and fields?**
 
 After this page you can describe how people lived in the **Old Stone Age**. The Old Stone Age is the oldest and longest part of the Stone Age. It lasted more than two million years.
 
+When was that? The timeline shows it. ≈ means: the timeline is heavily shortened here.
+
 Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Old Stone Age fills almost all of prehistory: from 2.6 million years ago to 10,000 BC. Marked: about 300,000 years ago the Schöningen spears, around 9700 BC the end of the last ice age.
 
-On a trip Ira finds a stone. An archaeologist says: that is a **hand axe**. Archaeologists dig up old things and interpret them. Ira may "question" it with the **source lens**: she notes What? Who? When? For whom? Why?
+On a trip Ira finds a stone. An archaeologist explains: that is a **hand axe**. Archaeologists dig up old things and interpret them because they want to know how people lived in the past.
+
+Ira wants to know that too. So Ira "questions" the stone with the **source lens**: What? Who? When? For whom? Why?
 
 *Ira is invented. The hand axe is an example of many real finds.*
 
+What do real hand axes look like? The photo shows two.
+
 Picture: Photo of two flint hand axes in a museum case. Both are drop-shaped and have many struck-off edges. Caption: Original finds: two flint hand axes found in the Abruzzo region in Italy, now in the museum in Chieti. They are very old, more than 300,000 years.
 
-The **source card** holds the answers of the source lens. A **remain** was left unintentionally, a **tradition** was told on purpose.
+What do we know about the two hand axes? The **source card** collects the answers of the source lens. The last row asks: was something left unintentionally (a **remain**), or passed on on purpose for later (a **tradition**)?
 
 Source card: the hand axe:
 - Question | Answer
 - **What?** | Two flint hand axes, found in Italy and photographed in a museum.
-- **Who?** | Unknown people of the Old Stone Age made it.
-- **When?** | A very long time ago, more than 300,000 years.
-- **For whom?** | For the group itself, who used it in daily life.
-- **Why?** | Probably for cutting, scraping and chopping. Marks of use show this on many pieces.
-- **Unintentional or intentional?** | Remain, unintentional: an object from back then, not told later.
+- **Who?** | Unknown people of the Old Stone Age made them.
+- **When?** | More than 300,000 years ago.
+- **For whom?** | People made them for their own group, which needed them in daily life.
+- **Why?** | People probably made them to cut, scrape and chop. Marks of use on many hand axes point to this.
+- **Remain or tradition?** | Remain: left unintentionally.
 
 ### What does the hand axe tell us?
 
-The hand axe does not say **who** made it, but it tells us a lot: the edges are sharp. The stone fits well in the hand. So people could work stone and plan before they struck.
+The hand axe does not say **who** made it. Still, it tells us a lot. Its edges are sharp, and it fits well in the hand. So people could work stone. And they planned before they struck, because such a shape does not come about by chance.
 
-Researchers put a picture together from many such finds. This picture is an **account**: it comes from people today and can change when new finds turn up.
+Researchers put a picture together from many such finds. This picture is an **account**, because people of today made it. New finds can change it.
 
-Pictures are finds too. People of the late Old Stone Age painted animals on cave walls.
+Not only tools tell us about that time, pictures do too. People of the late Old Stone Age painted animals on cave walls. What did they paint? Look at the photo.
 
 Picture: Photo of a cave ceiling with painted bison in red, brown and black on pale rock. Caption: Original find: ceiling painting of bison in the cave of Altamira in Spain. The paintings are about 15,000 to 20,000 years old. Photo from 1959.
 
@@ -82,13 +88,19 @@ Picture: Photo of a cave ceiling with painted bison in red, brown and black on p
 
 ### How hunters and gatherers lived
 
-In the Old Stone Age there were no fields and no permanent villages. People lived as **hunters and gatherers**: they hunted animals, fished and gathered berries, nuts and roots. When food became scarce in one place, the group moved on.
+**Food.** In the Old Stone Age there were no fields yet. So people lived as **hunters and gatherers**: they hunted animals, fished and gathered berries, nuts and roots.
 
-They lived in tents and huts made of wood and hides. Sometimes they also used caves.  Jobs were shared by age and skill. There were no trades yet.
+**Moving on.** When food became scarce in one place, the group moved on to have enough to eat. So there were no permanent villages.
 
-The Old Stone Age had cold periods and warm periods. In the cold periods, the **ice age**, it was very cold in central Europe. Glaciers covered large areas. Animals such as mammoth and reindeer lived there.
+**Housing.** People lived in tents and huts made of wood and hides, sometimes also in caves. Traces of tents and huts are also found in the open. Finds survive better in caves.
 
-Picture: Drawing of a camp: two tents made of hides with a fire between them. Three people sit and stand nearby. Caption: Account: This is how a camp of hunters and gatherers may have looked. The picture was drawn today.
+**Jobs.** There were no trades yet. Who did what depended on age and skill.
+
+**Climate.** Very cold and warmer times took turns. In an **ice age** it was very cold in central Europe, and glaciers (thick masses of ice) covered large areas. Then animals such as mammoth and reindeer lived there.
+
+What may a camp have looked like? The drawing shows one idea.
+
+Picture: Drawing of a camp: two tents made of hides with a fire between them. Three people sit and stand nearby. Caption: This is how a camp of hunters and gatherers may have looked. (Drawn today, not a find.)
 
 - **Hunters and gatherers**: People who live on what they hunt, fish and gather. They do not grow anything.
 
@@ -98,12 +110,12 @@ Picture: Drawing of a camp: two tents made of hides with a fire between them. Th
 
 ### The comparison table starts
 
-In this table you collect, over both chapters, how life changed. Today you fill in the Old Stone Age column.
+How did life change from the Old Stone Age to the time of the farmers? You collect the answers in a table over both chapters. Here is the Old Stone Age column.
 
 Comparison table, part 1: Old Stone Age:
 - Feature | Old Stone Age
 - Food | Hunting, fishing, gathering
-- Housing | Tents and huts, sometimes caves; people move on
+- Housing | Tents and huts, sometimes caves. The group moves on when food becomes scarce.
 - Tools | Hand axe, spear, knife made of stone, wood and bone
 - Living together | Small groups, jobs by age and skill
 
@@ -124,33 +136,33 @@ Comparison table, part 1: Old Stone Age:
 - Task: Which of these is an account and not a source from the Old Stone Age?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A flint hand axe dug up in a gravel pit – That is a find from back then, so a source (a remain).
+  - ✗ A hand axe dug up in a gravel pit in 2020 – It was dug up in 2020, but it comes from back then. So it is a source (a remain).
   - ✓ A drawing in a book from 2020 showing a hunting group – Right: it was made today. Someone imagined how it looked, based on finds.
   - ✗ The charred remains of a fireplace from a cave – That is a remain from back then, so a source.
   - ✗ A bone with cut marks from a camp – That too is a find from back then, so a source.
 - Solution: A drawing in a book from 2020 showing a hunting group
-- Explanation: Sources come from the time itself. Accounts are made later and rely on sources.
+- Explanation: A source comes from the time itself. An account is made later and relies on sources.
 - Link: [../?via=tutor#darstellung-oder-quelle](../?via=tutor#darstellung-oder-quelle)
 
 ### Exercise fund-deuten
 
-- Task: Researchers find at an old camp a fireplace with ash, bones with cut marks and stone scrapers. Which reading is best supported by these finds?
+- Task: Researchers find at an old camp a fireplace with ash, bones with cut marks and stone scrapers (used to clean hides). Which reading is best supported by these finds?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ A group stayed here, butchered animals and worked hides. – Right: cut marks and scrapers support this, the fireplace shows the stay.
-  - ✗ A group lived here all year round in a permanent village. – There are no hints such as post holes of houses. That would only be the New Stone Age.
+  - ✗ A group lived here all year round in a permanent village. – There are no hints such as holes left by house posts. That would only be the New Stone Age.
   - ✗ A group grew grain here and kept animals in a pen. – Nothing in the find shows fields or pens. The bones show butchering, not keeping.
   - ✗ A group lived here for long because the fireplace was so big. – From the size of a fireplace you cannot tell how long people stayed.
 - Solution: A group stayed here, butchered animals and worked hides.
-- Explanation: You may only conclude what the finds show: a stay, butchering animals, working hides.
+- Explanation: You may only conclude what the finds show: people were here, butchered animals and worked hides.
 - Link: [../?via=tutor#fund-deuten](../?via=tutor#fund-deuten)
 
 ### Exercise irrtum-gegenbefund
 
 - Task: Match each claim with what speaks against it.
 - Answer format: match each item on the left with one on the right
-- Solution: Hunters and gatherers lived only in caves. – There are traces of tents and huts in the open. Finds simply survive better in caves.; A hand axe came about by chance when banging stones. – The shape only comes from striking on purpose. People had to plan first.; Hunters and gatherers always stayed in the same place. – When food became scarce, the group moved on.
-- Explanation: You conclude carefully from finds. Caves preserve finds well, which does not mean everyone lived there.
+- Solution: Hunters and gatherers lived only in caves. – Traces of tents and huts are also found in the open.; A hand axe came about by chance when banging stones. – Its shape needs careful blows and a plan.; Hunters and gatherers always stayed in the same place. – When food became scarce, the group moved on.
+- Explanation: You must conclude carefully from finds. Caves preserve finds well. Still, not everyone lived there.
 - Link: [../?via=tutor#irrtum-gegenbefund](../?via=tutor#irrtum-gegenbefund)
 
 ### Exercise jahrtausende
@@ -158,7 +170,7 @@ Comparison table, part 1: Old Stone Age:
 - Task: A find is 300,000 years old. How many millennia is that? (A millennium is 1,000 years.)
 - Answer format: type a number (millennia)
 - Solution: 300 millennia
-- Explanation: 300,000 divided by 1,000 is 300. The Old Stone Age is unimaginably long.
+- Explanation: 300,000 divided by 1,000 is 300. That is how long ago it was, and the Old Stone Age began much earlier still.
 - Typical mistakes and what the app says:
   - 3000: Those are centuries. A millennium has ten centuries.
   - 30: You divided by 10,000. A millennium is 1,000 years.
@@ -169,5 +181,5 @@ Comparison table, part 1: Old Stone Age:
 - Task: This is how you deal with a find. Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Look closely at the find, 2. Answer the questions of the source lens, 3. Draw a careful conclusion from it, 4. Check the conclusion against other finds
-- Explanation: First look closely, then the source lens, then a conclusion that is checked against other finds.
+- Explanation: First you look closely, then you use the source lens. After that you draw a conclusion and check it against other finds.
 - Link: [../?via=tutor#quellenlupe-schritte](../?via=tutor#quellenlupe-schritte)

@@ -39,38 +39,48 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “New Stone Age: farmers and villages”
 
-You build a New Stone Age village step by step and fill in the second column of the comparison table.
+You build a New Stone Age village step by step. Then you compare it with life in the Old Stone Age.
 
 ### A pile dwelling tells a story
 
 **Key question: Was the change to village and field really a revolution?**
 
-After this page you can describe how people lived in the **New Stone Age** as farmers and herders in villages. The New Stone Age comes after the Old Stone Age and the Middle Stone Age. The Middle Stone Age lasted in central Europe from about 9600 to 5500 BC: hunters and gatherers in a warmer climate. A **pile dwelling** is a settlement on a lakeshore of which wooden piles survive in the ground. Whether the houses stood over the water is uncertain. Tam is an invented child from such a village.
+After this page you can describe how people lived as farmers in villages.
 
-Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. In the Near East there is writing by about 3000 BC, in central Europe not for a long time. Marked: around 5500 BC farming in central Europe, around 3300 BC Ötzi.
+This time is called the **New Stone Age**. It follows the Old Stone Age and the Middle Stone Age. In the Middle Stone Age the climate was already warmer, but people still hunted and gathered. In central Europe it lasted from about 9600 to 5500 BC.
 
-The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
+In some lakes you can still find wooden piles in the ground. They come from **pile dwellings**, which are settlements on a lakeshore. We are not sure whether the houses stood over the water. Some pile dwellings are from the New Stone Age, some are younger.
+
+Imagine Tam, an invented child from such a village. The four pictures show you what Tam sees there.
+
+Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The New Stone Age lies in prehistory. In central Europe it lasted from about 5500 BC to 2200 BC. In the Near East there is writing by about 3000 BC, in central Europe not for a long time. Marked: around 5500 BC the first farmers in central Europe, around 3300 BC Ötzi, the man from the ice.
+
+The sign ≈ means: the timeline is strongly shortened here.
+
+How do we know about pile dwellings? The **source card** answers this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later.
 
 Source card: remains of pile dwellings:
 - Question | Answer
-- **What?** | Wooden piles in the ground of lakes and bogs, with clay pots, grain and scraps of cloth. The water preserved them.
+- **What?** | Wooden piles in the ground of lakes and bogs, with clay pots, grain and scraps of cloth. They survived because they lay in water.
 - **Who?** | Farmers who lived on the lakeshore. We do not know them.
 - **When?** | Mostly about 6,000 to 3,000 years ago, depending on the settlement.
 - **For whom?** | For the people of the village themselves.
-- **Why?** | For living and farming by the water.
-- **Unintentional or intentional?** | Remain, unintentional: things from back then.
+- **Why?** | People wanted to live and work by the water.
+- **Remain or tradition?** | Remain, unintentional: nobody left these things for us.
 
 ### The village grows in four steps
 
-People became **settled**: they stayed in one place. The pictures show four parts of a village. The drawings are accounts from today; they rely on finds of posts, pits and clay pots.
+First some groups stayed longer in one place because lots of wild grain grew there. Then they sowed grain themselves. They had to wait for the harvest and became **settled**: they stayed for good.
 
-Picture: Drawing: rows of young grain plants and a wooden hoe. Caption: **Step 1: The field.** The farmers clear a piece of forest and loosen the soil. They sow grain such as einkorn and emmer (old kinds of wheat) and harvest in autumn. (Account, drawn today.)
+What did a village have? The four pictures show it. They are **accounts**: they were made only today. They rely on sources, here finds of posts, pits and clay pots.
 
-Picture: Drawing: a wooden fence with three sheep. Caption: **Step 2: The pen.** They keep sheep, goats, cattle and pigs. The animals give meat, milk, wool and hides. (Account, drawn today.)
+Picture: Drawing: rows of young grain plants and a wooden hoe. Caption: **Step 1: The field.** The farmers clear a piece of forest: they remove the trees. Then they loosen the soil and sow grain such as einkorn and emmer (old kinds of wheat). In autumn they harvest. (Drawn today, not a find.)
 
-Picture: Drawing: a long house with wooden posts, clay walls and a wide roof. Caption: **Step 3: The house.** They build solid houses of wooden posts, wickerwork and clay. The roof is covered with straw or reed. A longhouse had room for a family and its stores. (Account, drawn today.)
+Picture: Drawing: a wooden fence with three sheep. Caption: **Step 2: The pen.** The farmers keep sheep, goats, cattle and pigs. This gives them meat, milk, wool and hides. (Drawn today, not a find.)
 
-Picture: Drawing: a pit in the ground with two clay pots, one holding grain. Caption: **Step 4: The storage pit.** The harvest is kept in pits and clay pots. That way the food lasts through the winter. (Account, drawn today.)
+Picture: Drawing: a long house with wooden posts, clay walls and a wide roof. Caption: **Step 3: The house.** Because they stay, they build solid houses of wooden posts, clay and wickerwork (woven twigs). The roof is made of straw or reed. A longhouse had room for a family and its stores. (Drawn today, not a find.)
+
+Picture: Drawing: a pit in the ground with two clay pots, one holding grain. Caption: **Step 4: The storage pit.** No grain grows in winter. So the farmers keep the harvest in pits and clay pots. That way the food lasts through the winter. (Drawn today, not a find.)
 
 - **settled**: People are settled when they live permanently in one place.
 
@@ -80,12 +90,14 @@ Picture: Drawing: a pit in the ground with two clay pots, one holding grain. Cap
 
 ### The second column of the comparison table
 
+What changed when people became settled? The table puts the Old Stone Age next to the New Stone Age.
+
 Comparison table, part 2: Old and New Stone Age:
 - Feature | Old Stone Age | New Stone Age
 - Food | Hunting, fishing, gathering | Growing grain, keeping animals
-- Housing | Tents and huts; people move on | solid houses in a village
-- Tools | Hand axe, spear, scraper | polished axes, hoes, clay pots
-- Living together | small groups, everyone helps | village with families, stronger division of work
+- Housing | Tents and huts, sometimes caves. The group moves on when food becomes scarce. | Solid houses in a village. People stay in one place.
+- Tools | Hand axe, spear, knife made of stone, wood and bone | Polished axes, hoes, clay pots
+- Living together | Small groups, jobs by age and skill | village with families, more division of labour (not everyone does the same job)
 
 ### Practice
 
@@ -103,44 +115,44 @@ Comparison table, part 2: Old and New Stone Age:
 
 ### Exercise von-ernte-zum-dorf
 
-- Task: Why people could stay settled. Put the chain in the right order.
+- Task: How did some groups become settled? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The harvest is good and brought in, 2. Stores last through the winter, 3. The group no longer has to follow the game, 4. Solid houses are worth building
-- Explanation: First harvest, then stores, then moving on is no longer needed, and only then is a solid house worth it.
+- Solution: 1. Lots of wild grain grows in one spot, 2. A group camps there longer than before, 3. People put seeds into the soil themselves, 4. They wait for the harvest and no longer move away
+- Explanation: First some groups stayed longer because a lot grew there. Then they sowed themselves. Because they had to wait for the harvest, they stayed for good.
 - Link: [../?via=tutor#von-ernte-zum-dorf](../?via=tutor#von-ernte-zum-dorf)
 
 ### Exercise dorf-vorteil
 
 - Task: Match each part of the village with the advantage it brought the farmers.
 - Answer format: match each item on the left with one on the right
-- Solution: Storage pit – The grain lasts through the winter, people need not move on.; Pen – Meat, milk and wool without far hunting.; Field – Harvest every year in the same place, if people can sow and reap.; Longhouse – Family and stores under one solid roof, protected from weather.
+- Solution: Storage pit – There is food even when nothing grows.; Pen – Milk and wool are always close by, without hunting.; Field – What people sow grows here anew each year.; Longhouse – People are protected from rain and cold.
 - Explanation: Each part of the village made life in one place possible.
 - Link: [../?via=tutor#dorf-vorteil](../?via=tutor#dorf-vorteil)
 
 ### Exercise siedlung-deuten
 
-- Task: Researchers find in a settlement post holes of houses, grains of cereal, bones of sheep and cattle and flint arrowheads. What do they conclude? Choose all supported readings.
+- Task: In a settlement, researchers find holes left by house posts, grains of cereal, bones of sheep and cattle and flint arrowheads. What can they conclude? Choose all conclusions that fit the finds.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People lived in one place for a longer time. – Right: post holes of houses speak for permanent homes.
-  - ✓ People had grain and domestic animals. – Right: grains and bones of sheep and cattle show this.
+  - ✓ People lived in one place for a longer time. – Right: people build solid houses when they stay longer.
+  - ✓ People had grain and domestic animals. – Right: the grains and the bones of sheep and cattle show this.
   - ✓ People went on hunting alongside. – Right: arrowheads show that hunting still played a role.
-  - ✗ People ate only grain and no meat. – Wrong: animal bones and arrowheads speak against it.
+  - ✗ People had grain and therefore no longer needed to hunt. – The arrowheads show that people went on hunting.
 - Solution: People lived in one place for a longer time.; People had grain and domestic animals.; People went on hunting alongside.
-- Explanation: Farmers of the New Stone Age mixed farming, herding and hunting.
+- Explanation: Farmers of the New Stone Age grew grain, kept animals and still went hunting.
 - Link: [../?via=tutor#siedlung-deuten](../?via=tutor#siedlung-deuten)
 
 ### Exercise ausbreitung-bauern
 
-- Task: Farming exists in the Near East around 9500 BC, in central Europe around 5500 BC. Hunters and gatherers lived there before. What follows?
+- Task: The Near East (east of the Mediterranean) has farming from about 9500 BC, central Europe only from about 5500 BC. Before that, hunters and gatherers lived in central Europe. What follows?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The change came in different regions at very different times. – Right: more than three thousand years lie between the two regions.
+  - ✓ The change came in different regions at very different times. – Right: more than three thousand years lie between the start in the two regions.
   - ✗ The farmers pushed out the hunters in central Europe within a few years. – The change took centuries and went differently from place to place.
-  - ✗ Farming was invented in central Europe independently and at the same time. – Then both years would have to be equal. They differ by millennia.
+  - ✗ Farming was invented in central Europe independently and at the same time. – Then farming would have to be equally old in both regions. But thousands of years lie between.
   - ✗ The hunters and gatherers died out before farmers came. – There is no hint of that. Both ways of life often existed side by side.
 - Solution: The change came in different regions at very different times.
-- Explanation: Settling down did not happen everywhere at the same time but place by place over millennia.
+- Explanation: People did not settle everywhere at the same time. It happened bit by bit, over thousands of years.
 - Link: [../?via=tutor#ausbreitung-bauern](../?via=tutor#ausbreitung-bauern)
 
 ### Exercise dauer-jungsteinzeit
@@ -148,9 +160,9 @@ Comparison table, part 2: Old and New Stone Age:
 - Task: The New Stone Age in central Europe lasted from about 5500 BC to about 2200 BC. How many years was that?
 - Answer format: type a number (years)
 - Solution: 3,300 years
-- Explanation: 5500 minus 2200 is 3300 years. The New Stone Age too lasted a very long time.
+- Explanation: 5500 minus 2200 is 3300 years. So the New Stone Age lasted a very long time.
 - Typical mistakes and what the app says:
-  - 7700: You added. Both years are before the birth of Christ; work out the difference.
+  - 7700: You added. Both years are before the birth of Christ. So take the smaller number from the larger one.
 - Link: [../?via=tutor#dauer-jungsteinzeit](../?via=tutor#dauer-jungsteinzeit)
 
 ### Exercise pfahlbau-schluss
@@ -158,9 +170,9 @@ Comparison table, part 2: Old and New Stone Age:
 - Task: In a lake bed you find wooden piles, clay pots and grains of cereal. What can you conclude most safely?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People lived there who had grain and made pots. – Right: piles, pots and grains show settled places with grain.
-  - ✗ Hunters lived there who kept moving on and left their things behind. – Fixed piles and pots speak for longer living, not for constant moving.
-  - ✗ A large city with walls, writing and a king stood there. – The find gives no hint of walls, writing or kings.
+  - ✓ People lived there who had grain and made pots. – Right: piles, pots and grains show that people with grain lived there.
+  - ✗ Hunters lived there who kept moving on and left their things behind. – People who drive piles into the ground want to stay. That does not fit constant moving.
+  - ✗ The houses of these people stood on the piles above the water. – This is uncertain. The piles alone do not show where the floor of the house was.
 - Solution: People lived there who had grain and made pots.
 - Explanation: You only conclude what the find shows: a settlement with grain and pots.
 - Link: [../?via=tutor#pfahlbau-schluss](../?via=tutor#pfahlbau-schluss)

@@ -41,7 +41,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon? **Was ist eine Revolution?** Ich kann erklären, was eine Revolution ist, und Ursachen, Anlass und Folgen einer Revolution unterscheiden.
 
-Kurz gesagt: Eine **Revolution** ist ein tiefer Umbruch. Es gibt Ursachen, einen Anlass und Folgen. Eine Revolution muss nicht schnell sein.
+Kurz gesagt: Eine **Revolution** ist ein tiefer Umbruch, also ein großer Wandel. Sie hat Ursachen (Gründe, die schon länger wirken), einen Anlass (das, was sie auslöst) und Folgen. Eine Revolution muss nicht schnell sein.
 
 Kurztest: Was meint das Wort Revolution?
 - Einen tiefen Umbruch ✓: Richtig: Es geht um einen großen Wandel.

@@ -39,10 +39,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/archaeologie/, https://lernapps.net/apps/map/geschichte/c/epochen/
 
-Kannst du das schon? **Archäologie:** Ich kann erklären, wie Archäologinnen und Archäologen Funde ausgraben, datieren und deuten. **Epochen der Geschichte:** Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige Reihenfolge bringen und ungefähr datieren.
+Kannst du das schon?
 
-Kurz gesagt: Die **Urgeschichte** ist die Zeit vor der Schrift. Wir kennen sie nur aus Funden. Danach kommen Antike, Mittelalter und Neuzeit.
+**Archäologie:** Ich kann erklären, wie Archäologinnen und Archäologen Funde ausgraben, ihr Alter bestimmen und sie deuten.
+
+**Epochen der Geschichte (große Zeitabschnitte):** Ich kann Urgeschichte, Antike, Mittelalter und Neuzeit ordnen und sagen, wann sie ungefähr waren.
+
+Kurz gesagt: Die **Urgeschichte** ist die Zeit vor der Schrift. Weil niemand etwas aufschrieb, kennen wir sie nur aus Funden. Danach kommen Antike, Mittelalter und Neuzeit.
 
 Kurztest: Woher wissen wir etwas über die Urgeschichte?
-- Aus Funden wie Werkzeugen und Knochen ✓: Richtig: Es gibt keine Schrift, also deuten Forschende Funde.
+- Aus Funden wie Werkzeugen und Knochen ✓: Richtig: Damals schrieb niemand etwas auf. Deshalb deuten Forschende Funde.
 - Aus Büchern der Menschen damals: Falsch: Damals gab es noch keine Schrift.
+- Aus Zeichnungen von Menschen von heute: Falsch: Solche Zeichnungen beruhen selbst erst auf Funden.

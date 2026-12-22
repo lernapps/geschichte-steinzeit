@@ -39,48 +39,64 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Feuer und Werkzeuge“
 
-Du erfährst, wie Feuer und Werkzeuge das Leben der Jäger und Sammler veränderten, und beantwortest die Leitfrage.
+Du erfährst, wie Feuer, Werkzeuge und Waffen das Leben der Jäger und Sammler veränderten. Dann beantwortest du die Leitfrage.
 
 ### Wie kommt man an Feuer?
 
 **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?**
 
-Nach dieser Seite kannst du erklären, wie Feuer, Werkzeuge und Waffen das Leben der Menschen in der Steinzeit veränderten. Ira möchte wissen: Wie macht man Feuer, wenn es keine Streichhölzer gibt?
+Nach dieser Seite kannst du erklären, wie Feuer, Werkzeuge und Waffen das Leben der Menschen in der Steinzeit veränderten.
+
+Ira friert und fragt: Wie macht man Feuer, wenn es keine Streichhölzer gibt?
+
+Wann lebten die Menschen, um die es hier geht? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
 
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Feuer und Werkzeuge liegen in der Altsteinzeit. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere.
 
 ### Feuer machen in vier Schritten
 
-Die Bilder zeigen, wie Forschende sich das Feuermachen vorstellen. Sie beruhen auf Funden von Feuerstellen, auf Pyrit und Zunderpilz (zum Beispiel bei Ötzi) und auf Versuchen von heute. Menschen nutzten Feuer schon lange vor diesen Techniken. Die Zeichnungen sind Darstellungen von heute.
+Wie könnten die Menschen Feuer gemacht haben? Vier Bilder zeigen, wie Forschende sich das vorstellen.
 
-Bild: Zeichnung: Trockenes Gras, ein Haufen Zunder und ein Pilz. Bildunterschrift: **Schritt 1: Zunder vorbereiten.** Trockenes Gras, Rinde und ein Zunderpilz werden zerrieben. Sie fangen leicht Feuer. (Darstellung, heute gezeichnet.)
+Die Forschenden stützen sich auf alte Feuerstellen und auf eigene Versuche. Sie nutzen auch Funde von Pyrit (einem Mineral) und Zunderpilz, zum Beispiel bei Ötzi, einem Toten aus dem Eis der Alpen. Ötzi lebte aber viel später, in der Zeit der Bauern. Du lernst ihn im nächsten Kapitel kennen.
 
-Bild: Zeichnung: Zwei Steine, zwischen ihnen springen Funken auf den Zunder. Bildunterschrift: **Schritt 2: Funken schlagen.** Man schlägt Feuerstein auf ein Stück Schwefelkies (Pyrit, ein Mineral). Dabei springen Funken. (Darstellung, heute gezeichnet.)
+Menschen nutzten Feuer schon lange davor. Wie die ersten Menschen an Feuer kamen, zeigen diese Bilder nicht. Die Zeichnungen sind von heute und keine Funde.
 
-Bild: Zeichnung: Ein Mensch bläst auf einen glühenden Punkt im Zunder. Bildunterschrift: **Schritt 3: Glut anpusten.** Ein Funke fällt in den Zunder und glimmt. Vorsichtig hineinpusten macht aus der Glut eine kleine Flamme. (Darstellung, heute gezeichnet.)
+Bild: Zeichnung: Trockenes Gras, ein Haufen Zunder und ein Pilz. Bildunterschrift: **Schritt 1: Zunder vorbereiten.** Zerreibe trockenes Gras, Rinde und einen Zunderpilz. So fangen sie leicht Feuer. (Heute gezeichnet, kein Fund.)
 
-Bild: Zeichnung: Ein Feuer aus aufgestellten Ästen. Bildunterschrift: **Schritt 4: Äste nachlegen.** Nun legt man erst dünne, dann dicke Äste auf. Das Feuer brennt und wärmt die Gruppe. (Darstellung, heute gezeichnet.)
+Bild: Zeichnung: Zwei Steine, zwischen ihnen springen Funken auf den Zunder. Bildunterschrift: **Schritt 2: Funken schlagen.** Schlage Feuerstein (einen sehr harten Stein) auf ein Stück Pyrit. Dabei springen Funken. (Heute gezeichnet, kein Fund.)
 
-Feuer gab Wärme und Licht. Forschende vermuten: Es hielt wohl Raubtiere fern. Gekochtes Essen war weicher und leichter zu verdauen. Am Feuer saß die Gruppe zusammen.
+Bild: Zeichnung: Ein Mensch bläst auf einen glühenden Punkt im Zunder. Bildunterschrift: **Schritt 3: Glut anpusten.** Ein Funke fällt in den Zunder und glimmt. Puste vorsichtig hinein, damit aus der Glut eine kleine Flamme wird. (Heute gezeichnet, kein Fund.)
+
+Bild: Zeichnung: Ein Feuer aus aufgestellten Ästen. Bildunterschrift: **Schritt 4: Äste nachlegen.** Lege erst dünne, dann dicke Äste auf. So brennt das Feuer weiter und wärmt die Gruppe. (Heute gezeichnet, kein Fund.)
+
+**Warum war Feuer so wichtig?** Es gab Wärme und Licht. Das half besonders in kalten Zeiten und in dunklen Nächten. Forschende vermuten, dass es auch Raubtiere fernhielt.
+
+Außerdem konnten die Menschen ihr Essen garen. Gekochtes Essen ist weicher, deshalb ließ es sich leichter verdauen. Und am Feuer saß die Gruppe zusammen.
 
 - **Zunder**: Trockenes, leicht brennbares Material wie Gras oder ein Pilz, in dem ein Funke zu glimmen beginnt.
 
 ### Werkzeuge und Waffen
 
-Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
+Wie jagten die Menschen damals? Ein Fund aus Schöningen gibt Hinweise.
+
+Du prüfst ihn mit der **Quellenlupe**. Denk daran: Eine **Quelle** stammt aus der Zeit selbst, eine **Darstellung** entsteht später. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
 
 Bild: Foto mehrerer langer, dünner Holzspeere nebeneinander auf schwarzem Grund, mit Maßstab und Nummern I bis VII und X. Darunter einige kurze Holzstücke. Bildunterschrift: Original-Funde: Holzspeere aus Schöningen in Niedersachsen, rund 300 000 Jahre alt, mit Maßstab fotografiert.
 
 Quellenkärtchen: Die Schöninger Speere:
 - Frage | Antwort
-- **Was?** | Holzspeere, etwa zwei Meter lang, bei Schöningen in Niedersachsen ausgegraben. Dabei lagen Pferdeknochen mit Schnittspuren.
-- **Wer?** | Frühe Menschen, wohl Vorfahren der Neandertaler. Das war lange, bevor der Homo sapiens nach Europa kam.
+- **Was?** | Etwa zwei Meter lange Holzspeere, ausgegraben bei Schöningen in Niedersachsen. Daneben lagen Pferdeknochen mit Schnittspuren.
+- **Wer?** | Frühe Menschen haben sie gemacht, vermutlich frühe Neandertaler oder ihre Vorfahren. Das war lange, bevor der Homo sapiens nach Europa kam.
 - **Wann?** | Vor etwa 300 000 Jahren.
-- **Für wen?** | Für die Jagdgruppe selbst.
-- **Warum?** | Zum Jagen großer Tiere.
-- **Überrest oder Tradition?** | Überrest, unabsichtlich: Gegenstände von damals.
+- **Für wen?** | Die frühen Menschen machten die Speere für die eigene Jagdgruppe.
+- **Warum?** | Sie wollten damit große Tiere jagen und die Gruppe ernähren.
+- **Überrest oder Tradition?** | Überrest: unabsichtlich übrig geblieben.
 
-Die Speere deuten darauf hin: Die Menschen planten die Jagd, arbeiteten Holz und jagten wohl gemeinsam. Mit **Waffen** und **Werkzeugen** kamen sie an mehr Nahrung, Felle und Knochen.
+**Was verraten die Speere?** Ein Speer entsteht nicht nebenbei. Also planten die Menschen ihre Jagd und konnten Holz bearbeiten. Wahrscheinlich jagten sie gemeinsam, denn Pferde sind große, schnelle Tiere.
+
+**Warum die Mühe?** Mit **Waffen** und **Werkzeugen** bekamen die Menschen mehr Nahrung. Außerdem gewannen sie Felle und Knochen, aus denen sie neue Dinge machen konnten.
+
+Welches Werkzeug half bei welcher Arbeit? Die Tabelle zeigt es.
 
 Werkzeuge der Altsteinzeit und wofür man sie nutzte:
 - Werkzeug | Material | Nutzen
@@ -88,6 +104,8 @@ Werkzeuge der Altsteinzeit und wofür man sie nutzte:
 - Speer | Holz, später mit Steinspitze | Jagen
 - Nadel | Knochen | Felle zu Kleidung nähen
 - Schaber | Stein | Felle säubern
+
+Stellten die Menschen nur Dinge her, die sie zum Überleben brauchten? Sieh dir diesen Fund an.
 
 Bild: Foto einer dünnen, hellen Knochenflöte auf einem dunklen Polster in einer Museumsvitrine. Bildunterschrift: Original-Fund: Flöte aus einem Gänsegeierknochen aus der Höhle Hohle Fels auf der Schwäbischen Alb, rund 40 000 Jahre alt. Foto im Urgeschichtlichen Museum Blaubeuren.
 
@@ -105,7 +123,7 @@ Bild: Foto einer dünnen, hellen Knochenflöte auf einem dunklen Polster in eine
 
 ### Zurück zur Leitfrage
 
-Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Prüfe, was du gelernt hast.
+Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Jetzt prüfst du, was du gelernt hast.
 
 - Aufgabe `urteil-belege` (unten)
 
@@ -116,15 +134,15 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Aufgabe: So macht man Feuer. Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Trockenen Zunder vorbereiten, 2. Funken erzeugen, 3. Die Glut vorsichtig anpusten, 4. Dicke Äste auflegen
-- Erklärung: Ohne Zunder fängt ein Funke nichts an. Erst wenn die Flamme brennt, halten dicke Äste das Feuer.
+- Erklärung: Ein Funke braucht Zunder, sonst erlischt er. Dicke Äste legst du erst auf, wenn die Flamme brennt, weil sie schwer Feuer fangen.
 - Link: [../?via=tutor#feuer-schritte](../?via=tutor#feuer-schritte)
 
 ### Aufgabe werkzeug-problem
 
 - Aufgabe: Ordne jedem Werkzeug zu, welches Problem es löste.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Speer – Große Tiere aus einiger Entfernung jagen; Knochennadel – Aus Fellen wärmende Kleidung machen; Schaber – Fleischreste und Haare von Fellen entfernen; Faustkeil – Fleisch zerteilen und Holz bearbeiten
-- Erklärung: Jedes Werkzeug löste ein Problem des Alltags. Zum Getreidemahlen gab es noch keine Mühlsteine für Bauern.
+- Lösung: Speer – Große Tiere jagen; Knochennadel – Aus Fellen wärmende Kleidung machen; Schaber – Fleischreste und Haare von Fellen entfernen; Faustkeil – Fleisch zerteilen und Holz bearbeiten
+- Erklärung: Jedes Werkzeug löste ein Problem des Alltags. Getreide mahlen musste noch niemand, denn es gab noch keine Felder.
 - Link: [../?via=tutor#werkzeug-problem](../?via=tutor#werkzeug-problem)
 
 ### Aufgabe feuer-wirkung
@@ -135,9 +153,9 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
   - ✓ Man konnte Essen garen und besser verdauen. – Richtig: Gegartes Essen ist weicher und leichter zu verdauen.
   - ✓ Raubtiere hielten wohl mehr Abstand zur Gruppe. – Richtig: Wilde Tiere meiden meist das Feuer, das vermuten Forschende.
   - ✓ Die Gruppe konnte sich abends am Feuer treffen. – Richtig: Das Feuer gab Licht und Wärme.
-  - ✗ Die Gruppe musste dank Feuer nie mehr weiterziehen. – Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde.
+  - ✗ Dank Feuer konnte die Gruppe an einem Ort bleiben. – Falsch: Das Feuer ersetzte keine Nahrung. Gruppen zogen weiter, wenn sie knapp wurde.
 - Lösung: Man konnte Essen garen und besser verdauen.; Raubtiere hielten wohl mehr Abstand zur Gruppe.; Die Gruppe konnte sich abends am Feuer treffen.
-- Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Es machte nicht sesshaft.
+- Erklärung: Feuer wärmte, schützte, machte Essen besser und brachte die Gruppe zusammen. Trotzdem wurde die Gruppe nicht sesshaft, sie blieb also nicht für immer an einem Ort.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
 
 ### Aufgabe speere-verraten
@@ -146,10 +164,10 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Menschen jagten große Tiere mit Speeren. – Richtig: Speere und zerlegte Knochen am selben Ort zeigen das.
-  - ✗ Die Menschen hielten Pferde in Gehegen und aßen nur deren Milch. – Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
-  - ✗ Die Speere wurden nur für Rituale gemacht, gejagt wurde mit den Händen. – Die Schnittspuren an den Knochen sprechen für Jagd und Zerlegen, nicht für Rituale.
+  - ✗ Die Menschen hielten Pferde in ihren Gehegen. – Schnittspuren zeigen, dass die Tiere zerlegt wurden. Von Gehegen gibt es keine Spur.
+  - ✗ Die Menschen jagten allein, jeder für sich. – Der Fund zeigt nicht, dass jeder allein jagte. Große, schnelle Tiere jagt man eher gemeinsam.
 - Lösung: Die Menschen jagten große Tiere mit Speeren.
-- Erklärung: Man darf nur schließen, was der Fund zeigt: Jagd mit Speeren.
+- Erklärung: Du darfst nur schließen, was der Fund zeigt: Jagd mit Speeren.
 - Link: [../?via=tutor#speere-verraten](../?via=tutor#speere-verraten)
 
 ### Aufgabe urteil-belege
@@ -159,9 +177,9 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet. – Richtig: Das zeigt Planung bei Material und Form.
   - ✓ Feuerstellen sprechen dafür, dass Menschen sich dort trafen. – Richtig: Eine gemeinsame Feuerstelle spricht für Zusammenleben.
-  - ✗ Es gibt viele Funde von Pflügen und Vorratsspeichern der Gruppe. – Falsch: Pflüge und Speicher gehören zu Bauern, nicht zu Jägern und Sammlern.
+  - ✗ Große Vorratsspeicher zeigen, dass die Gruppe für den Winter plante. – Falsch: Solche Speicher gehören zu Bauern, nicht zu Jägern und Sammlern.
 - Lösung: Die Schöninger Speere wurden mit Sorgfalt aus Holz gearbeitet.; Feuerstellen sprechen dafür, dass Menschen sich dort trafen.
-- Erklärung: Belege stammen aus Funden der Altsteinzeit, nicht aus der Zeit der Bauern.
+- Erklärung: Als Beleg taugen nur Funde aus der Altsteinzeit, nicht Dinge aus der Zeit der Bauern.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-art
@@ -171,7 +189,7 @@ Die Leitfrage war: **Wie lebten Menschen, bevor es Dörfer und Felder gab?** Pr�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge. – Richtig: Das fasst Nahrung, Wohnen, Werkzeuge und Zusammenleben zusammen.
   - ✗ Sie lebten in festen Dörfern, bauten Getreide an und hielten Tiere für Milch und Wolle. – Das war erst später so, in der Jungsteinzeit.
-  - ✗ Sie lebten meist allein, weil Gruppen sich gegenseitig die Nahrung weggegessen hätten. – Die Funde zeigen Gruppen, die gemeinsam jagten und teilten.
+  - ✗ Sie wohnten in Höhlen, blieben immer dort und jagten die Tiere in der nahen Umgebung. – Es gab auch Zelte und Hütten. Wurde die Nahrung knapp, zog die Gruppe weiter.
 - Lösung: Sie zogen als Jäger und Sammler in kleinen Gruppen umher und nutzten Feuer und Werkzeuge.
-- Erklärung: Jäger und Sammler lebten beweglich in kleinen Gruppen. Im nächsten Kapitel siehst du, was sich mit den Dörfern ändert.
+- Erklärung: Jäger und Sammler lebten in kleinen Gruppen und zogen weiter, wenn die Nahrung knapp wurde. Im nächsten Kapitel siehst du, was sich mit den Dörfern ändert.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

@@ -39,48 +39,64 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Fire and tools”
 
-You find out how fire and tools changed the life of hunters and gatherers, and you answer the key question.
+You find out how fire, tools and weapons changed the life of hunters and gatherers. Then you answer the key question.
 
 ### How do you get fire?
 
 **Key question: How did people live before there were villages and fields?**
 
-After this page you can explain how fire, tools and weapons changed the lives of people in the Stone Age. Ira wants to know: how do you make fire when there are no matches?
+After this page you can explain how fire, tools and weapons changed the lives of people in the Stone Age.
+
+Ira is cold and asks: how do you make fire when there are no matches?
+
+When did the people on this page live? The timeline shows it. ≈ means: the timeline is heavily shortened here.
 
 Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Fire and tools lie in the Old Stone Age. Marked: about 300,000 years ago the Schöningen spears.
 
 ### Making fire in four steps
 
-The pictures show how researchers imagine making fire. They rely on finds of fireplaces, on pyrite and tinder fungus (for example with Ötzi) and on experiments today. People used fire long before these techniques. The drawings are accounts from today.
+How may people have made fire? Four pictures show how researchers imagine it.
 
-Picture: Drawing: dry grass, a heap of tinder and a fungus. Caption: **Step 1: Prepare tinder.** Dry grass, bark and a tinder fungus are rubbed fine. They catch fire easily. (Account, drawn today.)
+The researchers rely on old fireplaces and on their own experiments. They also use finds of pyrite (a mineral) and tinder fungus, for example with Ötzi, a dead man from the ice of the Alps. But Ötzi lived much later, in the time of the farmers. You will meet him in the next chapter.
 
-Picture: Drawing: two stones with sparks jumping onto the tinder. Caption: **Step 2: Strike sparks.** You strike flint against a piece of iron pyrite (a mineral). Sparks fly. Wood that is spun fast also gets hot. (Account, drawn today.)
+People used fire long before that. These pictures do not show how the first humans got fire. The drawings are from today and are not finds.
 
-Picture: Drawing: a person blowing on a glowing point in the tinder. Caption: **Step 3: Blow on the ember.** A spark falls into the tinder and glows. Blowing on it gently turns the ember into a small flame. (Account, drawn today.)
+Picture: Drawing: dry grass, a heap of tinder and a fungus. Caption: **Step 1: Prepare tinder.** Rub dry grass, bark and a tinder fungus fine. Then they catch fire easily. (Drawn today, not a find.)
 
-Picture: Drawing: a fire made of branches stacked up. Caption: **Step 4: Add branches.** Now you add thin and then thick branches. The fire burns and warms the group. (Account, drawn today.)
+Picture: Drawing: two stones with sparks jumping onto the tinder. Caption: **Step 2: Strike sparks.** Strike flint (a very hard stone) against a piece of pyrite. Sparks fly. (Drawn today, not a find.)
 
-Fire gave warmth and light. Researchers think it kept predators away. Cooked food was softer and easier to digest. The group sat together around the fire.
+Picture: Drawing: a person blowing on a glowing point in the tinder. Caption: **Step 3: Blow on the ember.** A spark falls into the tinder and glows. Blow on it gently so that the ember turns into a small flame. (Drawn today, not a find.)
+
+Picture: Drawing: a fire made of branches stacked up. Caption: **Step 4: Add branches.** Add thin branches first, then thick ones. This keeps the fire burning, and it warms the group. (Drawn today, not a find.)
+
+**Why was fire so important?** It gave warmth and light. That helped above all in cold times and on dark nights. Researchers think it also kept predators away.
+
+People could also cook their food. Cooked food is softer, so it was easier to digest. And the group sat together around the fire.
 
 - **Tinder**: Dry, easily burning material such as grass or a fungus in which a spark starts to glow.
 
 ### Tools and weapons
 
-The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
+How did people hunt back then? A find from Schöningen gives clues.
+
+You check it with the **source lens**. Remember: a **source** comes from the time itself, an **account** is made later. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later.
 
 Picture: Photo of several long thin wooden spears next to each other on a black ground, with scale and numbers I to VII and X. Below them some short pieces of wood. Caption: Original finds: wooden spears from Schöningen in Lower Saxony, about 300,000 years old, photographed with a scale.
 
 Source card: the Schöningen spears:
 - Question | Answer
 - **What?** | Wooden spears about two metres long, dug up near Schöningen in Lower Saxony. Horse bones with cut marks lay with them.
-- **Who?** | Early humans, probably ancestors of the Neanderthals. That was long before Homo sapiens came to Europe.
+- **Who?** | Early humans made them, probably early Neanderthals or their ancestors. That was long before Homo sapiens came to Europe.
 - **When?** | About 300,000 years ago.
-- **For whom?** | For the hunting group itself.
-- **Why?** | For hunting large animals.
-- **Unintentional or intentional?** | Remain, unintentional: objects from back then.
+- **For whom?** | The early humans made the spears for their own hunting group.
+- **Why?** | They wanted to hunt large animals with them and feed the group.
+- **Remain or tradition?** | Remain: left unintentionally.
 
-The spears suggest that people planned the hunt, worked wood and probably hunted together. With **weapons** and **tools** they got more food, hides and bones.
+**What do the spears tell us?** You do not make a spear in passing. So people planned their hunt and could work wood. They probably hunted together, because horses are large, fast animals.
+
+**Why the effort?** With **weapons** and **tools** people got more food. They also got hides and bones, which they could turn into new things.
+
+Which tool helped with which job? The table shows it.
 
 Tools of the Old Stone Age and what they were used for:
 - Tool | Material | Use
@@ -88,6 +104,8 @@ Tools of the Old Stone Age and what they were used for:
 - Spear | Wood, later with a stone point | Hunting
 - Needle | Bone | Sewing hides into clothes
 - Scraper | Stone | Cleaning hides
+
+Did people only make things they needed to survive? Look at this find.
 
 Picture: Photo of a thin pale bone flute on a dark cushion in a museum case. Caption: Original find: flute made from a griffon vulture bone from the cave Hohle Fels in the Swabian Jura, about 40,000 years old. Photo in the Museum of Prehistory in Blaubeuren.
 
@@ -105,7 +123,7 @@ Picture: Photo of a thin pale bone flute on a dark cushion in a museum case. Cap
 
 ### Back to the key question
 
-The key question was: **How did people live before there were villages and fields?** Check what you have learned.
+The key question was: **How did people live before there were villages and fields?** Now you check what you have learned.
 
 - Exercise `urteil-belege` (below)
 
@@ -116,15 +134,15 @@ The key question was: **How did people live before there were villages and field
 - Task: This is how you make fire. Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Prepare dry tinder, 2. Make sparks, 3. Blow gently on the ember, 4. Add thick branches
-- Explanation: Without tinder a spark starts nothing. Only once the flame burns can thick branches keep the fire going.
+- Explanation: A spark needs tinder, or it goes out. You add thick branches only once the flame burns, because they are hard to light.
 - Link: [../?via=tutor#feuer-schritte](../?via=tutor#feuer-schritte)
 
 ### Exercise werkzeug-problem
 
 - Task: Match each tool with the problem it solved.
 - Answer format: match each item on the left with one on the right
-- Solution: Spear – Hunting large animals from some distance; Bone needle – Making warm clothes from hides; Scraper – Removing bits of meat and hair from hides; Hand axe – Cutting up meat and working wood
-- Explanation: Each tool solved an everyday problem. Farmers' grinding stones for grain did not exist yet.
+- Solution: Spear – Hunting large animals; Bone needle – Making warm clothes from hides; Scraper – Removing bits of meat and hair from hides; Hand axe – Cutting up meat and working wood
+- Explanation: Each tool solved an everyday problem. Nobody had to grind grain yet, because there were no fields.
 - Link: [../?via=tutor#werkzeug-problem](../?via=tutor#werkzeug-problem)
 
 ### Exercise feuer-wirkung
@@ -135,9 +153,9 @@ The key question was: **How did people live before there were villages and field
   - ✓ People could cook food and digest it better. – Right: cooked food is softer and easier to digest.
   - ✓ Predators probably kept more distance from the group. – Right: wild animals mostly avoid fire; researchers think so.
   - ✓ The group could meet at the fire in the evening. – Right: the fire gave light and warmth.
-  - ✗ Thanks to fire the group never had to move on again. – Wrong: fire did not replace food. Groups moved on when it became scarce.
+  - ✗ Thanks to fire the group could stay in one place. – Wrong: fire did not replace food. Groups moved on when it became scarce.
 - Solution: People could cook food and digest it better.; Predators probably kept more distance from the group.; The group could meet at the fire in the evening.
-- Explanation: Fire warmed, protected, improved food and brought the group together. It did not make people settle.
+- Explanation: Fire warmed, protected, improved food and brought the group together. Still, it did not make people settle, that is, stay in one place for good.
 - Link: [../?via=tutor#feuer-wirkung](../?via=tutor#feuer-wirkung)
 
 ### Exercise speere-verraten
@@ -146,8 +164,8 @@ The key question was: **How did people live before there were villages and field
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ People hunted large animals with spears. – Right: spears and butchered bones at the same place show this.
-  - ✗ People kept horses in pens and only ate their milk. – Cut marks show that the animals were butchered. There is no trace of pens.
-  - ✗ The spears were only made for rituals; hunting was done by hand. – The cut marks on the bones speak for hunting and butchering, not for rituals.
+  - ✗ People kept horses in their pens. – Cut marks show that the animals were butchered. There is no trace of pens.
+  - ✗ People hunted alone, each for themselves. – The find does not show that each person hunted alone. Large, fast animals are more likely hunted together.
 - Solution: People hunted large animals with spears.
 - Explanation: You may only conclude what the find shows: hunting with spears.
 - Link: [../?via=tutor#speere-verraten](../?via=tutor#speere-verraten)
@@ -159,9 +177,9 @@ The key question was: **How did people live before there were villages and field
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The Schöningen spears were carefully made of wood. – Right: this shows planning in material and shape.
   - ✓ Fireplaces speak for people meeting there. – Right: a shared fireplace points to living together.
-  - ✗ There are many finds of ploughs and storehouses of the group. – Wrong: ploughs and storehouses belong to farmers, not to hunters and gatherers.
+  - ✗ Large storehouses show that the group planned for winter. – Wrong: such storehouses belong to farmers, not to hunters and gatherers.
 - Solution: The Schöningen spears were carefully made of wood.; Fireplaces speak for people meeting there.
-- Explanation: Evidence comes from finds of the Old Stone Age, not from the time of the farmers.
+- Explanation: Only finds from the Old Stone Age count as evidence, not things from the time of the farmers.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-art
@@ -171,7 +189,7 @@ The key question was: **How did people live before there were villages and field
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ They roamed in small groups as hunters and gatherers and used fire and tools. – Right: this sums up food, housing, tools and living together.
   - ✗ They lived in permanent villages, grew grain and kept animals for milk and wool. – That was only later, in the New Stone Age.
-  - ✗ They mostly lived alone because groups would have eaten each other's food. – The finds show groups who hunted and shared together.
+  - ✗ They lived in caves, always stayed there and hunted the animals that lived close by. – There were also tents and huts. When food became scarce, the group moved on.
 - Solution: They roamed in small groups as hunters and gatherers and used fire and tools.
-- Explanation: Hunters and gatherers lived on the move in small groups. In the next chapter you see what changes with villages.
+- Explanation: Hunters and gatherers lived in small groups and moved on when food became scarce. In the next chapter you see what changes with villages.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

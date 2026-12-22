@@ -41,7 +41,7 @@ This page is a recap: it goes over something the child should already know, and 
 
 Can you do this already? **What is a revolution?** I can explain what a revolution is and tell causes, trigger and consequences of a revolution apart.
 
-In short: a **revolution** is a deep upheaval. There are causes, a trigger and consequences. A revolution does not have to be quick.
+In short: a **revolution** is a deep upheaval, in other words a great change. It has causes (reasons that have been at work for a while), a trigger (what sets it off) and consequences. A revolution does not have to be quick.
 
 Short test: What does the word revolution mean?
 - A deep upheaval ✓: Right: it is about a big change.

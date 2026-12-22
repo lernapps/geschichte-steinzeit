@@ -39,32 +39,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Menschwerdung und Ausbreitung“
 
-Du liest, wie sich die ersten Menschen in Afrika entwickelten und über die Erde zogen.
+Du liest, wie sich die ersten Menschen in Afrika entwickelten und dann über die Erde ausbreiteten.
 
 ### Woher kommen wir?
 
-**Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?** Dafür fragen wir zuerst: Woher kommen die Menschen, und wie kamen sie auf die ganze Erde?
+**Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?** Damit du sie beantworten kannst, fragst du zuerst: Woher kommen die Menschen, und wie kamen sie auf die ganze Erde?
 
-Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und sich ausbreiteten. Die Seite davor zeigt, wie man aus Funden auf das Leben schließt. Hier schaust du auf die Menschen selbst.
+Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und dann ausbreiteten.
+
+Wann geschah das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
 
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Menschwerdung füllt fast die ganze Urgeschichte. Eingetragen: vor etwa 300 000 Jahren entsteht der Homo sapiens.
 
-Eine **Quelle** stammt aus der Zeit, über die wir etwas wissen wollen. Eine **Darstellung** entsteht später und beruht auf Quellen. Bei jeder Quelle stellst du die Fragen der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum? Die Antworten stehen auf einem Kärtchen.
+Woher wissen wir das? Aus Quellen. Eine **Quelle** stammt aus der Zeit, über die wir etwas wissen wollen. Eine **Darstellung** entsteht später und beruht auf Quellen.
 
-- **Quellenlupe**: Die Fragen, die du an jede Quelle stellst, und das Kärtchen mit den Antworten.
+Jede Quelle prüfst du mit denselben Fragen: Was? Wer? Wann? Für wen? Warum? Das ist die **Quellenlupe**. Die Antworten schreibst du auf ein Kärtchen.
+
+Die letzte Frage lautet: Überrest oder Tradition? Ein **Überrest** blieb unabsichtlich übrig. Eine **Tradition** wurde mit Absicht für später weitergegeben.
+
+- **Quellenlupe**: Die Fragen, die du an jede Quelle stellst. Die Antworten stehen auf einem Kärtchen.
+
+Was können uns die Knochen aus Afrika verraten, und was nicht? Das Kärtchen gibt die Antwort.
 
 Quellenkärtchen: Knochenfunde aus Afrika:
 - Frage | Antwort
-- **Was?** | Schädel und andere Knochen früher Menschen, Sachfunde.
-- **Wer?** | Unbekannte frühe Menschen; Forschende haben sie später ausgegraben.
-- **Wann?** | Die ältesten Knochen sind viele hunderttausend Jahre alt, einige mehr als zwei Millionen.
-- **Für wen?** | Für niemanden: Es sind Überreste, keine Botschaften.
-- **Warum?** | Sie sind übrig geblieben; sie sagen nichts über ihren Zweck.
-- **Überrest oder Tradition?** | Überrest, unabsichtlich hinterlassen.
+- **Was?** | Schädel und andere Knochen früher Menschen.
+- **Wer?** | Die Knochen stammen von unbekannten frühen Menschen. Forschende haben sie viel später ausgegraben.
+- **Wann?** | Die Knochen sind viele hunderttausend Jahre alt, einige sogar mehr als zwei Millionen.
+- **Für wen?** | Für niemanden: Diese Knochen hat niemand gemacht. Sie sind keine Botschaft.
+- **Warum?** | Sie haben keinen Zweck, denn niemand hat sie gemacht oder mit Absicht hinterlassen.
+- **Überrest oder Tradition?** | Überrest: unabsichtlich übrig geblieben.
 
 ### Eine lange Entwicklung in Afrika
 
-Die ältesten Knochen früher Menschen stammen aus **Afrika**. Dort entwickelten sich über Millionen Jahre verschiedene Menschenformen. Wichtig: Der heutige Mensch stammt nicht vom heutigen Affen ab. Menschen und Affen haben **gemeinsame Vorfahren**. Menschenformen sind Zweige eines Busches, keine Leiter: Einige lebten zur selben Zeit. Der Neandertaler ist nicht unser Vorfahr, sondern ein Verwandter. Er und der Homo sapiens begegneten sich.
+**Der Anfang liegt in Afrika.** Dort fand man die ältesten Knochen früher Menschen. Deshalb wissen wir: In Afrika entwickelten sich über Millionen Jahre verschiedene Menschenformen.
+
+**Menschen und Affen sind verwandt.** Der heutige Mensch stammt aber nicht vom heutigen Affen ab. Beide haben **gemeinsame Vorfahren**.
+
+**Ein Busch, keine Leiter.** Die Menschenformen folgten nicht einfach eine auf die andere. Sie gleichen Zweigen eines Busches, weil manche zur selben Zeit lebten. So ist der Neandertaler nicht unser Vorfahr, sondern ein Verwandter. Er und der Homo sapiens begegneten sich.
+
+Welche Menschenform lebte wann und wo? Das zeigt die Tabelle.
 
 Menschenformen, ungefähr in der Reihenfolge ihres Auftretens:
 - Menschenform | Zeit, Ort, Besonderheit
@@ -78,9 +92,15 @@ Menschenformen, ungefähr in der Reihenfolge ihres Auftretens:
 
 ### Der Weg über die Erde
 
-Die Karte zeigt die Wege schematisch. Sie ist eine **Darstellung**, kein Fund: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Die gestrichelten Pfeile zeigen die Richtung. Die Zahlen nummerieren Orte, nicht die zeitliche Reihenfolge. Der Pfeil nach Amerika führt über Asien und die Beringstraße. Die Jahre sind grobe Schätzungen und ändern sich mit neuen Funden.
+**Der Weg über die Erde.** Von Afrika aus zogen Menschen in andere Erdteile. Welche Wege nahm der Homo sapiens? Das zeigt die Karte mit gestrichelten Pfeilen.
 
-Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika. Bildunterschrift: Darstellung: Wege des Homo sapiens aus Afrika, vereinfacht gezeichnet. Beschriftungen: 1 Afrika: Hier entsteht der Homo sapiens vor etwa 300 000 Jahren., 2 Europa: dauerhaft besiedelt seit etwa 45 000 Jahren., 3 Asien: Der Homo sapiens kam dort früher an als in Europa. Auch andere Menschenformen lebten schon dort., 4 Australien: erreicht vor mehr als 50 000 Jahren., 5 Amerika (Nord und Süd): erreicht vor mehr als 15 000 Jahren.
+Niemand hat diese Wege damals aufgezeichnet. Deshalb ist die Karte kein Fund, sondern eine **Darstellung**: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Sie zeigt nur die Richtungen.
+
+Die Zahlen benennen Orte. Sie sagen nicht, welcher Ort zuerst erreicht wurde. Nach Amerika führt der Pfeil über Asien und die Beringstraße, eine Meerenge zwischen Asien und Amerika.
+
+Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern.
+
+Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika. Bildunterschrift: Die Wege des Homo sapiens aus Afrika, vereinfacht. Der Pfeil verlässt die Karte rechts und kommt links wieder herein, denn die Erde ist rund. Dort liegt die Beringstraße. (Heute gezeichnet, kein Fund.) Beschriftungen: 1 Afrika: Hier entsteht der Homo sapiens vor etwa 300 000 Jahren., 2 Europa: dauerhaft besiedelt seit etwa 45 000 Jahren., 3 Asien: Der Homo sapiens kam dort früher an als in Europa. Auch andere Menschenformen lebten schon dort., 4 Australien: erreicht vor mehr als 50 000 Jahren., 5 Amerika (Nord und Süd): erreicht vor mehr als 15 000 Jahren.
 
 ### Übung
 
@@ -99,7 +119,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Aufgabe: Diese Menschenformen traten nacheinander auf. Bringe sie in die Reihenfolge, in der sie zuerst erschienen.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Australopithecus, 2. Homo habilis, 3. Homo erectus, 4. Homo sapiens
-- Erklärung: Erst der aufrechte Australopithecus, dann der Werkzeugmacher Homo habilis, dann Homo erectus, zuletzt wir, der Homo sapiens (vor etwa 300 000 Jahren).
+- Erklärung: Zuerst erschien Australopithecus, der aufrecht ging. Dann kam Homo habilis, der wohl Werkzeuge machte, dann Homo erectus. Zuletzt erschien der Homo sapiens, also wir (vor etwa 300 000 Jahren).
 - Link: [../?via=tutor#menschenformen-reihe](../?via=tutor#menschenformen-reihe)
 
 ### Aufgabe schaedel-aehnlich
@@ -109,10 +129,10 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten. – Richtig: Ähnlichkeit zeigt Verwandtschaft über gemeinsame Vorfahren.
   - ✗ Der Mensch hat sich aus dem heutigen Schimpansen entwickelt. – Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
-  - ✗ Der Schädel gehört einem Schimpansen und nicht einem Menschen. – Ähnliche Merkmale heißen nicht, dass es dieselbe Art ist.
-  - ✗ Die Ähnlichkeit ist Zufall und sagt nichts über Verwandtschaft. – Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
+  - ✗ Der Schädel stammt in Wahrheit von einem Schimpansen. – Ähnliche Merkmale heißen nicht, dass der Schädel von einem Schimpansen stammt.
+  - ✗ Die Ähnlichkeit ist Zufall, verwandt sind die beiden nicht. – Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
 - Lösung: Beide haben gemeinsame Vorfahren, die vor vielen Millionen Jahren lebten.
-- Erklärung: Menschen und Schimpansen sind Verwandte mit gemeinsamen Vorfahren, keiner stammt vom anderen ab.
+- Erklärung: Menschen und Schimpansen sind verwandt, weil sie gemeinsame Vorfahren haben. Keiner stammt vom anderen ab.
 - Link: [../?via=tutor#schaedel-aehnlich](../?via=tutor#schaedel-aehnlich)
 
 ### Aufgabe karte-aussage
@@ -120,12 +140,12 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Aufgabe: Auf der Karte der Wege gehen gestrichelte Pfeile von Afrika aus, und fünf Orte tragen Zahlen. Welche Aussage über die Karte stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen nummerieren nur Orte. – Richtig: Die Reihenfolge der Zahlen sagt nichts über die Zeit.
+  - ✓ Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen benennen Orte. – Richtig: Die Reihenfolge der Zahlen sagt nichts über die Zeit.
   - ✗ Die Zahlen zeigen, in welcher Reihenfolge der Mensch die Orte erreichte. – Asien wurde früher erreicht als Europa, obwohl Europa die kleinere Zahl hat.
   - ✗ Die Pfeile zeigen die genauen Wege einzelner Menschen, die man fand. – Die Pfeile sind eine Deutung aus vielen Funden und zeigen keine genauen Wege.
-  - ✗ Die Karte beweist, dass alle Gruppen in einem einzigen Zug wanderten. – Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
-- Lösung: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen nummerieren nur Orte.
-- Erklärung: Die Karte ist eine vereinfachte Darstellung: Richtungen, nicht genaue Wege oder Zeiten.
+  - ✗ Die Karte zeigt, dass die Menschen in einem einzigen Zug wanderten. – Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
+- Lösung: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen benennen Orte.
+- Erklärung: Die Karte ist vereinfacht: Sie zeigt Richtungen, nicht genaue Wege oder Zeiten.
 - Link: [../?via=tutor#karte-aussage](../?via=tutor#karte-aussage)
 
 ### Aufgabe lange-in-afrika
@@ -133,7 +153,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
 - Aufgabe: Der Homo sapiens entstand vor etwa 300 000 Jahren in Afrika. Dauerhaft besiedelte er Europa erst seit etwa 45 000 Jahren. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 255 000 Jahre
-- Erklärung: 300 000 minus 45 000 ergibt 255 000 Jahre. Einzelne Gruppen verließen Afrika schon früher, aber dauerhaft in Europa blieben sie spät.
+- Erklärung: 300 000 minus 45 000 ergibt 255 000 Jahre. Manche Gruppen verließen Afrika zwar schon früher. Dauerhaft blieb die Menschenform Homo sapiens aber erst spät in Europa.
 - Typische Fehler und was die App sagt:
   - 345000: Du hast addiert. Gesucht ist der Unterschied zwischen den beiden Zeitpunkten.
 - Link: [../?via=tutor#lange-in-afrika](../?via=tutor#lange-in-afrika)
@@ -146,7 +166,7 @@ Bild: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfe
   - ✓ Forschende haben sie heute aus Funden erschlossen und gezeichnet. – Richtig: Eine Darstellung entsteht später und beruht auf Quellen.
   - ✗ Weil sie auf Funden beruht, ist sie selbst ein Fund aus der Steinzeit. – Beruhen auf Quellen macht etwas nicht selbst zur Quelle.
   - ✗ Weil sie Jahreszahlen nennt, die damals schon aufgeschrieben wurden. – In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
-  - ✗ Weil Karten nie Quellen sein können, egal wann sie entstehen. – Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
+  - ✗ Weil eine Karte keine Quelle sein kann, auch eine sehr alte nicht. – Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
 - Lösung: Forschende haben sie heute aus Funden erschlossen und gezeichnet.
-- Erklärung: Eine Quelle stammt aus der Zeit selbst, eine Darstellung entsteht später.
+- Erklärung: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht erst später.
 - Link: [../?via=tutor#karte-darstellung](../?via=tutor#karte-darstellung)

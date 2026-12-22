@@ -39,10 +39,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/geschichte/c/archaeologie/, https://lernapps.net/apps/map/geschichte/c/epochen/
 
-Can you do this already? **Archaeology:** I can explain how archaeologists dig up, date and interpret finds. **Periods of history:** I can put the periods prehistory, ancient times, Middle Ages and modern times in the right order and date them roughly.
+Can you do this already?
 
-In short: **prehistory** is the time before writing. We only know it from finds. After it come ancient times, the Middle Ages and modern times.
+**Archaeology:** I can explain how archaeologists dig up finds, work out their age and interpret them.
+
+**Periods of history (long stretches of time):** I can order prehistory, ancient times, the Middle Ages and modern times and say roughly when they were.
+
+In short: **prehistory** is the time before writing. Because nobody wrote anything down, we only know it from finds. After it come ancient times, the Middle Ages and modern times.
 
 Short test: How do we know anything about prehistory?
-- From finds such as tools and bones ✓: Right: there is no writing, so researchers interpret finds.
+- From finds such as tools and bones ✓: Right: nobody wrote anything down back then. So researchers interpret finds.
 - From books written by people back then: Wrong: there was no writing yet.
+- From drawings by people of today: Wrong: such drawings are themselves based on finds.

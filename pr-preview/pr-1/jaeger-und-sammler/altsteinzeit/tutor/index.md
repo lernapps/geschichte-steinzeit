@@ -41,38 +41,44 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du befragst einen Faustkeil und beschreibst, wie Jäger und Sammler lebten.
 
-### Ein Fund wird befragt
+### Du befragst einen Fund
 
 **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?**
 
 Nach dieser Seite kannst du beschreiben, wie Menschen in der **Altsteinzeit** lebten. Die Altsteinzeit ist der älteste und längste Teil der Steinzeit. Sie dauerte mehr als zwei Millionen Jahre.
 
+Wann war das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+
 Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Altsteinzeit nimmt fast die ganze Urgeschichte ein: von vor 2,6 Millionen Jahren bis 10 000 v. Chr. Eingetragen: vor etwa 300 000 Jahren die Schöninger Speere, um 9700 v. Chr. das Ende der letzten Eiszeit.
 
-Ira findet auf einem Ausflug einen Stein. Eine Archäologin sagt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie. Ira darf ihn mit der **Quellenlupe** „befragen“: Sie notiert Was? Wer? Wann? Für wen? Warum?
+Ira findet auf einem Ausflug einen Stein. Eine Archäologin erklärt: Das ist ein **Faustkeil**. Archäologinnen und Archäologen graben alte Dinge aus und deuten sie, weil sie wissen wollen, wie Menschen früher lebten.
+
+Ira will das auch wissen. Deshalb „befragt“ Ira den Stein mit der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum?
 
 *Ira ist erfunden. Der Faustkeil ist ein Beispiel für viele echte Funde.*
 
+Wie sehen echte Faustkeile aus? Das Foto zeigt zwei.
+
 Bild: Foto von zwei Faustkeilen aus Feuerstein in einer Museumsvitrine. Beide sind tropfenförmig und haben viele abgeschlagene Kanten. Bildunterschrift: Original-Fundstücke: Zwei Faustkeile aus Feuerstein, in den Abruzzen in Italien gefunden, heute im Museum von Chieti. Sie sind sehr alt, mehr als 300 000 Jahre.
 
-Das **Quellenkärtchen** hält die Antworten der Quellenlupe fest. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht weitererzählt.
+Was wissen wir über die beiden Faustkeile? Das **Quellenkärtchen** sammelt die Antworten der Quellenlupe. Die letzte Zeile fragt: Blieb etwas unabsichtlich übrig (**Überrest**), oder wurde es mit Absicht für später weitergegeben (**Tradition**)?
 
 Quellenkärtchen: Der Faustkeil:
 - Frage | Antwort
 - **Was?** | Zwei Faustkeile aus Feuerstein, in Italien gefunden und im Museum fotografiert.
-- **Wer?** | Unbekannte Menschen der Altsteinzeit haben ihn gemacht.
-- **Wann?** | Vor sehr langer Zeit, mehr als 300 000 Jahre.
-- **Für wen?** | Für die Gruppe selbst, sie nutzte ihn im Alltag.
-- **Warum?** | Wahrscheinlich zum Schneiden, Schaben und Hacken. Gebrauchsspuren zeigen das bei vielen Stücken.
-- **Überrest oder Tradition?** | Überrest, unabsichtlich: ein Gegenstand von damals, nicht später erzählt.
+- **Wer?** | Unbekannte Menschen der Altsteinzeit haben sie gemacht.
+- **Wann?** | Vor mehr als 300 000 Jahren.
+- **Für wen?** | Die Menschen machten sie für die eigene Gruppe, die sie im Alltag brauchte.
+- **Warum?** | Die Menschen machten sie wahrscheinlich, um zu schneiden, zu schaben und zu hacken. Darauf deuten Spuren der Benutzung an vielen Faustkeilen.
+- **Überrest oder Tradition?** | Überrest: unabsichtlich übrig geblieben.
 
 ### Was verrät der Faustkeil?
 
-Der Faustkeil sagt nicht, **wer** ihn gemacht hat, aber er verrät viel: Die Menschen konnten also Stein bearbeiten und planen, bevor sie schlugen.
+Der Faustkeil sagt nicht, **wer** ihn gemacht hat. Trotzdem verrät er viel. Seine Kanten sind scharf, und er liegt gut in der Hand. Also konnten die Menschen Stein bearbeiten. Und sie planten, bevor sie zuschlugen, weil so eine Form nicht zufällig entsteht.
 
-Aus vielen solchen Funden setzen Forschende ein Bild zusammen. Dieses Bild ist eine **Darstellung**: Sie stammt von Menschen von heute und kann sich ändern, wenn es neue Funde gibt.
+Forschende setzen aus vielen solchen Funden ein Bild zusammen. Dieses Bild ist eine **Darstellung**, denn Menschen von heute haben es gemacht. Neue Funde können es ändern.
 
-Auch Bilder sind Funde. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände.
+Nicht nur Werkzeuge erzählen von damals, auch Bilder. Menschen der späten Altsteinzeit malten Tiere an Höhlenwände. Was haben sie gemalt? Sieh dir das Foto an.
 
 Bild: Foto eines Höhlengewölbes mit gemalten Bisons in Rot, Braun und Schwarz auf hellem Fels. Bildunterschrift: Original-Fund: Deckengemälde mit Bisons in der Höhle von Altamira in Spanien. Die Malereien sind etwa 15 000 bis 20 000 Jahre alt. Foto von 1959.
 
@@ -82,13 +88,19 @@ Bild: Foto eines Höhlengewölbes mit gemalten Bisons in Rot, Braun und Schwarz 
 
 ### So lebten Jäger und Sammler
 
-In der Altsteinzeit gab es keine Felder und keine festen Dörfer. Die Menschen lebten als **Jäger und Sammler**: Sie jagten Tiere, fischten und sammelten Beeren, Nüsse und Wurzeln. Wenn die Nahrung an einem Ort knapp wurde, zogen sie mit der Gruppe weiter.
+**Nahrung.** In der Altsteinzeit gab es noch keine Felder. Deshalb lebten die Menschen als **Jäger und Sammler**: Sie jagten Tiere, fischten und sammelten Beeren, Nüsse und Wurzeln.
 
-Gewohnt haben sie in Zelten und Hütten aus Holz und Fell. Manchmal nutzten sie auch Höhlen.  Aufgaben teilte man nach Alter und Können. Berufe gab es noch nicht.
+**Weiterziehen.** Wurde die Nahrung an einem Ort knapp, zog die Gruppe weiter, um satt zu werden. Deshalb gab es keine festen Dörfer.
 
-Die Altsteinzeit hatte Kaltzeiten und Warmzeiten. In den Kaltzeiten, der **Eiszeit**, war es in Mitteleuropa sehr kalt. Gletscher bedeckten große Flächen. Tiere wie Mammut und Rentier lebten dort.
+**Wohnen.** Die Menschen wohnten in Zelten und Hütten aus Holz und Fell, manchmal auch in Höhlen. Spuren von Zelten und Hütten findet man auch im Freien. In Höhlen bleiben Funde besser erhalten.
 
-Bild: Zeichnung eines Lagerplatzes: zwei Zelte aus Fell, dazwischen ein Feuer. Drei Menschen sitzen und stehen in der Nähe. Bildunterschrift: Darstellung: So könnte ein Lager von Jägern und Sammlern ausgesehen haben. Das Bild ist heute gezeichnet.
+**Aufgaben.** Berufe gab es noch nicht. Wer was tat, hing vom Alter und vom Können ab.
+
+**Klima.** Sehr kalte und wärmere Zeiten wechselten sich ab. In einer **Eiszeit** war es in Mitteleuropa sehr kalt, und Gletscher (dicke Eismassen) bedeckten große Flächen. Dann lebten dort Tiere wie Mammut und Rentier.
+
+Wie könnte ein Lager ausgesehen haben? Die Zeichnung zeigt eine Möglichkeit.
+
+Bild: Zeichnung eines Lagerplatzes: zwei Zelte aus Fell, dazwischen ein Feuer. Drei Menschen sitzen und stehen in der Nähe. Bildunterschrift: So könnte ein Lager von Jägern und Sammlern ausgesehen haben. (Heute gezeichnet, kein Fund.)
 
 - **Jäger und Sammler**: Menschen, die von dem leben, was sie jagen, fischen und sammeln. Sie bauen nichts selbst an.
 
@@ -98,12 +110,12 @@ Bild: Zeichnung eines Lagerplatzes: zwei Zelte aus Fell, dazwischen ein Feuer. D
 
 ### Die Vergleichstabelle beginnt
 
-In dieser Tabelle sammelst du über beide Kapitel, wie sich das Leben veränderte. Heute füllst du die Spalte der Altsteinzeit.
+Wie veränderte sich das Leben von der Altsteinzeit zur Zeit der Bauern? Die Antworten sammelst du in einer Tabelle über beide Kapitel. Hier steht die Spalte der Altsteinzeit.
 
 Vergleichstabelle, Teil 1: Altsteinzeit:
 - Merkmal | Altsteinzeit
 - Nahrung | Jagen, Fischen, Sammeln
-- Wohnen | Zelte und Hütten, manchmal Höhlen; man zieht weiter
+- Wohnen | Zelte und Hütten, manchmal Höhlen. Die Gruppe zieht weiter, wenn die Nahrung knapp wird.
 - Werkzeuge | Faustkeil, Speer, Messer aus Stein, Holz und Knochen
 - Zusammenleben | Kleine Gruppen, Aufgaben nach Alter und Können
 
@@ -124,33 +136,33 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
 - Aufgabe: Welches dieser Dinge ist eine Darstellung und keine Quelle aus der Altsteinzeit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Faustkeil aus Feuerstein, ausgegraben in einer Kiesgrube – Das ist ein Fund von damals, also eine Quelle (ein Überrest).
+  - ✗ Ein Faustkeil, 2020 in einer Kiesgrube ausgegraben – Er wurde zwar 2020 ausgegraben, stammt aber von damals. Also ist er eine Quelle (ein Überrest).
   - ✓ Eine Zeichnung in einem Buch von 2020, die eine Jagdgruppe zeigt – Richtig: Sie entstand heute. Jemand hat sich vorgestellt, wie es aussah, gestützt auf Funde.
   - ✗ Die verkohlten Reste einer Feuerstelle aus einer Höhle – Das ist ein Überrest von damals, also eine Quelle.
   - ✗ Ein Knochen mit Schnittspuren aus einem Lagerplatz – Auch das ist ein Fund von damals, also eine Quelle.
 - Lösung: Eine Zeichnung in einem Buch von 2020, die eine Jagdgruppe zeigt
-- Erklärung: Quellen stammen aus der Zeit selbst. Darstellungen entstehen später und beruhen auf Quellen.
+- Erklärung: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht später und beruht auf Quellen.
 - Link: [../?via=tutor#darstellung-oder-quelle](../?via=tutor#darstellung-oder-quelle)
 
 ### Aufgabe fund-deuten
 
-- Aufgabe: Forschende finden an einem alten Lagerplatz eine Feuerstelle mit Asche, Knochen mit Schnittspuren und Steinschaber. Welche Deutung ist durch diese Funde am besten gestützt?
+- Aufgabe: Forschende finden an einem alten Lagerplatz eine Feuerstelle mit Asche, Knochen mit Schnittspuren und Schaber aus Stein (damit säubert man Felle). Welche Deutung ist durch diese Funde am besten gestützt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle. – Richtig: Schnittspuren und Schaber stützen das, die Feuerstelle zeigt den Aufenthalt.
-  - ✗ Eine Gruppe wohnte hier das ganze Jahr in einem festen Dorf. – Dafür fehlen Hinweise wie Pfostenlöcher von Häusern. Das wäre erst die Jungsteinzeit.
+  - ✗ Eine Gruppe wohnte hier das ganze Jahr in einem festen Dorf. – Dafür fehlen Hinweise wie Löcher von Hauspfosten. Das wäre erst die Jungsteinzeit.
   - ✗ Eine Gruppe baute hier Getreide an und hielt Tiere im Stall. – Nichts im Fund zeigt Felder oder Ställe. Die Knochen zeigen Zerlegen, nicht Halten.
   - ✗ Eine Gruppe lebte hier lange, weil die Feuerstelle so groß war. – Aus der Größe einer Feuerstelle kann man nicht auf die Dauer des Aufenthalts schließen.
 - Lösung: Eine Gruppe hielt sich hier auf, zerlegte Tiere und bearbeitete Felle.
-- Erklärung: Man darf nur schließen, was die Funde zeigen: Aufenthalt, Zerlegen von Tieren, Arbeit an Fellen.
+- Erklärung: Du darfst nur schließen, was die Funde zeigen: Menschen waren hier, zerlegten Tiere und bearbeiteten Felle.
 - Link: [../?via=tutor#fund-deuten](../?via=tutor#fund-deuten)
 
 ### Aufgabe irrtum-gegenbefund
 
 - Aufgabe: Ordne jeder Behauptung zu, was dagegen spricht.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Jäger und Sammler wohnten nur in Höhlen. – Es gibt Spuren von Zelten und Hütten im Freien. In Höhlen bleiben Funde nur besser erhalten.; Ein Faustkeil entstand zufällig beim Steineklopfen. – Die Form entsteht nur durch gezieltes Abschlagen. Man musste vorher planen.; Jäger und Sammler blieben immer am selben Ort. – Wurde die Nahrung knapp, zog die Gruppe weiter.
-- Erklärung: Aus Funden schließt man vorsichtig. Höhlen erhalten Funde gut, das heißt nicht, dass alle dort wohnten.
+- Lösung: Jäger und Sammler wohnten nur in Höhlen. – Spuren von Zelten und Hütten liegen auch im Freien.; Ein Faustkeil entstand zufällig beim Steineklopfen. – Seine Form verlangt gezielte Schläge und einen Plan.; Jäger und Sammler blieben immer am selben Ort. – Wurde die Nahrung knapp, zog die Gruppe weiter.
+- Erklärung: Aus Funden musst du vorsichtig schließen. In Höhlen bleiben Funde gut erhalten. Trotzdem wohnten nicht alle dort.
 - Link: [../?via=tutor#irrtum-gegenbefund](../?via=tutor#irrtum-gegenbefund)
 
 ### Aufgabe jahrtausende
@@ -158,7 +170,7 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
 - Aufgabe: Ein Fund ist 300 000 Jahre alt. Wie viele Jahrtausende sind das? (Ein Jahrtausend hat 1000 Jahre.)
 - Antwortformat: eine Zahl eintippen (Jahrtausende)
 - Lösung: 300 Jahrtausende
-- Erklärung: 300 000 geteilt durch 1000 ergibt 300. Die Altsteinzeit ist unvorstellbar lang.
+- Erklärung: 300 000 geteilt durch 1000 ergibt 300. So lange ist das her, und die Altsteinzeit begann noch viel früher.
 - Typische Fehler und was die App sagt:
   - 3000: Das sind Jahrhunderte. Ein Jahrtausend hat zehn Jahrhunderte.
   - 30: Du hast durch 10 000 geteilt. Ein Jahrtausend sind 1000 Jahre.
@@ -169,5 +181,5 @@ Vergleichstabelle, Teil 1: Altsteinzeit:
 - Aufgabe: So gehst du mit einem Fund um. Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Den Fund genau ansehen, 2. Die Fragen der Quellenlupe beantworten, 3. Daraus einen vorsichtigen Schluss ziehen, 4. Den Schluss mit weiteren Funden prüfen
-- Erklärung: Erst genau ansehen, dann die Quellenlupe, dann ein Schluss, der mit weiteren Funden geprüft wird.
+- Erklärung: Zuerst siehst du genau hin, dann nutzt du die Quellenlupe. Danach ziehst du einen Schluss und prüfst ihn mit weiteren Funden.
 - Link: [../?via=tutor#quellenlupe-schritte](../?via=tutor#quellenlupe-schritte)

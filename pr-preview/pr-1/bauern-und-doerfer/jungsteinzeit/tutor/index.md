@@ -39,38 +39,48 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Jungsteinzeit: Bauern und Dörfer“
 
-Du baust ein jungsteinzeitliches Dorf Schritt für Schritt auf und füllst die zweite Spalte der Vergleichstabelle.
+Du baust ein Dorf der Jungsteinzeit Schritt für Schritt auf. Dann vergleichst du es mit dem Leben in der Altsteinzeit.
 
 ### Ein Pfahlbau erzählt
 
 **Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
 
-Nach dieser Seite kannst du beschreiben, wie Menschen in der **Jungsteinzeit** als Bauern und Viehzüchter in Dörfern lebten. Die Jungsteinzeit kommt nach der Altsteinzeit und der Mittelsteinzeit. Die Mittelsteinzeit dauerte in Mitteleuropa etwa von 9600 bis 5500 v. Chr.: Jäger und Sammler in einem wärmeren Klima. Ein **Pfahlbau** ist eine Siedlung am Seeufer, von der Holzpfähle im Boden erhalten sind. Ob die Häuser über dem Wasser standen, ist unsicher. Tam ist ein erfundenes Kind aus einem solchen Dorf.
+Nach dieser Seite kannst du beschreiben, wie Menschen als Bauern in Dörfern lebten.
 
-Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Im Vorderen Orient gibt es um 3000 v. Chr. schon Schrift, in Mitteleuropa noch lange nicht. Eingetragen: um 5500 v. Chr. Ackerbau in Mitteleuropa, um 3300 v. Chr. Ötzi.
+Diese Zeit heißt **Jungsteinzeit**. Sie folgt auf die Altsteinzeit und die Mittelsteinzeit. In der Mittelsteinzeit war das Klima schon wärmer, aber die Menschen jagten und sammelten noch. In Mitteleuropa dauerte sie etwa von 9600 bis 5500 v. Chr.
 
-Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
+An manchen Seen stecken noch heute Holzpfähle im Boden. Sie stammen von **Pfahlbauten**, also von Siedlungen am Seeufer. Ob die Häuser über dem Wasser standen, ist unsicher. Manche Pfahlbauten sind aus der Jungsteinzeit, manche sind jünger.
+
+Stell dir Tam vor, ein erfundenes Kind aus einem solchen Dorf. Was Tam dort sieht, zeigen dir die vier Bilder.
+
+Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Jungsteinzeit liegt in der Urgeschichte. In Mitteleuropa dauerte sie von etwa 5500 v. Chr. bis 2200 v. Chr. Im Vorderen Orient gibt es um 3000 v. Chr. schon Schrift, in Mitteleuropa noch lange nicht. Eingetragen: um 5500 v. Chr. erste Bauern in Mitteleuropa, um 3300 v. Chr. Ötzi, der Mann aus dem Eis.
+
+Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+
+Woher wissen wir von den Pfahlbauten? Das **Quellenkärtchen** beantwortet das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
 
 Quellenkärtchen: Reste von Pfahlbauten:
 - Frage | Antwort
-- **Was?** | Holzpfähle im Boden von Seen und Mooren, dazu Tongefäße, Getreide und Stoffreste. Das Wasser hat sie erhalten.
+- **Was?** | Holzpfähle im Boden von Seen und Mooren, dazu Tongefäße, Getreide und Stoffreste. Sie blieben erhalten, weil sie im Wasser lagen.
 - **Wer?** | Bauern, die am Seeufer wohnten. Wir kennen sie nicht.
 - **Wann?** | Meist vor etwa 6000 bis 3000 Jahren, je nach Siedlung.
 - **Für wen?** | Für die Menschen im Dorf selbst.
-- **Warum?** | Zum Wohnen und Wirtschaften am Wasser.
-- **Überrest oder Tradition?** | Überrest, unabsichtlich: Dinge von damals.
+- **Warum?** | Die Menschen wollten am Wasser wohnen und arbeiten.
+- **Überrest oder Tradition?** | Überrest: Niemand hat diese Dinge für uns hinterlassen.
 
 ### Das Dorf entsteht in vier Schritten
 
-Die Menschen wurden **sesshaft**: Sie blieben an einem Ort. Die Bilder zeigen vier Teile eines Dorfes. Die Zeichnungen sind Darstellungen von heute, sie beruhen auf Funden von Pfosten, Gruben und Tongefäßen.
+Zuerst blieben manche Gruppen länger an einem Ort, weil dort viel wildes Getreide wuchs. Dann säten sie selbst Getreide. Sie mussten auf die Ernte warten und wurden **sesshaft**: Sie blieben dauerhaft.
 
-Bild: Zeichnung: Reihen junger Getreidepflanzen und eine Hacke aus Holz. Bildunterschrift: **Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald und lockern den Boden. Sie säen Getreide wie Einkorn und Emmer (alte Weizenarten) und ernten im Herbst. (Darstellung, heute gezeichnet.)
+Was gehörte zu einem Dorf? Das zeigen die vier Bilder. Sie sind **Darstellungen**: Sie wurden erst heute gemacht. Dafür nutzt man Quellen, hier Funde von Pfosten, Gruben und Tongefäßen.
 
-Bild: Zeichnung: Ein Zaun aus Holz mit drei Schafen. Bildunterschrift: **Schritt 2: Der Stall.** Sie halten Schafe, Ziegen, Rinder und Schweine. Die Tiere geben Fleisch, Milch, Wolle und Felle. (Darstellung, heute gezeichnet.)
+Bild: Zeichnung: Reihen junger Getreidepflanzen und eine Hacke aus Holz. Bildunterschrift: **Schritt 1: Das Feld.** Die Bauern roden ein Stück Wald: Sie entfernen die Bäume. Dann lockern sie den Boden und säen Getreide wie Einkorn und Emmer (alte Weizenarten). Im Herbst ernten sie. (Heute gezeichnet, kein Fund.)
 
-Bild: Zeichnung: Ein langes Haus mit Holzpfosten, Lehmwänden und einem breiten Dach. Bildunterschrift: **Schritt 3: Das Haus.** Sie bauen feste Häuser aus Holzpfosten, Flechtwerk und Lehm. Das Dach ist mit Stroh oder Schilf gedeckt. Ein Langhaus bot Platz für eine Familie und ihre Vorräte. (Darstellung, heute gezeichnet.)
+Bild: Zeichnung: Ein Zaun aus Holz mit drei Schafen. Bildunterschrift: **Schritt 2: Das Gehege.** Die Bauern halten Schafe, Ziegen, Rinder und Schweine. So bekommen sie Fleisch, Milch, Wolle und Felle. (Heute gezeichnet, kein Fund.)
 
-Bild: Zeichnung: Eine Grube im Boden mit zwei Tongefäßen, in einem liegt Getreide. Bildunterschrift: **Schritt 4: Die Vorratsgrube.** Die Ernte wird in Gruben und Tongefäßen aufbewahrt. So reicht das Essen durch den Winter. (Darstellung, heute gezeichnet.)
+Bild: Zeichnung: Ein langes Haus mit Holzpfosten, Lehmwänden und einem breiten Dach. Bildunterschrift: **Schritt 3: Das Haus.** Weil sie bleiben, bauen sie feste Häuser aus Holzpfosten, Lehm und Flechtwerk (geflochtenen Zweigen). Das Dach ist aus Stroh oder Schilf. Ein Langhaus bot Platz für eine Familie und ihre Vorräte. (Heute gezeichnet, kein Fund.)
+
+Bild: Zeichnung: Eine Grube im Boden mit zwei Tongefäßen, in einem liegt Getreide. Bildunterschrift: **Schritt 4: Die Vorratsgrube.** Im Winter wächst kein Getreide. Deshalb bewahren die Bauern die Ernte in Gruben und Tongefäßen auf. So reicht das Essen durch den Winter. (Heute gezeichnet, kein Fund.)
 
 - **sesshaft**: Menschen sind sesshaft, wenn sie dauerhaft an einem Ort wohnen.
 
@@ -80,12 +90,14 @@ Bild: Zeichnung: Eine Grube im Boden mit zwei Tongefäßen, in einem liegt Getre
 
 ### Die zweite Spalte der Vergleichstabelle
 
+Was änderte sich, als die Menschen sesshaft wurden? Die Tabelle stellt die Altsteinzeit neben die Jungsteinzeit.
+
 Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Merkmal | Altsteinzeit | Jungsteinzeit
 - Nahrung | Jagen, Fischen, Sammeln | Getreide anbauen, Tiere halten
-- Wohnen | Zelte und Hütten; man zieht weiter | feste Häuser im Dorf
-- Werkzeuge | Faustkeil, Speer, Schaber | geschliffene Beile, Hacken, Tongefäße
-- Zusammenleben | kleine Gruppen, alle helfen mit | Dorf mit Familien, stärkere Arbeitsteilung
+- Wohnen | Zelte und Hütten, manchmal Höhlen. Die Gruppe zieht weiter, wenn die Nahrung knapp wird. | Feste Häuser im Dorf. Die Menschen bleiben an einem Ort.
+- Werkzeuge | Faustkeil, Speer, Messer aus Stein, Holz und Knochen | Geschliffene Beile, Hacken, Tongefäße
+- Zusammenleben | Kleine Gruppen, Aufgaben nach Alter und Können | Dorf mit Familien, mehr Arbeitsteilung (nicht alle machen dasselbe)
 
 ### Übung
 
@@ -103,44 +115,44 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 
 ### Aufgabe von-ernte-zum-dorf
 
-- Aufgabe: Warum Menschen sesshaft bleiben konnten. Bringe die Folge in die richtige Reihenfolge.
+- Aufgabe: Wie wurden manche Gruppen sesshaft? Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Ernte ist gut und eingebracht, 2. Vorräte reichen durch den Winter, 3. Die Gruppe muss nicht mehr dem Wild folgen, 4. Feste Häuser lohnen sich
-- Erklärung: Erst Ernte, dann Vorrat, dann entfällt das Weiterziehen, und erst dann lohnt sich ein festes Haus.
+- Lösung: 1. An einer Stelle wächst viel wildes Getreide, 2. Eine Gruppe lagert dort länger als früher, 3. Die Menschen bringen selbst Körner in den Boden, 4. Sie warten auf die Ernte und ziehen nicht mehr weg
+- Erklärung: Zuerst blieben manche Gruppen länger, weil dort viel wuchs. Dann säten sie selbst. Weil sie auf die Ernte warten mussten, blieben sie dauerhaft.
 - Link: [../?via=tutor#von-ernte-zum-dorf](../?via=tutor#von-ernte-zum-dorf)
 
 ### Aufgabe dorf-vorteil
 
 - Aufgabe: Ordne jedem Teil des Dorfes zu, welchen Vorteil er den Bauern brachte.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Vorratsgrube – Das Korn reicht durch den Winter, man muss nicht weiterziehen.; Stall – Fleisch, Milch und Wolle ohne weite Jagd.; Feld – Jedes Jahr Ernte am selben Ort, wenn man säen und ernten kann.; Langhaus – Familie und Vorräte unter einem festen Dach, geschützt vor Wetter.
+- Lösung: Vorratsgrube – Auch wenn nichts wächst, gibt es zu essen.; Gehege – Milch und Wolle sind immer nah, ohne Jagd.; Feld – Was man gesät hat, wächst hier jedes Jahr neu.; Langhaus – Die Menschen sind vor Regen und Kälte geschützt.
 - Erklärung: Jeder Teil des Dorfes machte das Leben an einem Ort möglich.
 - Link: [../?via=tutor#dorf-vorteil](../?via=tutor#dorf-vorteil)
 
 ### Aufgabe siedlung-deuten
 
-- Aufgabe: Forschende finden in einer Siedlung Pfostenlöcher von Häusern, Getreidekörner, Knochen von Schafen und Rindern und Pfeilspitzen aus Feuerstein. Was schließen sie daraus? Wähle alle gestützten Deutungen.
+- Aufgabe: Forschende finden in einer Siedlung Löcher von Hauspfosten, Getreidekörner, Knochen von Schafen und Rindern und Pfeilspitzen aus Feuerstein. Was können sie daraus schließen? Wähle alle Schlüsse, die zu den Funden passen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Menschen wohnten längere Zeit an einem Ort. – Richtig: Pfostenlöcher von Häusern sprechen für feste Wohnplätze.
-  - ✓ Die Menschen hatten Getreide und Haustiere. – Richtig: Körner und Knochen von Schafen und Rindern zeigen das.
+  - ✓ Die Menschen wohnten längere Zeit an einem Ort. – Richtig: Feste Häuser baut man, wenn man länger bleibt.
+  - ✓ Die Menschen hatten Getreide und Haustiere. – Richtig: Die Körner und die Knochen von Schafen und Rindern zeigen das.
   - ✓ Die Menschen jagten daneben weiterhin. – Richtig: Pfeilspitzen zeigen, dass Jagd weiter eine Rolle spielte.
-  - ✗ Die Menschen aßen nur Getreide und kein Fleisch. – Falsch: Knochen von Tieren und Pfeilspitzen sprechen dagegen.
+  - ✗ Die Menschen hatten Getreide und mussten deshalb nicht mehr jagen. – Die Pfeilspitzen zeigen, dass die Menschen weiter jagten.
 - Lösung: Die Menschen wohnten längere Zeit an einem Ort.; Die Menschen hatten Getreide und Haustiere.; Die Menschen jagten daneben weiterhin.
-- Erklärung: Bauern der Jungsteinzeit mischten Ackerbau, Viehzucht und Jagd.
+- Erklärung: Die Bauern der Jungsteinzeit bauten Getreide an, hielten Tiere und jagten trotzdem weiter.
 - Link: [../?via=tutor#siedlung-deuten](../?via=tutor#siedlung-deuten)
 
 ### Aufgabe ausbreitung-bauern
 
-- Aufgabe: Ackerbau gibt es im Vorderen Orient um 9500 v. Chr., in Mitteleuropa um 5500 v. Chr. Dort wohnten davor Jäger und Sammler. Was folgt daraus?
+- Aufgabe: Im Vorderen Orient (östlich vom Mittelmeer) gibt es Ackerbau seit etwa 9500 v. Chr., in Mitteleuropa erst seit etwa 5500 v. Chr. Davor lebten in Mitteleuropa Jäger und Sammler. Was folgt daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten. – Richtig: Zwischen den beiden Gegenden liegen mehr als dreitausend Jahre.
+  - ✓ Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten. – Richtig: Zwischen dem Beginn in den beiden Gegenden liegen mehr als dreitausend Jahre.
   - ✗ Die Bauern verdrängten die Jäger in Mitteleuropa innerhalb weniger Jahre. – Der Wandel dauerte Jahrhunderte und lief je nach Ort verschieden ab.
-  - ✗ Der Ackerbau wurde in Mitteleuropa unabhängig und gleichzeitig erfunden. – Dann müssten beide Jahreszahlen gleich sein. Sie unterscheiden sich um Jahrtausende.
+  - ✗ Der Ackerbau wurde in Mitteleuropa unabhängig und gleichzeitig erfunden. – Dann müsste der Ackerbau in beiden Gegenden gleich alt sein. Dazwischen liegen aber Jahrtausende.
   - ✗ Die Jäger und Sammler starben aus, bevor Bauern kamen. – Dafür gibt es keinen Hinweis. Beide Lebensweisen bestanden oft nebeneinander.
 - Lösung: Der Wandel kam in verschiedenen Gegenden zu sehr verschiedenen Zeiten.
-- Erklärung: Sesshaftwerden geschah nicht überall gleichzeitig, sondern über Jahrtausende von Ort zu Ort.
+- Erklärung: Die Menschen wurden nicht überall gleichzeitig sesshaft. Das geschah nach und nach, über Jahrtausende.
 - Link: [../?via=tutor#ausbreitung-bauern](../?via=tutor#ausbreitung-bauern)
 
 ### Aufgabe dauer-jungsteinzeit
@@ -148,9 +160,9 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Aufgabe: Die Jungsteinzeit in Mitteleuropa dauerte von etwa 5500 v. Chr. bis etwa 2200 v. Chr. Wie viele Jahre waren das?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 3300 Jahre
-- Erklärung: 5500 minus 2200 ergibt 3300 Jahre. Auch die Jungsteinzeit dauerte sehr lang.
+- Erklärung: 5500 minus 2200 ergibt 3300 Jahre. Die Jungsteinzeit dauerte also sehr lange.
 - Typische Fehler und was die App sagt:
-  - 7700: Du hast addiert. Beide Jahre liegen vor Christi Geburt, rechne den Unterschied.
+  - 7700: Du hast addiert. Beide Jahre liegen vor Christi Geburt. Zieh deshalb die kleinere Zahl von der größeren ab.
 - Link: [../?via=tutor#dauer-jungsteinzeit](../?via=tutor#dauer-jungsteinzeit)
 
 ### Aufgabe pfahlbau-schluss
@@ -158,9 +170,9 @@ Vergleichstabelle, Teil 2: Altsteinzeit und Jungsteinzeit:
 - Aufgabe: In einem Seeboden findet man Holzpfähle, Tongefäße und Getreidekörner. Was schließt man am sichersten daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dort lebten Menschen, die Getreide hatten und Gefäße herstellten. – Richtig: Pfähle, Gefäße und Körner zeigen feste Wohnplätze mit Getreide.
-  - ✗ Dort lebten Jäger, die ständig weiterzogen und ihre Sachen liegen ließen. – Feste Pfähle und Gefäße sprechen für längeres Wohnen, nicht für ständiges Weiterziehen.
-  - ✗ Dort stand eine große Stadt mit Mauern, Schrift und einem König. – Für Mauern, Schrift und Könige gibt der Fund keinen Hinweis.
+  - ✓ Dort lebten Menschen, die Getreide hatten und Gefäße herstellten. – Richtig: Pfähle, Gefäße und Körner zeigen, dass dort Menschen mit Getreide wohnten.
+  - ✗ Dort lebten Jäger, die ständig weiterzogen und ihre Sachen liegen ließen. – Wer Pfähle in den Boden setzt, will länger bleiben. Das passt nicht zu ständigem Weiterziehen.
+  - ✗ Die Häuser dieser Menschen standen auf den Pfählen über dem Wasser. – Das ist unsicher. Die Pfähle allein zeigen nicht, wo der Boden des Hauses lag.
 - Lösung: Dort lebten Menschen, die Getreide hatten und Gefäße herstellten.
-- Erklärung: Man schließt nur, was der Fund zeigt: eine Siedlung mit Getreide und Gefäßen.
+- Erklärung: Schließe nur, was der Fund zeigt: eine Siedlung mit Getreide und Gefäßen.
 - Link: [../?via=tutor#pfahlbau-schluss](../?via=tutor#pfahlbau-schluss)

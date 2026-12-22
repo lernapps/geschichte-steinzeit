@@ -39,19 +39,25 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Neolithic Revolution”
 
-You compare the Old and New Stone Age and judge whether 'revolution' is the right word.
+You compare the Old Stone Age with the New Stone Age. Then you judge whether 'revolution' is the right word.
 
 ### A man from the ice
 
 **Key question: Was the change to village and field really a revolution?**
 
-After this page you can explain why the change to a settled life is called the **Neolithic Revolution**, and how it changed work, property and the environment. A **revolution** is a deep upheaval. Neolithic means "of the New Stone Age".
+After this page you can explain why this change is called the **Neolithic Revolution**. You can also explain how it changed work, property and the environment. Neolithic means "of the New Stone Age". A **revolution** is a deep upheaval, in other words a great change.
 
-Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC farming in central Europe.
+The first farmers lived in the Near East, east of the Mediterranean. Only thousands of years later were there farmers in central Europe too.
+
+Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC the first farmers in central Europe.
+
+The sign ≈ means: the timeline is strongly shortened here.
+
+When central Europe already had farmers, a man died in the Alps. We call him Ötzi.
 
 Picture: Photo of a small copper axe with a trapezoid blade in a museum case. A label plate is below it. Caption: Original find: Ötzi's copper axe, 3300 to 3100 BC, in the South Tyrol Museum of Archaeology in Bolzano.
 
-The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
+What does the find tell us about Ötzi? The **source card** checks this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later.
 
 Source card: Ötzi, the man from the ice:
 - Question | Answer
@@ -59,36 +65,48 @@ Source card: Ötzi, the man from the ice:
 - **Who?** | A man whose name we do not know. 'Ötzi' is a nickname.
 - **When?** | Around 3300 BC (more exactly 3350 to 3100 BC).
 - **For whom?** | For himself: it was his own equipment.
-- **Why?** | We do not know for sure why he was travelling. Researchers read the equipment as that for a journey in the mountains.
-- **Unintentional or intentional?** | Remain, left unintentionally.
+- **Why?** | We do not know for sure why he was travelling. Researchers think his equipment fits a journey in the mountains.
+- **Remain or tradition?** | Remain, left unintentionally.
 
-Ötzi ate grain and meat. He carried a bow, arrows and a copper axe. We do not know what he lived on.
+Ötzi ate grain and meat. This tells us what he ate. It does not tell us whether he farmed fields or kept animals himself.
 
 ### What changed through settling down
 
-**Causes:** After the last ice age it got warmer. Wild grains grew in plenty, and some groups stayed longer in one place. Researchers do not know for sure why exactly they began to sow.
+**Causes:** After the last ice age it got warmer, and wild grains grew in plenty. Because lots of wild grain grew there, some groups stayed longer in one place. Then they sowed themselves. Researchers do not know for sure why. No single trigger is known for this change.
 
-**Consequences:** Anyone who grows grain and keeps animals gets **stores**. So there was more property in land, livestock and stores, and some had more than others. Finds such as Talheim show violence. We do not know how often there was conflict.
+**Property:** Anyone who grows grain and keeps animals has **stores**. So there was now more property: land, livestock and stores. Some had more than others.
 
-Work was shared out more: over time there were potters, weavers and others with special skills. This is called **division of labour**.
+**Violence:** In the time of the farmers, too, people used violence against each other. Finds from Talheim show this. We do not know whether they fought over property.
 
-There were consequences for the **environment**: forest was cleared. After some years the soil gave less yield. Because many people lived close to animals, diseases spread more easily. Bones often show that farmers were ill more often. So the change did not bring only advantages.
+**Work:** Over time, not everyone did everything any more. Some became potters or weavers and were especially good at it. This is called **division of labour**.
+
+**Environment:** The farmers needed room for fields. So they cleared forest, which means they removed the trees. If they used a field for years, less grain grew there.
+
+**Health:** Many people lived close to animals. This helped diseases spread. Bones often show that farmers were ill more often. So the change did not bring only advantages.
+
+What was different in the New Stone Age from the Old Stone Age? The table sums up the consequences.
 
 Comparison table, part 3: consequences:
 - Feature | Old Stone Age | New Stone Age
 - Property | little, people carry everything | stores, fields, livestock
-- Work | everyone does everything | division of labour
-- Environment | little impact | clearing forest, using soil
+- Work | No trades; jobs by age and skill | division of labour
+- Environment | people change little | clearing forest, using fields
 
-- **Division of labour**: Different people take on different jobs.
+- **Division of labour**: Not everyone does everything. Different people take on different jobs.
 
-- **Neolithic Revolution**: The change from hunters and gatherers to farmers in villages. The archaeologist V. Gordon Childe coined the term in 1936.
+- **Neolithic Revolution**: The change from hunters and gatherers to farmers in villages. The archaeologist V. Gordon Childe created the term in 1936.
 
-- **Revolution**: A deep, sweeping upheaval. It does not have to be quick.
+- **Revolution**: A deep upheaval that changes many parts of life. It does not have to be quick.
 
 ### Revolution or not? You judge
 
-**Account (1936):** Childe called the change a 'revolution' because people now produced food themselves and population and society changed greatly. Today many also say 'Neolithic transition'. **Counter-argument:** The change took thousands of years. It did not happen overnight, and not everyone joined in. Both views stand side by side.
+Back to the key question: does the word 'revolution' fit?
+
+**For:** In 1936 the archaeologist Childe gave the change this name. People now produced food themselves. As a result, the way they lived together changed greatly.
+
+**Against:** The change took thousands of years and did not come everywhere at the same time. So many people today prefer 'Neolithic transition', meaning a gradual change.
+
+Weigh up both views.
 
 ### Practice
 
@@ -104,48 +122,49 @@ Comparison table, part 3: consequences:
 
 ### And today?
 
-Today too, bread, milk and meat come from fields and barns. We live in villages and cities and share the work. The questions of back then still exist: who owns the land? How much forest may give way to fields?
+What the first farmers began still matters today. Bread still comes from fields, milk and meat from animals that people keep. And we share out the work. So old questions are still with us: who owns the land? How much forest may give way to fields?
 
 ### Exercise ursache-folge
 
-- Task: A chain of consequences. Put them in the right order.
+- Task: How did one change lead to the next? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. People grow grain and keep animals, 2. There are stores, 3. Stores become property, 4. Conflict over property can arise
-- Explanation: Farming and herding create stores, stores become property, property leads to conflict.
+- Solution: 1. People sow grain and keep animals, 2. After the harvest there is more food than people need at once, 3. Families say: this belongs to us, 4. Some are richer than others
+- Explanation: People who grow crops and keep animals have stores. The stores belong to someone, so they become property. Some have more of it than others.
 - Link: [../?via=tutor#ursache-folge](../?via=tutor#ursache-folge)
 
 ### Exercise folgen-zuordnen
 
-- Task: Match each feature with what changed in the New Stone Age compared with the Old Stone Age.
+- Task: What was different in the New Stone Age from the Old Stone Age? Match each feature with the right change.
 - Answer format: match each item on the left with one on the right
-- Solution: Property – Stores, fields and livestock belong to a family.; Work – Some mainly make clay pots, others plough.; Environment – Forest is cleared, the soil gives less yield after years.
-- Explanation: Settling down changed property, work and environment at once.
+- Solution: Property – A family says: these cattle and this grain are ours.; Work – One person mainly shapes pots from clay, another weaves.; Environment – Where trees stood there are fields, and soon less grain grows there.
+- Explanation: Because people settled down, property, work and the environment changed.
 - Link: [../?via=tutor#folgen-zuordnen](../?via=tutor#folgen-zuordnen)
 
 ### Exercise revolution-dauer
 
-- Task: The Neolithic Revolution lasted more than a thousand years in central Europe. What follows for the word "revolution"?
+- Task: The Neolithic Revolution lasted thousands of years. What follows for the word "revolution"?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Here "revolution" means a deep change, not a quick one. – Right: what matters is how deep the change went, not how fast.
-  - ✗ The word is wrong because a revolution must always be quick. – That is a common mistake. A revolution does not have to be quick.
-  - ✗ It proves that nothing essential changed in this time. – Food, housing and work changed deeply.
-  - ✗ "Revolution" only means wars for power. – The word can also mean a deep change of economy and life.
-- Solution: Here "revolution" means a deep change, not a quick one.
-- Explanation: A revolution can be slow if the change is deep.
+  - ✓ It can fit, because even a slow change can go very deep. – Right: what matters is how deep the change went, not how fast.
+  - ✗ It does not fit, because a revolution has to happen in a short time. – Many people think so, but it is not true. A revolution does not have to be quick.
+  - ✗ It fits, because a change that takes a long time is a revolution. – Length alone does not make a revolution. The change has to go deep.
+  - ✗ It does not fit, because people back then did not know the word. – Things can also be named later. Childe did that in 1936.
+- Solution: It can fit, because even a slow change can go very deep.
+- Explanation: Even a slow change can be a revolution if it goes deep.
 - Link: [../?via=tutor#revolution-dauer](../?via=tutor#revolution-dauer)
 
 ### Exercise urteil-belege
 
-- Task: Which pieces of evidence speak for the word "revolution" fitting? Choose all.
+- Task: What speaks for the word "revolution"? Choose all that apply.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Food, housing and work changed deeply. – Right: a deep upheaval speaks for the word.
-  - ✓ More property and stronger division of labour arose. – Right: this changed living together.
-  - ✓ People now produced their food themselves. – Right: this was a basic difference from hunting and gathering.
-  - ✗ The change took millennia and did not go the same everywhere. – That is a counter-argument: it speaks rather against a sudden revolution.
-- Solution: Food, housing and work changed deeply.; More property and stronger division of labour arose.; People now produced their food themselves.
-- Explanation: The depth of the change speaks for "revolution", its long duration against it.
+  - ✓ People grew their food instead of gathering it. – Right: people now produced their food themselves.
+  - ✓ Instead of carrying tents along, people built houses that stayed put. – Right: housing changed deeply.
+  - ✓ Some families had more livestock and stores than others. – Right: this changed living together.
+  - ✗ People went on hunting animals, just like their ancestors. – This shows what stayed the same. It does not speak for an upheaval.
+  - ✗ A well-known archaeologist gave the change this name. – A name alone does not show that it fits.
+- Solution: People grew their food instead of gathering it.; Instead of carrying tents along, people built houses that stayed put.; Some families had more livestock and stores than others.
+- Explanation: The word fits because the change went deep. It fits less because the change took so long.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-art
@@ -153,9 +172,9 @@ Today too, bread, milk and meat come from fields and barns. We live in villages 
 - Task: Is "Neolithic Revolution" a suitable term? Which judgement is best justified?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Yes, as a word for a deep change, even if it took long. – Right: this judgement gives the reason and the limit.
-  - ✗ Yes, because everything changed within a few years, as in an overthrow. – That is not true: the change was slow, it took millennia.
-  - ✗ No, because only the place of living changed, not food and work. – On the contrary: food, housing and work changed greatly, not only the place.
-- Solution: Yes, as a word for a deep change, even if it took long.
-- Explanation: A good judgement says what speaks for the word and what against it.
+  - ✓ Yes, because food, housing and work became different, though slowly. – Right: this judgement gives a reason and a limit.
+  - ✗ Yes, because people quickly became farmers, though with effort. – That is not true: the change took thousands of years.
+  - ✗ No, because mainly the place of living became different, though for good. – Food and work changed greatly too, not mainly the place of living.
+- Solution: Yes, because food, housing and work became different, though slowly.
+- Explanation: A good judgement says what speaks for the word and what against it. Then it decides.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

@@ -39,19 +39,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Neolithische Revolution“
 
-Du vergleichst Alt- und Jungsteinzeit und urteilst, ob „Revolution“ das richtige Wort ist.
+Du vergleichst die Altsteinzeit mit der Jungsteinzeit. Dann urteilst du, ob „Revolution“ das richtige Wort ist.
 
 ### Ein Mann aus dem Eis
 
 **Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
 
-Nach dieser Seite kannst du erklären, warum man den Übergang zur Sesshaftigkeit **Neolithische Revolution** nennt, und wie er Arbeit, Besitz und Umwelt veränderte. Eine **Revolution** ist ein tiefer Umbruch. Neolithisch heißt „jungsteinzeitlich“.
+Nach dieser Seite kannst du erklären, warum man diesen Wechsel **Neolithische Revolution** nennt. Du erklärst auch, wie er Arbeit, Besitz und Umwelt veränderte. Neolithisch heißt „jungsteinzeitlich“. Eine **Revolution** ist ein tiefer Umbruch, also ein großer Wandel.
 
-Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. Ackerbau in Mitteleuropa.
+Die ersten Bauern lebten im Vorderen Orient, östlich vom Mittelmeer. Erst Jahrtausende später gab es auch in Mitteleuropa Bauern.
+
+Interaktiv: Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. die ersten Bauern in Mitteleuropa.
+
+Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+
+Als Mitteleuropa schon Bauern hatte, starb in den Alpen ein Mann. Wir nennen ihn Ötzi.
 
 Bild: Foto eines kleinen Kupferbeils mit trapezförmiger Klinge in einer Museumsvitrine. Darunter eine Beschriftungstafel. Bildunterschrift: Original-Fund: Das Kupferbeil von Ötzi, 3300 bis 3100 v. Chr., im Südtiroler Archäologiemuseum in Bozen.
 
-Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
+Was verrät uns der Fund über Ötzi? Das **Quellenkärtchen** prüft das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben.
 
 Quellenkärtchen: Ötzi, der Mann aus dem Eis:
 - Frage | Antwort
@@ -59,36 +65,48 @@ Quellenkärtchen: Ötzi, der Mann aus dem Eis:
 - **Wer?** | Ein Mann, dessen Namen wir nicht kennen. „Ötzi“ ist ein Spitzname.
 - **Wann?** | Um 3300 v. Chr. (genauer 3350 bis 3100 v. Chr.)
 - **Für wen?** | Für ihn selbst: Es war seine Ausrüstung.
-- **Warum?** | Warum er unterwegs war, wissen wir nicht sicher. Forschende deuten die Ausrüstung als die für einen Weg im Gebirge.
+- **Warum?** | Warum er unterwegs war, wissen wir nicht sicher. Forschende meinen: Seine Ausrüstung passt zu einem Weg im Gebirge.
 - **Überrest oder Tradition?** | Überrest, unabsichtlich hinterlassen.
 
-Ötzi aß Getreide und Fleisch. Er trug Bogen, Pfeile und ein Kupferbeil. Wovon er lebte, wissen wir nicht.
+Ötzi aß Getreide und Fleisch. Das verrät, was er aß. Ob er selbst Felder bestellte oder Tiere hielt, wissen wir dadurch nicht.
 
 ### Was sich durch das Sesshaftwerden änderte
 
-**Ursachen:** Nach der letzten Eiszeit wurde es wärmer. Wilde Getreidearten wuchsen reichlich, und manche Gruppen blieben länger an einem Ort. Warum genau sie begannen zu säen, wissen Forschende nicht sicher.
+**Ursachen:** Nach der letzten Eiszeit wurde es wärmer, und wilde Getreidearten wuchsen reichlich. Weil dort viel wildes Getreide wuchs, blieben manche Gruppen länger an einem Ort. Dann säten sie selbst. Warum sie das taten, wissen Forschende nicht sicher. Einen einzelnen Anlass kennt man bei diesem Wandel nicht.
 
-**Folgen:** Wer Getreide anbaut und Tiere hält, bekommt **Vorräte**. So gab es mehr Besitz an Land, Vieh und Vorräten, und manche hatten mehr als andere. Funde wie Talheim zeigen Gewalt. Wie oft es Streit gab, wissen wir nicht.
+**Besitz:** Wer Getreide anbaut und Tiere hält, hat **Vorräte**. Deshalb gab es nun mehr Besitz: Land, Vieh und Vorräte. Manche hatten mehr als andere.
 
-Arbeit wurde stärker verteilt: Mit der Zeit gab es Töpfer, Weber und andere mit besonderem Können. Man nennt das **Arbeitsteilung**.
+**Gewalt:** Auch in der Zeit der Bauern taten Menschen einander Gewalt an. Das zeigen Funde aus Talheim. Ob sie um Besitz stritten, wissen wir nicht.
 
-Für die **Umwelt** hatte es Folgen: Wald wurde gerodet. Der Boden gab nach Jahren weniger Ertrag. Weil viele Menschen eng mit Tieren lebten, verbreiteten sich Krankheiten leichter. Knochen zeigen oft: Bauern waren häufiger krank. Der Wandel brachte also nicht nur Vorteile.
+**Arbeit:** Mit der Zeit machte nicht mehr jeder alles. Manche wurden Töpfer oder Weber und konnten das besonders gut. Das heißt **Arbeitsteilung**.
+
+**Umwelt:** Die Bauern brauchten Platz für Felder. Deshalb rodeten sie Wald, sie entfernten also die Bäume. Nutzten sie ein Feld jahrelang, wuchs dort weniger Getreide.
+
+**Gesundheit:** Viele Menschen lebten eng mit Tieren zusammen. Dabei verbreiteten sich Krankheiten leichter. Knochen zeigen oft, dass Bauern häufiger krank waren. Der Wandel brachte also nicht nur Vorteile.
+
+Was war in der Jungsteinzeit anders als in der Altsteinzeit? Die Tabelle fasst die Folgen zusammen.
 
 Vergleichstabelle, Teil 3: Folgen:
 - Merkmal | Altsteinzeit | Jungsteinzeit
 - Besitz | wenig, man trägt alles mit | Vorräte, Felder, Vieh
-- Arbeit | alle machen alles | Arbeitsteilung
-- Umwelt | wenig Eingriff | Wald roden, Boden nutzen
+- Arbeit | Keine Berufe; Aufgaben nach Alter und Können | Arbeitsteilung
+- Umwelt | Menschen verändern wenig | Wald roden, Felder nutzen
 
-- **Arbeitsteilung**: Verschiedene Menschen übernehmen verschiedene Arbeiten.
+- **Arbeitsteilung**: Nicht alle machen alles. Verschiedene Menschen übernehmen verschiedene Arbeiten.
 
-- **Neolithische Revolution**: Der Wandel von Jägern und Sammlern zu Bauern in Dörfern. Den Begriff prägte 1936 der Archäologe V. Gordon Childe.
+- **Neolithische Revolution**: Der Wandel von Jägern und Sammlern zu Bauern in Dörfern. Der Archäologe V. Gordon Childe erfand den Begriff 1936.
 
-- **Revolution**: Ein tiefer, umfassender Umbruch. Er muss nicht schnell gehen.
+- **Revolution**: Ein tiefer Umbruch, der viele Teile des Lebens ändert. Er muss nicht schnell gehen.
 
 ### Revolution oder nicht? Du urteilst
 
-**Darstellung (1936):** Childe nannte den Wandel „Revolution“, weil die Menschen jetzt selbst Nahrung erzeugten und sich Bevölkerung und Gesellschaft stark veränderten. Heute sagen viele auch „neolithischer Übergang“. **Gegenargument:** Der Wandel dauerte Jahrtausende. Er ging nicht über Nacht, und nicht alle machten mit. Beide Sichten stehen nebeneinander.
+Zurück zur Leitfrage: Passt das Wort „Revolution“?
+
+**Dafür:** 1936 nannte der Archäologe Childe den Wandel so. Die Menschen erzeugten jetzt selbst Nahrung. Dabei veränderte sich ihr Zusammenleben stark.
+
+**Dagegen:** Der Wandel dauerte Jahrtausende und kam nicht überall zur selben Zeit. Deshalb sagen viele heute lieber „neolithischer Übergang“, also ein allmählicher Wechsel.
+
+Wäge beide Sichten ab.
 
 ### Übung
 
@@ -104,48 +122,49 @@ Vergleichstabelle, Teil 3: Folgen:
 
 ### Und heute?
 
-Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in Dörfern und Städten und teilen die Arbeit. Die Fragen von damals gibt es noch: Wem gehört das Land? Wie viel Wald darf für Felder weichen?
+Was die ersten Bauern begannen, wirkt bis heute. Brot kommt noch immer vom Feld, Milch und Fleisch von Tieren, die Menschen halten. Und wir teilen die Arbeit. Deshalb stellen sich alte Fragen noch immer: Wem gehört das Land? Wie viel Wald darf für Felder weichen?
 
 ### Aufgabe ursache-folge
 
-- Aufgabe: Eine Kette von Folgen. Bringe sie in die richtige Reihenfolge.
+- Aufgabe: Wie führte eine Veränderung zur nächsten? Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Menschen bauen Getreide an und halten Tiere, 2. Es gibt Vorräte, 3. Vorräte werden zu Besitz, 4. Streit um Besitz kann entstehen
-- Erklärung: Ackerbau und Viehzucht schaffen Vorräte, Vorräte werden Besitz, Besitz führt zu Streit.
+- Lösung: 1. Menschen säen Getreide und halten Tiere, 2. Nach der Ernte ist mehr Essen da, als man sofort braucht, 3. Familien sagen: Das gehört uns, 4. Einige sind reicher als andere
+- Erklärung: Wer anbaut und Tiere hält, hat Vorräte. Die Vorräte gehören jemandem und werden so zu Besitz. Manche haben davon mehr als andere.
 - Link: [../?via=tutor#ursache-folge](../?via=tutor#ursache-folge)
 
 ### Aufgabe folgen-zuordnen
 
-- Aufgabe: Ordne jedem Merkmal zu, was sich in der Jungsteinzeit gegenüber der Altsteinzeit änderte.
+- Aufgabe: Was war in der Jungsteinzeit anders als in der Altsteinzeit? Ordne jedem Merkmal die passende Änderung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Besitz – Vorräte, Felder und Vieh gehören einer Familie.; Arbeit – Manche stellen vor allem Tongefäße her, andere pflügen.; Umwelt – Wald wird gerodet, der Boden gibt nach Jahren weniger Ertrag.
-- Erklärung: Das Sesshaftwerden veränderte Besitz, Arbeit und Umwelt zugleich.
+- Lösung: Besitz – Eine Familie sagt: Diese Rinder und dieses Korn sind unsere.; Arbeit – Jemand formt vor allem Gefäße aus Ton, jemand anderes webt.; Umwelt – Wo Bäume standen, liegen Felder, und bald wächst dort weniger Getreide.
+- Erklärung: Weil die Menschen sesshaft wurden, änderten sich Besitz, Arbeit und Umwelt.
 - Link: [../?via=tutor#folgen-zuordnen](../?via=tutor#folgen-zuordnen)
 
 ### Aufgabe revolution-dauer
 
-- Aufgabe: Die Neolithische Revolution dauerte in Mitteleuropa über tausend Jahre. Was folgt daraus für das Wort „Revolution“?
+- Aufgabe: Die Neolithische Revolution dauerte Jahrtausende. Was folgt daraus für das Wort „Revolution“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Hier meint „Revolution“ einen tiefen Wandel, nicht einen schnellen. – Richtig: Wichtig ist, wie tief der Wandel ging, nicht wie schnell.
-  - ✗ Das Wort ist falsch, weil eine Revolution immer schnell sein muss. – Das ist ein verbreiteter Irrtum. Eine Revolution muss nicht schnell sein.
-  - ✗ Es beweist, dass sich in dieser Zeit nichts Wesentliches änderte. – Nahrung, Wohnen und Arbeit änderten sich tief.
-  - ✗ „Revolution“ bezeichnet nur Kriege um die Herrschaft. – Das Wort kann auch einen tiefen Wandel von Wirtschaft und Leben meinen.
-- Lösung: Hier meint „Revolution“ einen tiefen Wandel, nicht einen schnellen.
-- Erklärung: Eine Revolution kann langsam sein, wenn der Wandel tief ist.
+  - ✓ Es kann passen, weil auch ein langsamer Wandel sehr tief gehen kann. – Richtig: Entscheidend ist, wie tief der Wandel ging, nicht wie schnell.
+  - ✗ Es passt nicht, weil eine Revolution in kurzer Zeit geschehen muss. – Das denken viele, aber es stimmt nicht. Eine Revolution muss nicht schnell sein.
+  - ✗ Es passt, weil ein Wandel, der lange dauert, eine Revolution ist. – Die Dauer allein macht keine Revolution. Der Wandel muss tief gehen.
+  - ✗ Es passt nicht, weil die Menschen damals das Wort nicht kannten. – Man kann etwas auch später benennen. Childe tat das 1936.
+- Lösung: Es kann passen, weil auch ein langsamer Wandel sehr tief gehen kann.
+- Erklärung: Auch ein langsamer Wandel kann eine Revolution sein, wenn er tief geht.
 - Link: [../?via=tutor#revolution-dauer](../?via=tutor#revolution-dauer)
 
 ### Aufgabe urteil-belege
 
-- Aufgabe: Welche Belege sprechen dafür, dass das Wort „Revolution“ passt? Wähle alle.
+- Aufgabe: Was spricht dafür, dass das Wort „Revolution“ passt? Wähle alles Passende.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nahrung, Wohnen und Arbeit änderten sich tief. – Richtig: Ein tiefer Umbruch spricht für das Wort.
-  - ✓ Es entstanden mehr Besitz und stärkere Arbeitsteilung. – Richtig: Das veränderte das Zusammenleben.
-  - ✓ Menschen erzeugten ihre Nahrung nun selbst. – Richtig: Das war ein grundlegender Unterschied zum Jagen und Sammeln.
-  - ✗ Der Wandel dauerte Jahrtausende und lief nicht überall gleich. – Das ist ein Gegenargument: Es spricht eher gegen eine plötzliche Revolution.
-- Lösung: Nahrung, Wohnen und Arbeit änderten sich tief.; Es entstanden mehr Besitz und stärkere Arbeitsteilung.; Menschen erzeugten ihre Nahrung nun selbst.
-- Erklärung: Für „Revolution“ spricht die Tiefe des Wandels, dagegen seine lange Dauer.
+  - ✓ Die Menschen bauten ihr Essen an, statt es zu sammeln. – Richtig: Die Menschen erzeugten ihre Nahrung jetzt selbst.
+  - ✓ Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben. – Richtig: Das Wohnen änderte sich tief.
+  - ✓ Einige Familien hatten mehr Vieh und Vorräte als andere. – Richtig: Das veränderte das Zusammenleben.
+  - ✗ Die Menschen jagten weiter Tiere, so wie ihre Vorfahren. – Das zeigt, was gleich blieb. Es spricht nicht für einen Umbruch.
+  - ✗ Ein bekannter Archäologe hat dem Wandel diesen Namen gegeben. – Ein Name allein belegt nicht, dass er passt.
+- Lösung: Die Menschen bauten ihr Essen an, statt es zu sammeln.; Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben.; Einige Familien hatten mehr Vieh und Vorräte als andere.
+- Erklärung: Für „Revolution“ spricht, dass der Wandel tief ging. Dagegen spricht, dass er so lange dauerte.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-art
@@ -153,9 +172,9 @@ Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in
 - Aufgabe: Ist „Neolithische Revolution“ ein passendes Wort? Welches Urteil ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, als Wort für einen tiefen Wandel, auch wenn er lange dauerte. – Richtig: Das Urteil nennt Grund und Einschränkung.
-  - ✗ Ja, weil sich alles in wenigen Jahren änderte, wie bei einem Umsturz. – Das stimmt nicht: Der Wandel war langsam, er dauerte Jahrtausende.
-  - ✗ Nein, weil sich nur der Wohnort änderte, nicht Nahrung und Arbeit. – Doch: Nahrung, Wohnen und Arbeit änderten sich stark, nicht nur der Wohnort.
-- Lösung: Ja, als Wort für einen tiefen Wandel, auch wenn er lange dauerte.
-- Erklärung: Ein gutes Urteil sagt, was für das Wort spricht und was dagegen.
+  - ✓ Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam. – Richtig: Dieses Urteil nennt einen Grund und eine Grenze.
+  - ✗ Ja, denn die Menschen wurden rasch zu Bauern, wenn auch mit Mühe. – Das stimmt nicht: Der Wandel dauerte Jahrtausende.
+  - ✗ Nein, denn vor allem der Wohnort wurde anders, wenn auch auf Dauer. – Nahrung und Arbeit änderten sich auch stark, nicht vor allem der Wohnort.
+- Lösung: Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam.
+- Erklärung: Ein gutes Urteil sagt, was für das Wort spricht und was dagegen. Dann entscheidet es.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

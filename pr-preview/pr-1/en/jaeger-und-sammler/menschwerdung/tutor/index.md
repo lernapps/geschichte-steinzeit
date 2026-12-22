@@ -39,32 +39,46 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Human evolution and migration”
 
-You read how the first humans developed in Africa and spread across the Earth.
+You read how the first humans developed in Africa and then spread across the Earth.
 
 ### Where do we come from?
 
-**Key question: How did people live before there were villages and fields?** First we ask: where do humans come from, and how did they reach the whole Earth?
+**Key question: How did people live before there were villages and fields?** To answer it, you first ask: where do humans come from, and how did they reach the whole Earth?
 
-After this page you can describe how the first humans developed in Africa and spread. The page before shows how finds tell us about life. Here you look at the humans themselves.
+After this page you can describe how the first humans developed in Africa and then spread.
+
+When did this happen? The timeline shows it. ≈ means: the timeline is heavily shortened here.
 
 Interactive: Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Human evolution fills almost all of prehistory. Marked: about 300,000 years ago Homo sapiens appears.
 
-A **source** comes from the time we want to know about. An **account** is made later and relies on sources. For every source you ask the questions of the **source lens**: What? Who? When? For whom? Why? The answers go on a card.
+How do we know this? From sources. A **source** comes from the time we want to know about. An **account** is made later and relies on sources.
 
-- **Source lens**: The questions you ask of every source, and the card with the answers.
+You check every source with the same questions: What? Who? When? For whom? Why? This is the **source lens**. You write the answers on a card.
+
+The last question is: remain or tradition? A **remain** was left unintentionally. A **tradition** was passed on on purpose for later.
+
+- **Source lens**: The questions you ask of every source. The answers go on a card.
+
+What can the bones from Africa tell us, and what can they not? The card gives the answer.
 
 Source card: bone finds from Africa:
 - Question | Answer
-- **What?** | Skulls and other bones of early humans, finds of objects.
-- **Who?** | Unknown early humans; researchers dug them up later.
-- **When?** | The oldest bones are many hundreds of thousands of years old, some more than two million.
-- **For whom?** | For nobody: they are remains, not messages.
-- **Why?** | They are what was left; they say nothing about a purpose.
-- **Unintentional or intentional?** | Remain, left unintentionally.
+- **What?** | Skulls and other bones of early humans.
+- **Who?** | The bones come from unknown early humans. Researchers dug them up much later.
+- **When?** | The bones are many hundreds of thousands of years old, some even more than two million.
+- **For whom?** | For nobody: nobody made these bones. They are not a message.
+- **Why?** | They have no purpose, because nobody made them or left them on purpose.
+- **Remain or tradition?** | Remain: left unintentionally.
 
 ### A long development in Africa
 
-The oldest bones of early humans come from **Africa**. There, different forms of humans developed over millions of years. Important: modern humans do not descend from today's apes. Humans and apes have **common ancestors**. Forms of humans are branches of a bush, not a ladder: some lived at the same time. The Neanderthal is not our ancestor but a relative. It and Homo sapiens met each other.
+**It began in Africa.** The oldest bones of early humans were found there. So we know: different forms of humans developed in Africa over millions of years.
+
+**Humans and apes are related.** But modern humans do not descend from today's apes. Both have **common ancestors**.
+
+**A bush, not a ladder.** The forms of humans did not simply follow one after another. They are like branches of a bush, because some lived at the same time. So the Neanderthal is not our ancestor but a relative. Neanderthals and Homo sapiens met each other.
+
+Which form of human lived when and where? The table shows it.
 
 Forms of humans, roughly in the order in which they appeared:
 - Form of human | Time, place, special feature
@@ -78,9 +92,15 @@ Forms of humans, roughly in the order in which they appeared:
 
 ### The way across the Earth
 
-The map shows the routes schematically. It is an **account**, not a find: researchers worked out the routes from bones and tools. The dashed arrows show the direction. The numbers number places, not the order in time. The arrow to the Americas leads across Asia and the Bering Strait. The years are rough estimates and change with new finds.
+**The way across the Earth.** From Africa, humans moved to other continents. Which routes did Homo sapiens take? The map shows them with dashed arrows.
 
-Picture: Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America. Caption: Account: routes of Homo sapiens out of Africa, drawn in a simplified way. Labels: 1 Africa: Homo sapiens appears here about 300,000 years ago., 2 Europe: permanently settled since about 45,000 years ago., 3 Asia: Homo sapiens arrived there earlier than in Europe. Other forms of humans already lived there too., 4 Australia: reached more than 50,000 years ago., 5 The Americas (north and south): reached more than 15,000 years ago.
+Nobody recorded these routes back then. So the map is not a find but an **account**: researchers worked out the routes from bones and tools. It only shows the directions.
+
+The numbers name places. They do not tell you which place was reached first. The arrow to the Americas leads across Asia and the Bering Strait, a narrow sea between Asia and America.
+
+The years are rough estimates. New finds can change them.
+
+Picture: Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America. Caption: The routes of Homo sapiens out of Africa, simplified. The arrow leaves the map on the right and comes back in on the left, because the Earth is round. The Bering Strait lies there. (Drawn today, not a find.) Labels: 1 Africa: Homo sapiens appears here about 300,000 years ago., 2 Europe: permanently settled since about 45,000 years ago., 3 Asia: Homo sapiens arrived there earlier than in Europe. Other forms of humans already lived there too., 4 Australia: reached more than 50,000 years ago., 5 The Americas (north and south): reached more than 15,000 years ago.
 
 ### Practice
 
@@ -99,7 +119,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Task: These forms of humans appeared one after another. Put them in the order in which they first appeared.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Australopithecus, 2. Homo habilis, 3. Homo erectus, 4. Homo sapiens
-- Explanation: First the upright Australopithecus, then the tool-maker Homo habilis, then Homo erectus and last us, Homo sapiens (about 300,000 years ago).
+- Explanation: First came Australopithecus, who walked upright. Then came Homo habilis, who probably made tools, then Homo erectus. Homo sapiens, that is us, appeared last (about 300,000 years ago).
 - Link: [../?via=tutor#menschenformen-reihe](../?via=tutor#menschenformen-reihe)
 
 ### Exercise schaedel-aehnlich
@@ -109,10 +129,10 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Both have common ancestors who lived many millions of years ago. – Right: similarity shows kinship through common ancestors.
   - ✗ Humans developed from today's chimpanzee. – Today's chimpanzee is no ancestor. It has also changed since the shared time.
-  - ✗ The skull belongs to a chimpanzee and not to a human. – Similar features do not mean it is the same species.
-  - ✗ The similarity is chance and says nothing about kinship. – Such similarities point to common ancestors.
+  - ✗ In truth, the skull comes from a chimpanzee. – Similar features do not mean that the skull comes from a chimpanzee.
+  - ✗ The similarity is chance, and the two are not related. – Such similarities point to common ancestors.
 - Solution: Both have common ancestors who lived many millions of years ago.
-- Explanation: Humans and chimpanzees are relatives with common ancestors; neither descends from the other.
+- Explanation: Humans and chimpanzees are related because they have common ancestors. Neither descends from the other.
 - Link: [../?via=tutor#schaedel-aehnlich](../?via=tutor#schaedel-aehnlich)
 
 ### Exercise karte-aussage
@@ -120,12 +140,12 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Task: On the map of the routes, dashed arrows start in Africa and five places carry numbers. Which statement about the map is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The arrows show directions of spread, the numbers only number places. – Right: the order of the numbers says nothing about time.
+  - ✓ The arrows show directions of spread, the numbers name places. – Right: the order of the numbers says nothing about time.
   - ✗ The numbers show the order in which humans reached the places. – Asia was reached earlier than Europe, although Europe has the smaller number.
   - ✗ The arrows show the exact routes of single people who were found. – The arrows are a reading of many finds and show no exact routes.
-  - ✗ The map proves that all groups travelled in one single move. – The spread happened in many steps over tens of thousands of years.
-- Solution: The arrows show directions of spread, the numbers only number places.
-- Explanation: The map is a simplified account: directions, not exact routes or times.
+  - ✗ The map shows that people travelled in one single move. – The spread happened in many steps over tens of thousands of years.
+- Solution: The arrows show directions of spread, the numbers name places.
+- Explanation: The map is simplified: it shows directions, not exact routes or times.
 - Link: [../?via=tutor#karte-aussage](../?via=tutor#karte-aussage)
 
 ### Exercise lange-in-afrika
@@ -133,7 +153,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
 - Task: Homo sapiens appeared in Africa about 300,000 years ago. It settled Europe permanently only about 45,000 years ago. How many years lie between these two dates?
 - Answer format: type a number (years)
 - Solution: 255,000 years
-- Explanation: 300,000 minus 45,000 is 255,000 years. Single groups left Africa earlier, but they stayed in Europe permanently only late.
+- Explanation: 300,000 minus 45,000 is 255,000 years. Some groups did leave Africa earlier. But Homo sapiens stayed in Europe permanently only late.
 - Typical mistakes and what the app says:
   - 345000: You added. You need the difference between the two points in time.
 - Link: [../?via=tutor#lange-in-afrika](../?via=tutor#lange-in-afrika)
@@ -146,7 +166,7 @@ Picture: Simplified world map with five numbers and dashed arrows. The arrows go
   - ✓ Researchers worked it out from finds and drew it today. – Right: an account is made later and relies on sources.
   - ✗ Because it relies on finds, it is itself a find from the Stone Age. – Relying on sources does not make something a source itself.
   - ✗ Because it gives years that were written down back then. – In the Stone Age there was no writing and no years.
-  - ✗ Because maps can never be sources, whenever they are made. – A map from the time itself would be a source. What matters is when it was made.
+  - ✗ Because a map cannot be a source, not even a very old one. – A map from the time itself would be a source. What matters is when it was made.
 - Solution: Researchers worked it out from finds and drew it today.
 - Explanation: A source comes from the time itself, an account is made later.
 - Link: [../?via=tutor#karte-darstellung](../?via=tutor#karte-darstellung)
