@@ -3,8 +3,8 @@ title:
   de: Menschwerdung und Ausbreitung
   en: Human evolution and migration
 description:
-  de: Du liest, wie sich die ersten Menschen in Afrika entwickelten und über die Erde zogen.
-  en: You read how the first humans developed in Africa and spread across the Earth.
+  de: Du liest, wie sich die ersten Menschen in Afrika entwickelten und dann über die Erde ausbreiteten.
+  en: You read how the first humans developed in Africa and then spread across the Earth.
 competencies:
   - menschwerdung
 blocks:
@@ -16,38 +16,36 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?** Dafür fragen wir zuerst: Woher kommen die Menschen, und wie kamen sie auf die ganze Erde?
+          de: |
+            **Leitfrage: Wie lebten Menschen, bevor es Dörfer und Felder gab?** Damit du sie beantworten kannst, fragst du zuerst: Woher kommen die Menschen, und wie kamen sie auf die ganze Erde?
 
+            Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und dann ausbreiteten.
 
-            Nach dieser Seite kannst du beschreiben, wie sich die ersten Menschen in Afrika entwickelten und sich ausbreiteten. Die Seite davor zeigt, wie man aus Funden auf das Leben schließt. Hier schaust du auf die Menschen selbst.
+            Wann geschah das? Der Zeitstrahl zeigt es. ≈ heißt: Hier ist der Zeitstrahl stark gekürzt.
+          en: |
+            **Key question: How did people live before there were villages and fields?** To answer it, you first ask: where do humans come from, and how did they reach the whole Earth?
 
-            "
-          en:
-            "**Key question: How did people live before there were villages and fields?** First we ask: where do humans come from, and how did they reach the whole Earth?
+            After this page you can describe how the first humans developed in Africa and then spread.
 
-
-            After this page you can describe how the first humans developed in Africa and spread. The page before shows how finds tell us about life. Here you look at the humans themselves.
-
-            "
+            When did this happen? The timeline shows it. ≈ means: the timeline is heavily shortened here.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
           abschnitt:
-            von: -2600000
+            von: -4000000
             bis: -10000
             name:
               de: Menschwerdung
               en: Human evolution
           ereignisse:
             - name:
-                de: Homo sapiens entsteht
-                en: Homo sapiens appears
+                de: Homo sapiens entsteht (etwa)
+                en: Homo sapiens appears (about)
               jahr: -300000
           texte:
             massstab:
-              de: "Zeitleiste: von der Urgeschichte bis heute"
+              de: "Zeitstrahl: von der Urgeschichte bis heute"
               en: "Timeline: from prehistory to today"
             kaestchen:
               de: ""
@@ -85,20 +83,37 @@ blocks:
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
           de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Menschwerdung füllt fast die ganze Urgeschichte. Eingetragen: vor etwa 300 000 Jahren entsteht der Homo sapiens."
           en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. Human evolution fills almost all of prehistory. Marked: about 300,000 years ago Homo sapiens appears."
       - type: text
         text:
-          de: "Eine **Quelle** stammt aus der Zeit, über die wir etwas wissen wollen. Eine **Darstellung** entsteht später und beruht auf Quellen. Bei jeder Quelle stellst du die Fragen der **Quellenlupe**: Was? Wer? Wann? Für wen? Warum? Die Antworten stehen auf einem Kärtchen."
-          en: "A **source** comes from the time we want to know about. An **account** is made later and relies on sources. For every source you ask the questions of the **source lens**: What? Who? When? For whom? Why? The answers go on a card."
+          de: |
+            Woher wissen wir das? Aus Quellen. Eine **Quelle** stammt aus der Zeit, über die wir etwas wissen wollen. Eine **Darstellung** entsteht später und beruht auf Quellen.
+
+            Jede Quelle prüfst du mit denselben Fragen: Was? Wer? Wann? Für wen? Warum? Das ist die **Quellenlupe**. Die Antworten schreibst du auf ein Kärtchen.
+
+            Die letzte Frage lautet: Überrest oder Tradition? Ein **Überrest** blieb unabsichtlich übrig. Eine **Tradition** wurde mit Absicht für später weitergegeben.
+          en: |
+            How do we know this? From sources. A **source** comes from the time we want to know about. An **account** is made later and relies on sources.
+
+            You check every source with the same questions: What? Who? When? For whom? Why? This is the **source lens**. You write the answers on a card.
+
+            The last question is: remain or tradition? A **remain** was left unintentionally. A **tradition** was passed on on purpose for later.
       - type: definition
         term:
           de: Quellenlupe
           en: Source lens
         explanation:
-          de: Die Fragen, die du an jede Quelle stellst, und das Kärtchen mit den Antworten.
-          en: The questions you ask of every source, and the card with the answers.
+          de: Die Fragen, die du an jede Quelle stellst. Die Antworten stehen auf einem Kärtchen.
+          en: The questions you ask of every source. The answers go on a card.
+      - type: text
+        text:
+          de: |
+            Was können uns die Knochen aus Afrika verraten, und was nicht? Das Kärtchen gibt die Antwort.
+          en: |
+            What can the bones from Africa tell us, and what can they not? The card gives the answer.
       - type: table
         caption:
           de: "Quellenkärtchen: Knochenfunde aus Afrika"
@@ -112,28 +127,28 @@ blocks:
         rows:
           - - de: "**Was?**"
               en: "**What?**"
-            - de: Schädel und andere Knochen früher Menschen, Sachfunde.
-              en: Skulls and other bones of early humans, finds of objects.
+            - de: Schädel und andere Knochen früher Menschen.
+              en: Skulls and other bones of early humans.
           - - de: "**Wer?**"
               en: "**Who?**"
-            - de: Unbekannte frühe Menschen; Forschende haben sie später ausgegraben.
-              en: Unknown early humans; researchers dug them up later.
+            - de: Die Knochen stammen von unbekannten frühen Menschen. Forschende haben sie viel später ausgegraben.
+              en: The bones come from unknown early humans. Researchers dug them up much later.
           - - de: "**Wann?**"
               en: "**When?**"
-            - de: Die ältesten Knochen sind viele hunderttausend Jahre alt, einige mehr als zwei Millionen.
-              en: The oldest bones are many hundreds of thousands of years old, some more than two million.
+            - de: Die Knochen sind viele hunderttausend Jahre alt, einige sogar mehr als zwei Millionen.
+              en: The bones are many hundreds of thousands of years old, some even more than two million.
           - - de: "**Für wen?**"
               en: "**For whom?**"
-            - de: "Für niemanden: Es sind Überreste, keine Botschaften."
-              en: "For nobody: they are remains, not messages."
+            - de: "Für niemanden: Diese Knochen hat niemand gemacht. Sie sind keine Botschaft."
+              en: "For nobody: nobody made these bones. They are not a message."
           - - de: "**Warum?**"
               en: "**Why?**"
-            - de: Sie sind übrig geblieben; sie sagen nichts über ihren Zweck.
-              en: They are what was left; they say nothing about a purpose.
+            - de: Sie haben keinen Zweck, denn niemand hat sie gemacht oder mit Absicht hinterlassen.
+              en: They have no purpose, because nobody made them or left them on purpose.
           - - de: "**Überrest oder Tradition?**"
-              en: "**Unintentional or intentional?**"
-            - de: Überrest, unabsichtlich hinterlassen.
-              en: Remain, left unintentionally.
+              en: "**Remain or tradition?**"
+            - de: "Überrest: unabsichtlich übrig geblieben."
+              en: "Remain: left unintentionally."
   - type: section
     id: entwicklung
     title:
@@ -142,14 +157,22 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Die ältesten Knochen früher Menschen stammen aus **Afrika**. Dort entwickelten sich über Millionen Jahre verschiedene Menschenformen. Wichtig: Der heutige Mensch stammt nicht vom heutigen Affen ab. Menschen und Affen haben **gemeinsame Vorfahren**. Menschenformen sind Zweige eines Busches, keine Leiter: Einige lebten zur selben Zeit. Der Neandertaler ist nicht unser Vorfahr, sondern ein Verwandter. Er und der Homo sapiens begegneten sich.
+          de: |
+            **Der Anfang liegt in Afrika.** Dort fand man die ältesten Knochen früher Menschen. Deshalb wissen wir: In Afrika entwickelten sich über Millionen Jahre verschiedene Menschenformen.
 
-            "
-          en:
-            "The oldest bones of early humans come from **Africa**. There, different forms of humans developed over millions of years. Important: modern humans do not descend from today's apes. Humans and apes have **common ancestors**. Forms of humans are branches of a bush, not a ladder: some lived at the same time. The Neanderthal is not our ancestor but a relative. It and Homo sapiens met each other.
+            **Menschen und Affen sind verwandt.** Der heutige Mensch stammt aber nicht vom heutigen Affen ab. Beide haben **gemeinsame Vorfahren**.
 
-            "
+            **Ein Busch, keine Leiter.** Die Menschenformen folgten nicht einfach eine auf die andere. Sie gleichen Zweigen eines Busches, weil manche zur selben Zeit lebten. So ist der Neandertaler nicht unser Vorfahr, sondern ein Verwandter. Er und der Homo sapiens begegneten sich.
+
+            Welche Menschenform lebte wann und wo? Das zeigt die Tabelle.
+          en: |
+            **It began in Africa.** The oldest bones of early humans were found there. So we know: different forms of humans developed in Africa over millions of years.
+
+            **Humans and apes are related.** But modern humans do not descend from today's apes. Both have **common ancestors**.
+
+            **A bush, not a ladder.** The forms of humans did not simply follow one after another. They are like branches of a bush, because some lived at the same time. So the Neanderthal is not our ancestor but a relative. Neanderthals and Homo sapiens met each other.
+
+            Which form of human lived when and where? The table shows it.
       - type: table
         caption:
           de: Menschenformen, ungefähr in der Reihenfolge ihres Auftretens
@@ -196,14 +219,22 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Die Karte zeigt die Wege schematisch. Sie ist eine **Darstellung**, kein Fund: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Die gestrichelten Pfeile zeigen die Richtung. Die Zahlen nummerieren Orte, nicht die zeitliche Reihenfolge. Der Pfeil nach Amerika führt über Asien und die Beringstraße. Die Jahre sind grobe Schätzungen und ändern sich mit neuen Funden.
+          de: |
+            **Der Weg über die Erde.** Von Afrika aus zogen Menschen in andere Erdteile. Welche Wege nahm der Homo sapiens? Das zeigt die Karte mit gestrichelten Pfeilen.
 
-            "
-          en:
-            "The map shows the routes schematically. It is an **account**, not a find: researchers worked out the routes from bones and tools. The dashed arrows show the direction. The numbers number places, not the order in time. The arrow to the Americas leads across Asia and the Bering Strait. The years are rough estimates and change with new finds.
+            Niemand hat diese Wege damals aufgezeichnet. Deshalb ist die Karte kein Fund, sondern eine **Darstellung**: Forschende haben die Wege aus Knochen und Werkzeugen erschlossen. Sie zeigt nur die Richtungen.
 
-            "
+            Die Zahlen benennen Orte. Sie sagen nicht, welcher Ort zuerst erreicht wurde. Nach Amerika führt der Pfeil über Asien und die Beringstraße, eine Meerenge zwischen Asien und Amerika.
+
+            Die Jahre sind grobe Schätzungen. Neue Funde können sie ändern.
+          en: |
+            **The way across the Earth.** From Africa, humans moved to other continents. Which routes did Homo sapiens take? The map shows them with dashed arrows.
+
+            Nobody recorded these routes back then. So the map is not a find but an **account**: researchers worked out the routes from bones and tools. It only shows the directions.
+
+            The numbers name places. They do not tell you which place was reached first. The arrow to the Americas leads across Asia and the Bering Strait, a narrow sea between Asia and America.
+
+            The years are rough estimates. New finds can change them.
       - type: labelled-figure
         image: images/weltkarte-wege.svg
         legend: true
@@ -211,8 +242,8 @@ blocks:
           de: Vereinfachte Weltkarte mit fünf Zahlen und gestrichelten Pfeilen. Die Pfeile gehen von Afrika (1) nach Europa (2), weiter nach Asien (3) und Australien (4), und über Asien nach Nordamerika (5) und Südamerika.
           en: Simplified world map with five numbers and dashed arrows. The arrows go from Africa (1) to Europe (2), on to Asia (3) and Australia (4), and across Asia to North America (5) and South America.
         caption:
-          de: "Darstellung: Wege des Homo sapiens aus Afrika, vereinfacht gezeichnet."
-          en: "Account: routes of Homo sapiens out of Africa, drawn in a simplified way."
+          de: "Die Wege des Homo sapiens aus Afrika, vereinfacht. Der Pfeil verlässt die Karte rechts und kommt links wieder herein, denn die Erde ist rund. Dort liegt die Beringstraße. (Heute gezeichnet, kein Fund.)"
+          en: "The routes of Homo sapiens out of Africa, simplified. The arrow leaves the map on the right and comes back in on the left, because the Earth is round. The Bering Strait lies there. (Drawn today, not a find.)"
         source:
           de: eigene Zeichnung
           en: own drawing
@@ -269,8 +300,8 @@ blocks:
           - de: Homo sapiens
             en: Homo sapiens
         explanation:
-          de: Erst der aufrechte Australopithecus, dann der Werkzeugmacher Homo habilis, dann Homo erectus, zuletzt wir, der Homo sapiens (vor etwa 300 000 Jahren).
-          en: First the upright Australopithecus, then the tool-maker Homo habilis, then Homo erectus and last us, Homo sapiens (about 300,000 years ago).
+          de: Zuerst erschien Australopithecus, der aufrecht ging. Dann kam Homo habilis, der wohl Werkzeuge machte, dann Homo erectus. Zuletzt erschien der Homo sapiens, also wir (vor etwa 300 000 Jahren).
+          en: First came Australopithecus, who walked upright. Then came Homo habilis, who probably made tools, then Homo erectus. Homo sapiens, that is us, appeared last (about 300,000 years ago).
       - id: schaedel-aehnlich
         type: single-choice
         text:
@@ -292,22 +323,22 @@ blocks:
               de: Der heutige Schimpanse ist kein Vorfahr. Auch er hat sich seit der gemeinsamen Zeit verändert.
               en: Today's chimpanzee is no ancestor. It has also changed since the shared time.
           - text:
-              de: Der Schädel gehört einem Schimpansen und nicht einem Menschen.
-              en: The skull belongs to a chimpanzee and not to a human.
+              de: Der Schädel stammt in Wahrheit von einem Schimpansen.
+              en: In truth, the skull comes from a chimpanzee.
             correct: false
             info:
-              de: Ähnliche Merkmale heißen nicht, dass es dieselbe Art ist.
-              en: Similar features do not mean it is the same species.
+              de: Ähnliche Merkmale heißen nicht, dass der Schädel von einem Schimpansen stammt.
+              en: Similar features do not mean that the skull comes from a chimpanzee.
           - text:
-              de: Die Ähnlichkeit ist Zufall und sagt nichts über Verwandtschaft.
-              en: The similarity is chance and says nothing about kinship.
+              de: Die Ähnlichkeit ist Zufall, verwandt sind die beiden nicht.
+              en: The similarity is chance, and the two are not related.
             correct: false
             info:
               de: Solche Ähnlichkeiten sind ein Hinweis auf gemeinsame Vorfahren.
               en: Such similarities point to common ancestors.
         explanation:
-          de: Menschen und Schimpansen sind Verwandte mit gemeinsamen Vorfahren, keiner stammt vom anderen ab.
-          en: Humans and chimpanzees are relatives with common ancestors; neither descends from the other.
+          de: Menschen und Schimpansen sind verwandt, weil sie gemeinsame Vorfahren haben. Keiner stammt vom anderen ab.
+          en: Humans and chimpanzees are related because they have common ancestors. Neither descends from the other.
       - id: karte-aussage
         type: single-choice
         text:
@@ -320,16 +351,16 @@ blocks:
               de: Vereinfachte Weltkarte mit gestrichelten Pfeilen, die von Afrika nach Europa, Asien, Australien und Amerika führen, und fünf nummerierten Orten.
               en: Simplified world map with dashed arrows leading from Africa to Europe, Asia, Australia and the Americas, and five numbered places.
             caption:
-              de: "Account: Wege des Homo sapiens, vereinfacht gezeichnet."
-              en: "Account: routes of Homo sapiens, drawn in a simplified way."
+              de: "Die Wege des Homo sapiens, vereinfacht. (Heute gezeichnet, kein Fund.)"
+              en: "The routes of Homo sapiens, simplified. (Drawn today, not a find.)"
             source:
               de: eigene Zeichnung
               en: own drawing
             licence: CC0-1.0
         options:
           - text:
-              de: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen nummerieren nur Orte.
-              en: The arrows show directions of spread, the numbers only number places.
+              de: Die Pfeile zeigen Richtungen der Ausbreitung, die Zahlen benennen Orte.
+              en: The arrows show directions of spread, the numbers name places.
             correct: true
             info:
               de: "Richtig: Die Reihenfolge der Zahlen sagt nichts über die Zeit."
@@ -349,15 +380,15 @@ blocks:
               de: Die Pfeile sind eine Deutung aus vielen Funden und zeigen keine genauen Wege.
               en: The arrows are a reading of many finds and show no exact routes.
           - text:
-              de: Die Karte beweist, dass alle Gruppen in einem einzigen Zug wanderten.
-              en: The map proves that all groups travelled in one single move.
+              de: Die Karte zeigt, dass die Menschen in einem einzigen Zug wanderten.
+              en: The map shows that people travelled in one single move.
             correct: false
             info:
               de: Die Ausbreitung geschah in vielen Schritten über Zehntausende Jahre.
               en: The spread happened in many steps over tens of thousands of years.
         explanation:
-          de: "Die Karte ist eine vereinfachte Darstellung: Richtungen, nicht genaue Wege oder Zeiten."
-          en: "The map is a simplified account: directions, not exact routes or times."
+          de: "Die Karte ist vereinfacht: Sie zeigt Richtungen, nicht genaue Wege oder Zeiten."
+          en: "The map is simplified: it shows directions, not exact routes or times."
       - type: number
         id: lange-in-afrika
         text:
@@ -374,8 +405,8 @@ blocks:
               de: Du hast addiert. Gesucht ist der Unterschied zwischen den beiden Zeitpunkten.
               en: You added. You need the difference between the two points in time.
         explanation:
-          de: 300 000 minus 45 000 ergibt 255 000 Jahre. Einzelne Gruppen verließen Afrika schon früher, aber dauerhaft in Europa blieben sie spät.
-          en: 300,000 minus 45,000 is 255,000 years. Single groups left Africa earlier, but they stayed in Europe permanently only late.
+          de: 300 000 minus 45 000 ergibt 255 000 Jahre. Manche Gruppen verließen Afrika zwar schon früher. Dauerhaft blieb die Menschenform Homo sapiens aber erst spät in Europa.
+          en: 300,000 minus 45,000 is 255,000 years. Some groups did leave Africa earlier. But Homo sapiens stayed in Europe permanently only late.
       - id: karte-darstellung
         type: single-choice
         text:
@@ -404,12 +435,12 @@ blocks:
               de: In der Steinzeit gab es keine Schrift und keine Jahreszahlen.
               en: In the Stone Age there was no writing and no years.
           - text:
-              de: Weil Karten nie Quellen sein können, egal wann sie entstehen.
-              en: Because maps can never be sources, whenever they are made.
+              de: Weil eine Karte keine Quelle sein kann, auch eine sehr alte nicht.
+              en: Because a map cannot be a source, not even a very old one.
             correct: false
             info:
               de: Eine Karte aus der Zeit selbst wäre eine Quelle. Entscheidend ist, wann sie entstand.
               en: A map from the time itself would be a source. What matters is when it was made.
         explanation:
-          de: Eine Quelle stammt aus der Zeit selbst, eine Darstellung entsteht später.
+          de: Eine Quelle stammt aus der Zeit selbst. Eine Darstellung entsteht erst später.
           en: A source comes from the time itself, an account is made later.

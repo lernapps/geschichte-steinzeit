@@ -24,6 +24,8 @@ Sektionen mit festen ids: `einstieg` (Leitfrage, Zeitstrahl, Fund mit Quellenkä
 
 „Fund“, „Quelle“ (Überrest) und „Darstellung“ (später gemacht; Englisch „account“) strikt trennen. „Quellenlupe“ (Source lens) wird einmal als `definition` auf `menschwerdung` erklärt; ein Glossarbegriff nur einmal je App. „Altsteinzeit“, „Jungsteinzeit“, „Jäger und Sammler“, „sesshaft“. Figuren Ira und Tam sind erfunden. Fachwörter auf jeder Seite beim ersten Vorkommen erklären (`definition`, speist das Glossar). Jahre: „300 000 Jahre“, „10 000 v. Chr.“; Englisch „10,000 BC“.
 
+Sprache (nach Wolf Schneider, Verständlichkeit vor Kürze): kurze Sätze, Zusammenhänge ausgeschrieben (weil, deshalb, trotzdem), Lage und Motive der Menschen nennen, ein Gedanke je Absatz, vor jeder Tabelle, Karte und jedem Schaubild die Frage, die sie beantwortet. Dieselbe Sache heißt überall gleich: „Zeitstrahl“, „Menschenform“, „Gehege“; Quellenkärtchen-Zeile Englisch „Remain or tradition?“. Keine offene Aufgabe, weil in keinem Kapitel Parteien gegeneinander handeln.
+
 ## Exercise patterns
 
 - Quelle oder Darstellung: `single-choice` (altsteinzeit: darstellung-oder-quelle).
@@ -35,7 +37,7 @@ Ziel je Seite: mindestens vier Übungen, nicht nur Auswahl.
 
 ## Figures
 
-Eigene SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0), ohne Text im Bild. Die Bildunterschrift sagt, ob es eine Darstellung ist. Quellenkärtchen als `table` mit den Zeilen Was?, Wer?, Wann?, Für wen?, Warum?, Überrest oder Tradition?. Zeitstrahl: Komponente `ZeitstrahlAnzeige` (Kopie G-01, Herkunft im Dateikopf); Props `abschnitt`, `ereignisse`, `texte` je Sprache, `nojs`. Weltkarte der Wege aus Afrika als `figure` mit `image: { de, en }`.
+Eigene SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0), ohne Text im Bild. Unter gezeichneten Bildern steht „(Heute gezeichnet, kein Fund.)“ / „(Drawn today, not a find.)“; „Darstellung“ steht nur neben einer Quelle. Quellenkärtchen als `table` mit den Zeilen Was?, Wer?, Wann?, Für wen?, Warum?, Überrest oder Tradition?. Zeitstrahl: Komponente `ZeitstrahlAnzeige` (Kopie G-01, Herkunft im Dateikopf); Props `abschnitt`, `ereignisse`, `texte` je Sprache, `nojs`. Weltkarte der Wege aus Afrika als `figure` mit `image: { de, en }`.
 
 ## Sources
 

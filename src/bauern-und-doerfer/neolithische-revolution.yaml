@@ -3,8 +3,8 @@ title:
   de: Neolithische Revolution
   en: Neolithic Revolution
 description:
-  de: Du vergleichst Alt- und Jungsteinzeit und urteilst, ob „Revolution“ das richtige Wort ist.
-  en: You compare the Old and New Stone Age and judge whether 'revolution' is the right word.
+  de: Du vergleichst die Altsteinzeit mit der Jungsteinzeit. Dann urteilst du, ob „Revolution“ das richtige Wort ist.
+  en: You compare the Old Stone Age with the New Stone Age. Then you judge whether 'revolution' is the right word.
 competencies:
   - neolithische-revolution
 blocks:
@@ -19,13 +19,19 @@ blocks:
           de: "**Leitfrage: War der Wechsel zu Dorf und Feld wirklich eine Revolution?**
 
 
-            Nach dieser Seite kannst du erklären, warum man den Übergang zur Sesshaftigkeit **Neolithische Revolution** nennt, und wie er Arbeit, Besitz und Umwelt veränderte. Eine **Revolution** ist ein tiefer Umbruch. Neolithisch heißt „jungsteinzeitlich“.
+            Nach dieser Seite kannst du erklären, warum man diesen Wechsel **Neolithische Revolution** nennt. Du erklärst auch, wie er Arbeit, Besitz und Umwelt veränderte. Neolithisch heißt „jungsteinzeitlich“. Eine **Revolution** ist ein tiefer Umbruch, also ein großer Wandel.
+
+
+            Die ersten Bauern lebten im Vorderen Orient, östlich vom Mittelmeer. Erst Jahrtausende später gab es auch in Mitteleuropa Bauern.
 
             "
           en: '**Key question: Was the change to village and field really a revolution?**
 
 
-            After this page you can explain why the change to a settled life is called the **Neolithic Revolution**, and how it changed work, property and the environment. A **revolution** is a deep upheaval. Neolithic means "of the New Stone Age".
+            After this page you can explain why this change is called the **Neolithic Revolution**. You can also explain how it changed work, property and the environment. Neolithic means "of the New Stone Age". A **revolution** is a deep upheaval, in other words a great change.
+
+
+            The first farmers lived in the Near East, east of the Mediterranean. Only thousands of years later were there farmers in central Europe too.
 
             '
       - type: vue-component
@@ -40,16 +46,17 @@ blocks:
               en: Neolithic Revolution
           ereignisse:
             - name:
-                de: Erste Bauern im Vorderen Orient
-                en: First farmers in the Near East
+                de: Erste Bauern im Vorderen Orient (etwa)
+                en: First farmers in the Near East (about)
               jahr: -9500
             - name:
-                de: Ackerbau in Mitteleuropa
-                en: Farming in central Europe
+                de: Erste Bauern in Mitteleuropa (etwa)
+                en: First farmers in central Europe (about)
               jahr: -5500
           texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             massstab:
-              de: "Zeitleiste: von der Urgeschichte bis heute"
+              de: "Zeitstrahl: von der Urgeschichte bis heute"
               en: "Timeline: from prehistory to today"
             kaestchen:
               de: ""
@@ -88,8 +95,16 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
         nojs:
-          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. Ackerbau in Mitteleuropa."
-          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC farming in central Europe."
+          de: "Zeitstrahl mit vier Abschnitten: Urgeschichte, Antike, Mittelalter, Neuzeit. Die Neolithische Revolution reicht von etwa 9500 v. Chr. im Vorderen Orient bis etwa 5500 v. Chr. in Mitteleuropa. Eingetragen: um 9500 v. Chr. die ersten Bauern im Vorderen Orient, um 5500 v. Chr. die ersten Bauern in Mitteleuropa."
+          en: "Timeline with four sections: prehistory, ancient times, Middle Ages, modern times. The Neolithic Revolution reaches from about 9500 BC in the Near East to about 5500 BC in central Europe. Marked: around 9500 BC the first farmers in the Near East, around 5500 BC the first farmers in central Europe."
+      - type: text
+        text:
+          de: "Das Zeichen ≈ heißt: Hier ist der Zeitstrahl stark gekürzt."
+          en: "The sign ≈ means: the timeline is strongly shortened here."
+      - type: text
+        text:
+          de: "Als Mitteleuropa schon Bauern hatte, starb in den Alpen ein Mann. Wir nennen ihn Ötzi."
+          en: "When central Europe already had farmers, a man died in the Alps. We call him Ötzi."
       - type: figure
         image: images/oetzi-kupferbeil.jpg
         alt:
@@ -103,8 +118,8 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text:
-          de: Das **Quellenkärtchen** zeigt die Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb unabsichtlich übrig, eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben. Eine **Darstellung** entsteht später und beruht auf Quellen.
-          en: The **source card** shows the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left unintentionally, a **tradition** was told or written on purpose for later. An **account** is made later and relies on sources.
+          de: "Was verrät uns der Fund über Ötzi? Das **Quellenkärtchen** prüft das mit den Fragen der **Quellenlupe**. Eine **Quelle** stammt aus der Zeit selbst. Ein **Überrest** blieb ohne Absicht übrig. Eine **Tradition** wurde mit Absicht für später erzählt oder aufgeschrieben."
+          en: "What does the find tell us about Ötzi? The **source card** checks this with the questions of the **source lens**. A **source** comes from the time itself. A **remain** was left without intention. A **tradition** was told or written on purpose for later."
       - type: table
         caption:
           de: "Quellenkärtchen: Ötzi, der Mann aus dem Eis"
@@ -134,16 +149,16 @@ blocks:
               en: "For himself: it was his own equipment."
           - - de: "**Warum?**"
               en: "**Why?**"
-            - de: Warum er unterwegs war, wissen wir nicht sicher. Forschende deuten die Ausrüstung als die für einen Weg im Gebirge.
-              en: We do not know for sure why he was travelling. Researchers read the equipment as that for a journey in the mountains.
+            - de: "Warum er unterwegs war, wissen wir nicht sicher. Forschende meinen: Seine Ausrüstung passt zu einem Weg im Gebirge."
+              en: We do not know for sure why he was travelling. Researchers think his equipment fits a journey in the mountains.
           - - de: "**Überrest oder Tradition?**"
-              en: "**Unintentional or intentional?**"
+              en: "**Remain or tradition?**"
             - de: Überrest, unabsichtlich hinterlassen.
               en: Remain, left unintentionally.
       - type: text
         text:
-          de: Ötzi aß Getreide und Fleisch. Er trug Bogen, Pfeile und ein Kupferbeil. Wovon er lebte, wissen wir nicht.
-          en: Ötzi ate grain and meat. He carried a bow, arrows and a copper axe. We do not know what he lived on.
+          de: "Ötzi aß Getreide und Fleisch. Das verrät, was er aß. Ob er selbst Felder bestellte oder Tiere hielt, wissen wir dadurch nicht."
+          en: "Ötzi ate grain and meat. This tells us what he ate. It does not tell us whether he farmed fields or kept animals himself."
   - type: section
     id: folgen
     title:
@@ -153,31 +168,47 @@ blocks:
       - type: text
         text:
           de:
-            "**Ursachen:** Nach der letzten Eiszeit wurde es wärmer. Wilde Getreidearten wuchsen reichlich, und manche Gruppen blieben länger an einem Ort. Warum genau sie begannen zu säen, wissen Forschende nicht sicher.
+            "**Ursachen:** Nach der letzten Eiszeit wurde es wärmer, und wilde Getreidearten wuchsen reichlich. Weil dort viel wildes Getreide wuchs, blieben manche Gruppen länger an einem Ort. Dann säten sie selbst. Warum sie das taten, wissen Forschende nicht sicher. Einen einzelnen Anlass kennt man bei diesem Wandel nicht.
 
 
-            **Folgen:** Wer Getreide anbaut und Tiere hält, bekommt **Vorräte**. So gab es mehr Besitz an Land, Vieh und Vorräten, und manche hatten mehr als andere. Funde wie Talheim zeigen Gewalt. Wie oft es Streit gab, wissen wir nicht.
+            **Besitz:** Wer Getreide anbaut und Tiere hält, hat **Vorräte**. Deshalb gab es nun mehr Besitz: Land, Vieh und Vorräte. Manche hatten mehr als andere.
 
 
-            Arbeit wurde stärker verteilt: Mit der Zeit gab es Töpfer, Weber und andere mit besonderem Können. Man nennt das **Arbeitsteilung**.
+            **Gewalt:** Auch in der Zeit der Bauern taten Menschen einander Gewalt an. Das zeigen Funde aus Talheim. Ob sie um Besitz stritten, wissen wir nicht.
 
 
-            Für die **Umwelt** hatte es Folgen: Wald wurde gerodet. Der Boden gab nach Jahren weniger Ertrag. Weil viele Menschen eng mit Tieren lebten, verbreiteten sich Krankheiten leichter. Knochen zeigen oft: Bauern waren häufiger krank. Der Wandel brachte also nicht nur Vorteile.
+            **Arbeit:** Mit der Zeit machte nicht mehr jeder alles. Manche wurden Töpfer oder Weber und konnten das besonders gut. Das heißt **Arbeitsteilung**.
+
+
+            **Umwelt:** Die Bauern brauchten Platz für Felder. Deshalb rodeten sie Wald, sie entfernten also die Bäume. Nutzten sie ein Feld jahrelang, wuchs dort weniger Getreide.
+
+
+            **Gesundheit:** Viele Menschen lebten eng mit Tieren zusammen. Dabei verbreiteten sich Krankheiten leichter. Knochen zeigen oft, dass Bauern häufiger krank waren. Der Wandel brachte also nicht nur Vorteile.
 
             "
           en:
-            "**Causes:** After the last ice age it got warmer. Wild grains grew in plenty, and some groups stayed longer in one place. Researchers do not know for sure why exactly they began to sow.
+            "**Causes:** After the last ice age it got warmer, and wild grains grew in plenty. Because lots of wild grain grew there, some groups stayed longer in one place. Then they sowed themselves. Researchers do not know for sure why. No single trigger is known for this change.
 
 
-            **Consequences:** Anyone who grows grain and keeps animals gets **stores**. So there was more property in land, livestock and stores, and some had more than others. Finds such as Talheim show violence. We do not know how often there was conflict.
+            **Property:** Anyone who grows grain and keeps animals has **stores**. So there was now more property: land, livestock and stores. Some had more than others.
 
 
-            Work was shared out more: over time there were potters, weavers and others with special skills. This is called **division of labour**.
+            **Violence:** In the time of the farmers, too, people used violence against each other. Finds from Talheim show this. We do not know whether they fought over property.
 
 
-            There were consequences for the **environment**: forest was cleared. After some years the soil gave less yield. Because many people lived close to animals, diseases spread more easily. Bones often show that farmers were ill more often. So the change did not bring only advantages.
+            **Work:** Over time, not everyone did everything any more. Some became potters or weavers and were especially good at it. This is called **division of labour**.
+
+
+            **Environment:** The farmers needed room for fields. So they cleared forest, which means they removed the trees. If they used a field for years, less grain grew there.
+
+
+            **Health:** Many people lived close to animals. This helped diseases spread. Bones often show that farmers were ill more often. So the change did not bring only advantages.
 
             "
+      - type: text
+        text:
+          de: "Was war in der Jungsteinzeit anders als in der Altsteinzeit? Die Tabelle fasst die Folgen zusammen."
+          en: "What was different in the New Stone Age from the Old Stone Age? The table sums up the consequences."
       - type: table
         caption:
           de: "Vergleichstabelle, Teil 3: Folgen"
@@ -199,37 +230,37 @@ blocks:
               en: stores, fields, livestock
           - - de: Arbeit
               en: Work
-            - de: alle machen alles
-              en: everyone does everything
+            - de: "Keine Berufe; Aufgaben nach Alter und Können"
+              en: "No trades; jobs by age and skill"
             - de: Arbeitsteilung
               en: division of labour
           - - de: Umwelt
               en: Environment
-            - de: wenig Eingriff
-              en: little impact
-            - de: Wald roden, Boden nutzen
-              en: clearing forest, using soil
+            - de: Menschen verändern wenig
+              en: people change little
+            - de: Wald roden, Felder nutzen
+              en: clearing forest, using fields
       - type: definition
         term:
           de: Arbeitsteilung
           en: Division of labour
         explanation:
-          de: Verschiedene Menschen übernehmen verschiedene Arbeiten.
-          en: Different people take on different jobs.
+          de: Nicht alle machen alles. Verschiedene Menschen übernehmen verschiedene Arbeiten.
+          en: Not everyone does everything. Different people take on different jobs.
       - type: definition
         term:
           de: Neolithische Revolution
           en: Neolithic Revolution
         explanation:
-          de: Der Wandel von Jägern und Sammlern zu Bauern in Dörfern. Den Begriff prägte 1936 der Archäologe V. Gordon Childe.
-          en: The change from hunters and gatherers to farmers in villages. The archaeologist V. Gordon Childe coined the term in 1936.
+          de: Der Wandel von Jägern und Sammlern zu Bauern in Dörfern. Der Archäologe V. Gordon Childe erfand den Begriff 1936.
+          en: The change from hunters and gatherers to farmers in villages. The archaeologist V. Gordon Childe created the term in 1936.
       - type: definition
         term:
           de: Revolution
           en: Revolution
         explanation:
-          de: Ein tiefer, umfassender Umbruch. Er muss nicht schnell gehen.
-          en: A deep, sweeping upheaval. It does not have to be quick.
+          de: Ein tiefer Umbruch, der viele Teile des Lebens ändert. Er muss nicht schnell gehen.
+          en: A deep upheaval that changes many parts of life. It does not have to be quick.
   - type: section
     id: urteil
     title:
@@ -238,8 +269,30 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Darstellung (1936):** Childe nannte den Wandel „Revolution“, weil die Menschen jetzt selbst Nahrung erzeugten und sich Bevölkerung und Gesellschaft stark veränderten. Heute sagen viele auch „neolithischer Übergang“. **Gegenargument:** Der Wandel dauerte Jahrtausende. Er ging nicht über Nacht, und nicht alle machten mit. Beide Sichten stehen nebeneinander."
-          en: "**Account (1936):** Childe called the change a 'revolution' because people now produced food themselves and population and society changed greatly. Today many also say 'Neolithic transition'. **Counter-argument:** The change took thousands of years. It did not happen overnight, and not everyone joined in. Both views stand side by side."
+          de: "Zurück zur Leitfrage: Passt das Wort „Revolution“?
+
+
+            **Dafür:** 1936 nannte der Archäologe Childe den Wandel so. Die Menschen erzeugten jetzt selbst Nahrung. Dabei veränderte sich ihr Zusammenleben stark.
+
+
+            **Dagegen:** Der Wandel dauerte Jahrtausende und kam nicht überall zur selben Zeit. Deshalb sagen viele heute lieber „neolithischer Übergang“, also ein allmählicher Wechsel.
+
+
+            Wäge beide Sichten ab.
+
+            "
+          en: "Back to the key question: does the word 'revolution' fit?
+
+
+            **For:** In 1936 the archaeologist Childe gave the change this name. People now produced food themselves. As a result, the way they lived together changed greatly.
+
+
+            **Against:** The change took thousands of years and did not come everywhere at the same time. So many people today prefer 'Neolithic transition', meaning a gradual change.
+
+
+            Weigh up both views.
+
+            "
   - type: section
     id: uebung
     title:
@@ -249,124 +302,131 @@ blocks:
       - type: ordering
         id: ursache-folge
         text:
-          de: Eine Kette von Folgen. Bringe sie in die richtige Reihenfolge.
-          en: A chain of consequences. Put them in the right order.
+          de: Wie führte eine Veränderung zur nächsten? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did one change lead to the next? Put the steps in the right order.
         items:
-          - de: Menschen bauen Getreide an und halten Tiere
-            en: People grow grain and keep animals
-          - de: Es gibt Vorräte
-            en: There are stores
-          - de: Vorräte werden zu Besitz
-            en: Stores become property
-          - de: Streit um Besitz kann entstehen
-            en: Conflict over property can arise
+          - de: "Menschen säen Getreide und halten Tiere"
+            en: "People sow grain and keep animals"
+          - de: "Nach der Ernte ist mehr Essen da, als man sofort braucht"
+            en: "After the harvest there is more food than people need at once"
+          - de: "Familien sagen: Das gehört uns"
+            en: "Families say: this belongs to us"
+          - de: "Einige sind reicher als andere"
+            en: "Some are richer than others"
         explanation:
-          de: Ackerbau und Viehzucht schaffen Vorräte, Vorräte werden Besitz, Besitz führt zu Streit.
-          en: Farming and herding create stores, stores become property, property leads to conflict.
+          de: Wer anbaut und Tiere hält, hat Vorräte. Die Vorräte gehören jemandem und werden so zu Besitz. Manche haben davon mehr als andere.
+          en: People who grow crops and keep animals have stores. The stores belong to someone, so they become property. Some have more of it than others.
       - id: folgen-zuordnen
         type: matching
         text:
-          de: Ordne jedem Merkmal zu, was sich in der Jungsteinzeit gegenüber der Altsteinzeit änderte.
-          en: Match each feature with what changed in the New Stone Age compared with the Old Stone Age.
+          de: Was war in der Jungsteinzeit anders als in der Altsteinzeit? Ordne jedem Merkmal die passende Änderung zu.
+          en: What was different in the New Stone Age from the Old Stone Age? Match each feature with the right change.
         pairs:
           - left:
               de: Besitz
               en: Property
             right:
-              de: Vorräte, Felder und Vieh gehören einer Familie.
-              en: Stores, fields and livestock belong to a family.
+              de: "Eine Familie sagt: Diese Rinder und dieses Korn sind unsere."
+              en: "A family says: these cattle and this grain are ours."
           - left:
               de: Arbeit
               en: Work
             right:
-              de: Manche stellen vor allem Tongefäße her, andere pflügen.
-              en: Some mainly make clay pots, others plough.
+              de: "Jemand formt vor allem Gefäße aus Ton, jemand anderes webt."
+              en: "One person mainly shapes pots from clay, another weaves."
           - left:
               de: Umwelt
               en: Environment
             right:
-              de: Wald wird gerodet, der Boden gibt nach Jahren weniger Ertrag.
-              en: Forest is cleared, the soil gives less yield after years.
+              de: "Wo Bäume standen, liegen Felder, und bald wächst dort weniger Getreide."
+              en: "Where trees stood there are fields, and soon less grain grows there."
         distractors:
-          - de: Alle tragen ihren ganzen Besitz auf dem Weg mit sich.
-            en: Everyone carries all their property along on the way.
+          - de: Beim Weiterziehen trägt man alles mit, was man hat.
+            en: When moving on, people carry everything they have.
         explanation:
-          de: Das Sesshaftwerden veränderte Besitz, Arbeit und Umwelt zugleich.
-          en: Settling down changed property, work and environment at once.
+          de: Weil die Menschen sesshaft wurden, änderten sich Besitz, Arbeit und Umwelt.
+          en: Because people settled down, property, work and the environment changed.
       - id: revolution-dauer
         type: single-choice
         text:
-          de: Die Neolithische Revolution dauerte in Mitteleuropa über tausend Jahre. Was folgt daraus für das Wort „Revolution“?
-          en: The Neolithic Revolution lasted more than a thousand years in central Europe. What follows for the word "revolution"?
+          de: Die Neolithische Revolution dauerte Jahrtausende. Was folgt daraus für das Wort „Revolution“?
+          en: The Neolithic Revolution lasted thousands of years. What follows for the word "revolution"?
         options:
           - text:
-              de: Hier meint „Revolution“ einen tiefen Wandel, nicht einen schnellen.
-              en: Here "revolution" means a deep change, not a quick one.
+              de: "Es kann passen, weil auch ein langsamer Wandel sehr tief gehen kann."
+              en: "It can fit, because even a slow change can go very deep."
             correct: true
             info:
-              de: "Richtig: Wichtig ist, wie tief der Wandel ging, nicht wie schnell."
+              de: "Richtig: Entscheidend ist, wie tief der Wandel ging, nicht wie schnell."
               en: "Right: what matters is how deep the change went, not how fast."
           - text:
-              de: Das Wort ist falsch, weil eine Revolution immer schnell sein muss.
-              en: The word is wrong because a revolution must always be quick.
+              de: "Es passt nicht, weil eine Revolution in kurzer Zeit geschehen muss."
+              en: "It does not fit, because a revolution has to happen in a short time."
             correct: false
             info:
-              de: Das ist ein verbreiteter Irrtum. Eine Revolution muss nicht schnell sein.
-              en: That is a common mistake. A revolution does not have to be quick.
+              de: "Das denken viele, aber es stimmt nicht. Eine Revolution muss nicht schnell sein."
+              en: "Many people think so, but it is not true. A revolution does not have to be quick."
           - text:
-              de: Es beweist, dass sich in dieser Zeit nichts Wesentliches änderte.
-              en: It proves that nothing essential changed in this time.
+              de: "Es passt, weil ein Wandel, der lange dauert, eine Revolution ist."
+              en: "It fits, because a change that takes a long time is a revolution."
             correct: false
             info:
-              de: Nahrung, Wohnen und Arbeit änderten sich tief.
-              en: Food, housing and work changed deeply.
+              de: "Die Dauer allein macht keine Revolution. Der Wandel muss tief gehen."
+              en: "Length alone does not make a revolution. The change has to go deep."
           - text:
-              de: „Revolution“ bezeichnet nur Kriege um die Herrschaft.
-              en: '"Revolution" only means wars for power.'
+              de: "Es passt nicht, weil die Menschen damals das Wort nicht kannten."
+              en: "It does not fit, because people back then did not know the word."
             correct: false
             info:
-              de: Das Wort kann auch einen tiefen Wandel von Wirtschaft und Leben meinen.
-              en: The word can also mean a deep change of economy and life.
+              de: "Man kann etwas auch später benennen. Childe tat das 1936."
+              en: "Things can also be named later. Childe did that in 1936."
         explanation:
-          de: Eine Revolution kann langsam sein, wenn der Wandel tief ist.
-          en: A revolution can be slow if the change is deep.
+          de: Auch ein langsamer Wandel kann eine Revolution sein, wenn er tief geht.
+          en: Even a slow change can be a revolution if it goes deep.
       - id: urteil-belege
         type: multiple-choice
         text:
-          de: Welche Belege sprechen dafür, dass das Wort „Revolution“ passt? Wähle alle.
-          en: Which pieces of evidence speak for the word "revolution" fitting? Choose all.
+          de: Was spricht dafür, dass das Wort „Revolution“ passt? Wähle alles Passende.
+          en: What speaks for the word "revolution"? Choose all that apply.
         options:
           - text:
-              de: Nahrung, Wohnen und Arbeit änderten sich tief.
-              en: Food, housing and work changed deeply.
+              de: "Die Menschen bauten ihr Essen an, statt es zu sammeln."
+              en: "People grew their food instead of gathering it."
             correct: true
             info:
-              de: "Richtig: Ein tiefer Umbruch spricht für das Wort."
-              en: "Right: a deep upheaval speaks for the word."
+              de: "Richtig: Die Menschen erzeugten ihre Nahrung jetzt selbst."
+              en: "Right: people now produced their food themselves."
           - text:
-              de: Es entstanden mehr Besitz und stärkere Arbeitsteilung.
-              en: More property and stronger division of labour arose.
+              de: "Statt Zelte mitzunehmen, bauten die Menschen Häuser, die stehen blieben."
+              en: "Instead of carrying tents along, people built houses that stayed put."
+            correct: true
+            info:
+              de: "Richtig: Das Wohnen änderte sich tief."
+              en: "Right: housing changed deeply."
+          - text:
+              de: "Einige Familien hatten mehr Vieh und Vorräte als andere."
+              en: "Some families had more livestock and stores than others."
             correct: true
             info:
               de: "Richtig: Das veränderte das Zusammenleben."
               en: "Right: this changed living together."
           - text:
-              de: Menschen erzeugten ihre Nahrung nun selbst.
-              en: People now produced their food themselves.
-            correct: true
-            info:
-              de: "Richtig: Das war ein grundlegender Unterschied zum Jagen und Sammeln."
-              en: "Right: this was a basic difference from hunting and gathering."
-          - text:
-              de: Der Wandel dauerte Jahrtausende und lief nicht überall gleich.
-              en: The change took millennia and did not go the same everywhere.
+              de: "Die Menschen jagten weiter Tiere, so wie ihre Vorfahren."
+              en: "People went on hunting animals, just like their ancestors."
             correct: false
             info:
-              de: "Das ist ein Gegenargument: Es spricht eher gegen eine plötzliche Revolution."
-              en: "That is a counter-argument: it speaks rather against a sudden revolution."
+              de: "Das zeigt, was gleich blieb. Es spricht nicht für einen Umbruch."
+              en: "This shows what stayed the same. It does not speak for an upheaval."
+          - text:
+              de: "Ein bekannter Archäologe hat dem Wandel diesen Namen gegeben."
+              en: "A well-known archaeologist gave the change this name."
+            correct: false
+            info:
+              de: "Ein Name allein belegt nicht, dass er passt."
+              en: "A name alone does not show that it fits."
         explanation:
-          de: Für „Revolution“ spricht die Tiefe des Wandels, dagegen seine lange Dauer.
-          en: The depth of the change speaks for "revolution", its long duration against it.
+          de: Für „Revolution“ spricht, dass der Wandel tief ging. Dagegen spricht, dass er so lange dauerte.
+          en: The word fits because the change went deep. It fits less because the change took so long.
       - id: urteil-art
         type: single-choice
         text:
@@ -374,29 +434,29 @@ blocks:
           en: Is "Neolithic Revolution" a suitable term? Which judgement is best justified?
         options:
           - text:
-              de: Ja, als Wort für einen tiefen Wandel, auch wenn er lange dauerte.
-              en: Yes, as a word for a deep change, even if it took long.
+              de: "Ja, denn Essen, Wohnen und Arbeit wurden anders, wenn auch langsam."
+              en: "Yes, because food, housing and work became different, though slowly."
             correct: true
             info:
-              de: "Richtig: Das Urteil nennt Grund und Einschränkung."
-              en: "Right: this judgement gives the reason and the limit."
+              de: "Richtig: Dieses Urteil nennt einen Grund und eine Grenze."
+              en: "Right: this judgement gives a reason and a limit."
           - text:
-              de: Ja, weil sich alles in wenigen Jahren änderte, wie bei einem Umsturz.
-              en: Yes, because everything changed within a few years, as in an overthrow.
+              de: "Ja, denn die Menschen wurden rasch zu Bauern, wenn auch mit Mühe."
+              en: "Yes, because people quickly became farmers, though with effort."
             correct: false
             info:
-              de: "Das stimmt nicht: Der Wandel war langsam, er dauerte Jahrtausende."
-              en: "That is not true: the change was slow, it took millennia."
+              de: "Das stimmt nicht: Der Wandel dauerte Jahrtausende."
+              en: "That is not true: the change took thousands of years."
           - text:
-              de: Nein, weil sich nur der Wohnort änderte, nicht Nahrung und Arbeit.
-              en: No, because only the place of living changed, not food and work.
+              de: "Nein, denn vor allem der Wohnort wurde anders, wenn auch auf Dauer."
+              en: "No, because mainly the place of living became different, though for good."
             correct: false
             info:
-              de: "Doch: Nahrung, Wohnen und Arbeit änderten sich stark, nicht nur der Wohnort."
-              en: "On the contrary: food, housing and work changed greatly, not only the place."
+              de: "Nahrung und Arbeit änderten sich auch stark, nicht vor allem der Wohnort."
+              en: "Food and work changed greatly too, not mainly the place of living."
         explanation:
-          de: Ein gutes Urteil sagt, was für das Wort spricht und was dagegen.
-          en: A good judgement says what speaks for the word and what against it.
+          de: Ein gutes Urteil sagt, was für das Wort spricht und was dagegen. Dann entscheidet es.
+          en: A good judgement says what speaks for the word and what against it. Then it decides.
   - type: section
     id: heute
     title:
@@ -405,5 +465,5 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Auch heute kommen Brot, Milch und Fleisch von Feldern und Ställen. Wir leben in Dörfern und Städten und teilen die Arbeit. Die Fragen von damals gibt es noch: Wem gehört das Land? Wie viel Wald darf für Felder weichen?"
-          en: "Today too, bread, milk and meat come from fields and barns. We live in villages and cities and share the work. The questions of back then still exist: who owns the land? How much forest may give way to fields?"
+          de: "Was die ersten Bauern begannen, wirkt bis heute. Brot kommt noch immer vom Feld, Milch und Fleisch von Tieren, die Menschen halten. Und wir teilen die Arbeit. Deshalb stellen sich alte Fragen noch immer: Wem gehört das Land? Wie viel Wald darf für Felder weichen?"
+          en: "What the first farmers began still matters today. Bread still comes from fields, milk and meat from animals that people keep. And we share out the work. So old questions are still with us: who owns the land? How much forest may give way to fields?"
